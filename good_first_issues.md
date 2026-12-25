@@ -1,13 +1,13 @@
 # Good First Issues (last 90 days, repos ≥ 1000★, state=open)
 
-_Generated at: 2026-12-22T11:51:37Z_  
+_Generated at: 2026-12-25T11:56:20Z_  
 
-## langgenius/dify  ⭐ 163530
+## langgenius/dify  ⭐ 163698
 [Repository](https://github.com/langgenius/dify)
 
-- <a href="https://github.com/langgenius/dify/issues/45584">[Chore/Refactor] use sqlalchemy engine</a>  <code>#45584</code> · updated: 2026-12-22 · created: 2026-11-04  
+- <a href="https://github.com/langgenius/dify/issues/48050">npx jscpd . detect dup</a>  <code>#48050</code> · updated: 2026-12-25 · created: 2026-12-08  
   labels: good first issue
-- <a href="https://github.com/langgenius/dify/issues/48050">npx jscpd . detect dup</a>  <code>#48050</code> · updated: 2026-12-22 · created: 2026-12-08  
+- <a href="https://github.com/langgenius/dify/issues/45584">[Chore/Refactor] use sqlalchemy engine</a>  <code>#45584</code> · updated: 2026-12-23 · created: 2026-11-04  
   labels: good first issue
 - <a href="https://github.com/langgenius/dify/issues/45166">rewrite property to accept session: Session as parameter</a>  <code>#45166</code> · updated: 2026-12-19 · created: 2026-10-30  
   labels: good first issue
@@ -22,35 +22,53 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/langgenius/dify/issues/43787">bump chromadb to 1.x</a>  <code>#43787</code> · updated: 2026-10-12 · created: 2026-10-10  
   labels: good first issue, review: high
 
-## immich-app/immich  ⭐ 123536
+## kubernetes/kubernetes  ⭐ 127841
+[Repository](https://github.com/kubernetes/kubernetes)
+
+- <a href="https://github.com/kubernetes/kubernetes/issues/144333">retry.OnErrorWithContext / retry.RetryOnConflictWithContext</a>  <code>#144333</code> · updated: 2026-11-30 · created: 2026-11-19  
+  labels: sig/api-machinery, help wanted, good first issue, needs-triage
+
+## immich-app/immich  ⭐ 123983
 [Repository](https://github.com/immich-app/immich)
 
-- <a href="https://github.com/immich-app/immich/issues/34222">v4.0.0 Upgrade - Server Offline Unknown reported...</a>  <code>#34222</code> · updated: 2026-12-21 · created: 2026-12-18  
+- <a href="https://github.com/immich-app/immich/issues/34222">v4.0.0 Upgrade - Server Offline Unknown reported...</a>  <code>#34222</code> · updated: 2026-12-23 · created: 2026-12-18  
   labels: good first issue
 - <a href="https://github.com/immich-app/immich/issues/33576">Locked folder asset deletion inconsistent between App and Web</a>  <code>#33576</code> · updated: 2026-12-03 · created: 2026-11-22  
   labels: good first issue
 - <a href="https://github.com/immich-app/immich/issues/33325">[Web] Star rating in detail panel is applied to the wrong asset / sticks when navigating to the next asset</a>  <code>#33325</code> · updated: 2026-11-22 · created: 2026-11-15  
   labels: good first issue, 🖥️web
 
-## supabase/supabase  ⭐ 116304
+## supabase/supabase  ⭐ 116345
 [Repository](https://github.com/supabase/supabase)
 
 - <a href="https://github.com/supabase/supabase/issues/53401">Update Docs: fix Grammar errors, Typos and unclear wording in “Dashboard errors when managing users” KB article (N1ls4A)</a>  <code>#53401</code> · updated: 2026-12-22 · created: 2026-11-14  
   labels: documentation, good first issue, external-issue
 
-## tt-a1i/archify  ⭐ 113178
+## tt-a1i/archify  ⭐ 113997
 [Repository](https://github.com/tt-a1i/archify)
 
-- <a href="https://github.com/tt-a1i/archify/issues/1668">[Bug]: explainer browser-check fails with native.available=false on Chrome &lt;=146 (CDP TargetInfo uses parentFrameId, not parentId)</a>  <code>#1668</code> · updated: 2026-12-11 · created: 2026-12-08  
-  labels: bug, help wanted, good first issue, ready-for-agent, accepted
+- <a href="https://github.com/tt-a1i/archify/issues/1023">[Bug]: Timeline compresses a sub-second quiet period and labels it &quot;≈ 0 s&quot;</a>  <code>#1023</code> · updated: 2026-12-23 · created: 2026-10-19  
+  labels: bug, help wanted, good first issue, accepted
+- <a href="https://github.com/tt-a1i/archify/issues/1021">[Bug]: Waterfall rejects an end and a duration that agree once start is large (fixed 1e-9 tolerance)</a>  <code>#1021</code> · updated: 2026-12-23 · created: 2026-10-19  
+  labels: bug, help wanted, good first issue, accepted
+- <a href="https://github.com/tt-a1i/archify/issues/1127">[Bug]: Class rendering changes commas inside quoted parameter literals</a>  <code>#1127</code> · updated: 2026-12-23 · created: 2026-10-27  
+  labels: bug, help wanted, good first issue, accepted
 
-## nexu-io/open-design  ⭐ 113088
+## heygen-com/hyperframes  ⭐ 113627
+[Repository](https://github.com/heygen-com/hyperframes)
+
+- <a href="https://github.com/heygen-com/hyperframes/issues/7277">hyperframes docs prints literal ** bold markers</a>  <code>#7277</code> · updated: 2026-12-03 · created: 2026-11-06  
+  labels: bug, difficulty/easy, good first issue, help wanted, triage/ready
+- <a href="https://github.com/heygen-com/hyperframes/issues/7278">Add tests for scripts/check-docs-cli-commands.mjs</a>  <code>#7278</code> · updated: 2026-11-06 · created: 2026-11-06  
+  labels: difficulty/easy, enhancement, good first issue, help wanted, triage/ready
+- <a href="https://github.com/heygen-com/hyperframes/issues/5556">Configurable audio bitrate for renders (--audio-bitrate)</a>  <code>#5556</code> · updated: 2026-10-17 · created: 2026-10-13  
+  labels: difficulty/easy, enhancement, good first issue, help wanted, triage/ready
+
+## nexu-io/open-design  ⭐ 113492
 [Repository](https://github.com/nexu-io/open-design)
 
-- <a href="https://github.com/nexu-io/open-design/issues/9502">Add OpenDesign as a catalog provider in models.dev for OpenCode /connect integration</a>  <code>#9502</code> · updated: 2026-12-19 · created: 2026-11-17  
+- <a href="https://github.com/nexu-io/open-design/issues/9502">Add OpenDesign as a catalog provider in models.dev for OpenCode /connect integration</a>  <code>#9502</code> · updated: 2026-12-23 · created: 2026-11-17  
   labels: good first issue, help wanted, feature, needs-product-direction
-- <a href="https://github.com/nexu-io/open-design/issues/8475">[Bug]: Web app crashes on load — raw NUL bytes in useProjectRunStatuses.ts cause &#x27;literal not terminated&#x27; SyntaxError</a>  <code>#8475</code> · updated: 2026-12-18 · created: 2026-09-26  
-  labels: bug, good first issue, help wanted
 - <a href="https://github.com/nexu-io/open-design/issues/9775">[Bug]: get_artifact silently returns the default page when given an unknown argument</a>  <code>#9775</code> · updated: 2026-12-07 · created: 2026-12-03  
   labels: bug, good first issue, help wanted
 - <a href="https://github.com/nexu-io/open-design/issues/9639">Localize OpenCode Zen free-tier rejection guidance in the connection test</a>  <code>#9639</code> · updated: 2026-12-05 · created: 2026-11-26  
@@ -86,31 +104,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/nexu-io/open-design/issues/8493">[Bug]: Plugin-details views appear as workspace tabs alongside projects and pile up as identical &quot;插件详情&quot; entries</a>  <code>#8493</code> · updated: 2026-10-09 · created: 2026-09-28  
   labels: bug, good first issue, help wanted
 
-## microsoft/TypeScript  ⭐ 112160
+## microsoft/TypeScript  ⭐ 112183
 [Repository](https://github.com/microsoft/TypeScript)
 
 - <a href="https://github.com/microsoft/TypeScript/issues/65433">Incorrect error message when ASI errors involve a nonstandard newline</a>  <code>#65433</code> · updated: 2026-11-17 · created: 2026-11-10  
   labels: Bug, Help Wanted, Good First Issue
 
-## heygen-com/hyperframes  ⭐ 111815
-[Repository](https://github.com/heygen-com/hyperframes)
-
-- <a href="https://github.com/heygen-com/hyperframes/issues/7277">hyperframes docs prints literal ** bold markers</a>  <code>#7277</code> · updated: 2026-12-03 · created: 2026-11-06  
-  labels: bug, difficulty/easy, good first issue, help wanted, triage/ready
-- <a href="https://github.com/heygen-com/hyperframes/issues/7278">Add tests for scripts/check-docs-cli-commands.mjs</a>  <code>#7278</code> · updated: 2026-11-06 · created: 2026-11-06  
-  labels: difficulty/easy, enhancement, good first issue, help wanted, triage/ready
-- <a href="https://github.com/heygen-com/hyperframes/issues/5556">Configurable audio bitrate for renders (--audio-bitrate)</a>  <code>#5556</code> · updated: 2026-10-17 · created: 2026-10-13  
-  labels: difficulty/easy, enhancement, good first issue, help wanted, triage/ready
-
-## home-assistant/core  ⭐ 93101
+## home-assistant/core  ⭐ 93238
 [Repository](https://github.com/home-assistant/core)
 
 - <a href="https://github.com/home-assistant/core/issues/185133">Roborock map shows &quot;NO MAP&quot; until already-selected map is manually reselected</a>  <code>#185133</code> · updated: 2026-11-23 · created: 2026-10-08  
   labels: help-wanted, integration: roborock, good first issue
 
-## rtk-ai/rtk  ⭐ 90721
+## rtk-ai/rtk  ⭐ 91117
 [Repository](https://github.com/rtk-ai/rtk)
 
+- <a href="https://github.com/rtk-ai/rtk/issues/4625">OpenCode plugin only reads process.env.PATH, not Path — self-disables on Windows/Bun</a>  <code>#4625</code> · updated: 2026-12-24 · created: 2026-10-17  
+  labels: bug, good first issue, priority:high, area:cli, platform:windows
 - <a href="https://github.com/rtk-ai/rtk/issues/5124">Shadow shell decisions overstate savings: tokens_after leaves stderr out</a>  <code>#5124</code> · updated: 2026-12-01 · created: 2026-11-16  
   labels: bug, good first issue, area:cli, priority:medium
 - <a href="https://github.com/rtk-ai/rtk/issues/4525">Windows: Hermes plugin decodes rtk output as ANSI (cp936), UnicodeDecodeError leaves stdout=None and silently disables rewriting for non-GBK commands</a>  <code>#4525</code> · updated: 2026-11-24 · created: 2026-10-12  
@@ -157,8 +167,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, priority:high, area:cli
 - <a href="https://github.com/rtk-ai/rtk/issues/4824">rtk find on Windows prints mixed path separators (&#x27;a\b/&#x27;) in grouped output</a>  <code>#4824</code> · updated: 2026-10-28 · created: 2026-10-28  
   labels: bug, good first issue, priority:low, area:cli, platform:windows
-- <a href="https://github.com/rtk-ai/rtk/issues/4625">OpenCode plugin only reads process.env.PATH, not Path — self-disables on Windows/Bun</a>  <code>#4625</code> · updated: 2026-10-27 · created: 2026-10-17  
-  labels: bug, good first issue, priority:high, area:cli, platform:windows
 - <a href="https://github.com/rtk-ai/rtk/issues/4754">telemetry forget: server-side erasure always fails with 404 (/ping/erasure)</a>  <code>#4754</code> · updated: 2026-10-23 · created: 2026-10-23  
   labels: bug, good first issue, priority:high, area:security
 - <a href="https://github.com/rtk-ai/rtk/issues/4755">rtk ng build: development-configuration tables and workspaces with a library are not compacted</a>  <code>#4755</code> · updated: 2026-10-23 · created: 2026-10-23  
@@ -189,6 +197,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, area:cli, priority:medium
 - <a href="https://github.com/rtk-ai/rtk/issues/4589">rtk init --codex --uninstall says &quot;not installed (nothing to remove)&quot; and then &quot;the hook may still be registered&quot;</a>  <code>#4589</code> · updated: 2026-10-15 · created: 2026-10-15  
   labels: bug, good first issue, area:cli, priority:medium
+- <a href="https://github.com/rtk-ai/rtk/issues/4577">rtk git log --format=&lt;fmt&gt; -z cuts the NUL-separated walk to 80 characters</a>  <code>#4577</code> · updated: 2026-10-15 · created: 2026-10-15  
+  labels: bug, good first issue, area:cli, priority:medium
 - <a href="https://github.com/rtk-ai/rtk/issues/4517">disown_pair: unreachable `Arg` arm, a redundant second call, and the `&amp;!` rule applied to fish where both spellings agree</a>  <code>#4517</code> · updated: 2026-10-12 · created: 2026-10-11  
   labels: bug, good first issue, priority:low, area:cli
 - <a href="https://github.com/rtk-ai/rtk/issues/4509">hooks(ux): Use interactive mod for &quot;rtk init -g&quot;</a>  <code>#4509</code> · updated: 2026-10-11 · created: 2026-10-11  
@@ -207,8 +217,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, area:cli, priority:medium
 - <a href="https://github.com/rtk-ai/rtk/issues/4404">rtk gh issue view -c drops comments silently: the #720 passthrough checks only the long --comments flag</a>  <code>#4404</code> · updated: 2026-10-02 · created: 2026-10-02  
   labels: bug, good first issue, area:cli, priority:medium
-- <a href="https://github.com/rtk-ai/rtk/issues/4362">rtk go test -C DIR fails: -json is injected before -C</a>  <code>#4362</code> · updated: 2026-09-30 · created: 2026-09-30  
-  labels: bug, good first issue, priority:high, area:cli
 - <a href="https://github.com/rtk-ai/rtk/issues/4357">openclaw plugin: packaging fixes for OpenClaw 2026.9.6 compatibility (openclaw.extensions + activation.onStartup)</a>  <code>#4357</code> · updated: 2026-09-30 · created: 2026-09-30  
   labels: bug, good first issue, priority:high, area:config
 - <a href="https://github.com/rtk-ai/rtk/issues/4358">openclaw plugin: reads legacy api.config; verbose setting has no effect</a>  <code>#4358</code> · updated: 2026-09-30 · created: 2026-09-30  
@@ -225,52 +233,38 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, priority:low, area:cli, refactor, tests, filter
 - <a href="https://github.com/rtk-ai/rtk/issues/4298">gradlew filter drops the &quot;Configuration cache entry discarded with N problems&quot; line</a>  <code>#4298</code> · updated: 2026-09-27 · created: 2026-09-27  
   labels: bug, good first issue, filter-quality, priority:medium
-- <a href="https://github.com/rtk-ai/rtk/issues/4290">An empty `--shell=` value and a bare `rtk test` answer with an anyhow chain at exit 1, not the promised clap usage error</a>  <code>#4290</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: bug, good first issue, priority:low, area:cli
-- <a href="https://github.com/rtk-ai/rtk/issues/4289">`rtk test` does not normalise an even, non-zero negation count — returns the child&#x27;s status where a shell returns 0/1</a>  <code>#4289</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: bug, good first issue, area:cli, priority:medium
-- <a href="https://github.com/rtk-ai/rtk/issues/4251">rtk read: stdin and .pyi files skip the Python path, so `-l minimal` strips them with C-style rules</a>  <code>#4251</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: bug, good first issue, area:cli, priority:medium
-- <a href="https://github.com/rtk-ai/rtk/issues/4249">rtk read -l minimal applies C comment syntax to extensionless files: a .gitignore line `/*.log` drops the rest of the file</a>  <code>#4249</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: bug, good first issue, priority:high, area:cli
-- <a href="https://github.com/rtk-ai/rtk/issues/4237">rtk rg --files &lt;path&gt; treats the path as a pattern when stdin is a pipe</a>  <code>#4237</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: bug, good first issue, area:cli, priority:medium
-- <a href="https://github.com/rtk-ai/rtk/issues/4231">rtk diff reports legacy-encoded text as binary and drops the diff, while `rtk diff -u` on the same pair shows it</a>  <code>#4231</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: bug, good first issue, area:cli, priority:medium
 
-## career-ops-hq/career-ops  ⭐ 90001
+## career-ops-hq/career-ops  ⭐ 90554
 [Repository](https://github.com/career-ops-hq/career-ops)
 
+- <a href="https://github.com/career-ops-hq/career-ops/issues/6430">refactor(providers): careerviet and itviec carry the same city lookup twice</a>  <code>#6430</code> · updated: 2026-12-24 · created: 2026-11-03  
+  labels: good first issue, first-timers-only
 - <a href="https://github.com/career-ops-hq/career-ops/issues/6754">fix(tracker-addition): a score summary bulleted with `•` is not read</a>  <code>#6754</code> · updated: 2026-12-22 · created: 2026-11-09  
   labels: good first issue, first-timers-only
-- <a href="https://github.com/career-ops-hq/career-ops/issues/9461">refactor(providers): four providers repeat the same &quot;public named host&quot; check; move it to one module</a>  <code>#9461</code> · updated: 2026-12-21 · created: 2026-12-18  
-  labels: good first issue, first-timers-only
-- <a href="https://github.com/career-ops-hq/career-ops/issues/6430">refactor(providers): careerviet and itviec carry the same city lookup twice</a>  <code>#6430</code> · updated: 2026-12-20 · created: 2026-11-03  
-  labels: good first issue, first-timers-only
 
-## ruvnet/ruflo  ⭐ 84924
+## ruvnet/ruflo  ⭐ 85182
 [Repository](https://github.com/ruvnet/ruflo)
 
 - <a href="https://github.com/ruvnet/ruflo/issues/4775">Contributor tracker: 59 scoped issues from the 2026-11-04 deep review</a>  <code>#4775</code> · updated: 2026-12-05 · created: 2026-11-05  
   labels: help wanted, good first issue
 
-## elastic/elasticsearch  ⭐ 79646
+## elastic/elasticsearch  ⭐ 79597
 [Repository](https://github.com/elastic/elasticsearch)
 
-- <a href="https://github.com/elastic/elasticsearch/issues/164776">Implement mutateInstance inside serialisation tests</a>  <code>#164776</code> · updated: 2026-12-21 · created: 2026-11-05  
+- <a href="https://github.com/elastic/elasticsearch/issues/164776">Implement mutateInstance inside serialisation tests</a>  <code>#164776</code> · updated: 2026-12-22 · created: 2026-11-05  
   labels: >test, good first issue, help wanted, :Core/Infra/Core, Meta, Team:Core/Infra
 - <a href="https://github.com/elastic/elasticsearch/issues/167528">Change mutateInstance overrides that replace the whole instance</a>  <code>#167528</code> · updated: 2026-12-21 · created: 2026-11-25  
   labels: >test, good first issue, help wanted, :Core/Infra/Core, Meta, Team:Core/Infra
 - <a href="https://github.com/elastic/elasticsearch/issues/160433">[DOCS][Inference API] _update lists service and service_settings as required</a>  <code>#160433</code> · updated: 2026-12-20 · created: 2026-09-28  
   labels: good first issue, :SearchOrg/Inference, Team:Search - Inference
 
-## Eugeny/tabby  ⭐ 75942
+## Eugeny/tabby  ⭐ 75969
 [Repository](https://github.com/Eugeny/tabby)
 
 - <a href="https://github.com/Eugeny/tabby/issues/11889">Feature Request: Add support for named pipe / virtual serial pipe connections (e.g., VMware)</a>  <code>#11889</code> · updated: 2026-12-07 · created: 2026-11-02  
   labels: help wanted, Good first issue
 
-## Gathin23/cleanyourtv  ⭐ 65953
+## Gathin23/cleanyourtv  ⭐ 66559
 [Repository](https://github.com/Gathin23/cleanyourtv)
 
 - <a href="https://github.com/Gathin23/cleanyourtv/issues/3794">[TV] Impex 4K (Google TV 11)</a>  <code>#3794</code> · updated: 2026-12-13 · created: 2026-11-12  
@@ -286,35 +280,27 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Gathin23/cleanyourtv/issues/102">Show us what you built</a>  <code>#102</code> · updated: 2026-10-27 · created: 2026-10-19  
   labels: good first issue, showcase
 
-## keras-team/keras  ⭐ 64519
+## keras-team/keras  ⭐ 64508
 [Repository](https://github.com/keras-team/keras)
 
-- <a href="https://github.com/keras-team/keras/issues/24506">[Documentation] Describe keras.ops.in_top_k predictions as per-class scores</a>  <code>#24506</code> · updated: 2026-12-08 · created: 2026-12-05  
-  labels: type:docs, Good first issue, awaiting-pr-review
+- <a href="https://github.com/keras-team/keras/issues/24756">Duplicated &#x27;if&#x27; in hard_sigmoid and hard_silu docstrings</a>  <code>#24756</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: Good first issue, gTech-team-review-pending
 
-## tldr-pages/tldr  ⭐ 64496
-[Repository](https://github.com/tldr-pages/tldr)
-
-- <a href="https://github.com/tldr-pages/tldr/issues/24261">Documentation request megaissue</a>  <code>#24261</code> · updated: 2026-12-17 · created: 2026-09-25  
-  labels: help wanted, good first issue
-
-## penpot/penpot  ⭐ 63689
+## penpot/penpot  ⭐ 63753
 [Repository](https://github.com/penpot/penpot)
 
-- <a href="https://github.com/penpot/penpot/issues/13449">Plugin API: a 3-digit hex colour like &quot;#eee&quot; is read as &quot;#000eee&quot;</a>  <code>#13449</code> · updated: 2026-12-15 · created: 2026-12-01  
-  labels: good first issue, IOP plugins
-- <a href="https://github.com/penpot/penpot/issues/12992">Pages panel hides all pages when resized to its minimum height</a>  <code>#12992</code> · updated: 2026-12-14 · created: 2026-11-11  
-  labels: good first issue, community contribution, WG adoption
+- <a href="https://github.com/penpot/penpot/issues/12992">Pages panel hides all pages when resized to its minimum height</a>  <code>#12992</code> · updated: 2026-12-23 · created: 2026-11-11  
+  labels: good first issue, contribution welcome, WG adoption
 
-## crewAIInc/crewAI  ⭐ 62132
+## crewAIInc/crewAI  ⭐ 62241
 [Repository](https://github.com/crewAIInc/crewAI)
 
-- <a href="https://github.com/crewAIInc/crewAI/issues/8069">[BUG] Restore Flow.chat() configuration when trace finalization fails</a>  <code>#8069</code> · updated: 2026-12-21 · created: 2026-10-12  
+- <a href="https://github.com/crewAIInc/crewAI/issues/8069">[BUG] Restore Flow.chat() configuration when trace finalization fails</a>  <code>#8069</code> · updated: 2026-12-22 · created: 2026-10-12  
   labels: bug, help wanted, good first issue, llm-generated, difficulty:easy
 - <a href="https://github.com/crewAIInc/crewAI/issues/8070">[docs] Add a runnable conversational Flow persistence and restart example</a>  <code>#8070</code> · updated: 2026-12-01 · created: 2026-10-12  
   labels: documentation, help wanted, good first issue, llm-generated, difficulty:easy
 
-## rclone/rclone  ⭐ 61867
+## rclone/rclone  ⭐ 61943
 [Repository](https://github.com/rclone/rclone)
 
 - <a href="https://github.com/rclone/rclone/issues/10338">copyto/moveto: --name-transform overwrites or deletes the file at the untransformed name</a>  <code>#10338</code> · updated: 2026-11-13 · created: 2026-11-13  
@@ -324,7 +310,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/rclone/rclone/issues/10118">chunker: a failed chunk copy or move is ignored, truncating the file</a>  <code>#10118</code> · updated: 2026-10-18 · created: 2026-10-18  
   labels: bug, good first issue, Remote: Chunker
 
-## nuxt/nuxt  ⭐ 61167
+## nuxt/nuxt  ⭐ 61181
 [Repository](https://github.com/nuxt/nuxt)
 
 - <a href="https://github.com/nuxt/nuxt/issues/37325">Allow Nuxt modules to add custom type metadata to server routes</a>  <code>#37325</code> · updated: 2026-12-02 · created: 2026-11-30  
@@ -332,24 +318,22 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/nuxt/nuxt/issues/37168">NuxtAnnouncer: a fixed polite and a fixed assertive region instead of one region that switches</a>  <code>#37168</code> · updated: 2026-11-24 · created: 2026-11-19  
   labels: good first issue
 
-## run-llama/llama_index  ⭐ 53356
+## run-llama/llama_index  ⭐ 53381
 [Repository](https://github.com/run-llama/llama_index)
 
+- <a href="https://github.com/run-llama/llama_index/issues/24723">[Feature Request]: Dataset-level retrieval evaluation (batch runner, aggregate report, failure labels) after removal of aevaluate_dataset</a>  <code>#24723</code> · updated: 2026-12-24 · created: 2026-12-05  
+  labels: enhancement, good first issue, triage
+- <a href="https://github.com/run-llama/llama_index/issues/23679">[Bug]: SimplePropertyGraphStore relation upserts ignore updated properties</a>  <code>#23679</code> · updated: 2026-12-24 · created: 2026-10-23  
+  labels: good first issue
+- <a href="https://github.com/run-llama/llama_index/issues/23673">[Bug]: TextToCypherRetriever drops the user&#x27;s question during response summarization</a>  <code>#23673</code> · updated: 2026-12-24 · created: 2026-10-23  
+  labels: good first issue
 - <a href="https://github.com/run-llama/llama_index/issues/25002">Docs proposal: &#x27;Waiting on the outside world&#x27; checklist section for the deployment docs (LlamaAgents / llamactl)</a>  <code>#25002</code> · updated: 2026-12-21 · created: 2026-12-18  
   labels: good first issue
 - <a href="https://github.com/run-llama/llama_index/issues/24223">[Bug]: CorrectnessEvaluator scores an answer with no reference, though its docstring says a reference is required</a>  <code>#24223</code> · updated: 2026-12-21 · created: 2026-11-15  
   labels: good first issue
 - <a href="https://github.com/run-llama/llama_index/issues/24043">[Documentation]: local OpenAILike recipe with explicit capabilities and model discovery</a>  <code>#24043</code> · updated: 2026-12-20 · created: 2026-11-06  
   labels: good first issue
-- <a href="https://github.com/run-llama/llama_index/issues/23673">[Bug]: TextToCypherRetriever drops the user&#x27;s question during response summarization</a>  <code>#23673</code> · updated: 2026-12-20 · created: 2026-10-23  
-  labels: good first issue
-- <a href="https://github.com/run-llama/llama_index/issues/24723">[Feature Request]: Dataset-level retrieval evaluation (batch runner, aggregate report, failure labels) after removal of aevaluate_dataset</a>  <code>#24723</code> · updated: 2026-12-18 · created: 2026-12-05  
-  labels: enhancement, good first issue, triage
 - <a href="https://github.com/run-llama/llama_index/issues/23683">[Bug]: Disabled metadata still consumes splitter budget and can block ingestion</a>  <code>#23683</code> · updated: 2026-12-15 · created: 2026-10-23  
-  labels: good first issue
-- <a href="https://github.com/run-llama/llama_index/issues/23246">[Feature Request]: Memory (SQLAlchemy chat store) serves edited, replayed and re-owned messages as genuine context; aget() never signals a changed store</a>  <code>#23246</code> · updated: 2026-12-13 · created: 2026-09-25  
-  labels: enhancement, good first issue, triage
-- <a href="https://github.com/run-llama/llama_index/issues/23679">[Bug]: SimplePropertyGraphStore relation upserts ignore updated properties</a>  <code>#23679</code> · updated: 2026-12-08 · created: 2026-10-23  
   labels: good first issue
 - <a href="https://github.com/run-llama/llama_index/issues/24686">[Feature Request]: List llama-index-tools-aperiodic in LlamaHub Agent Tools</a>  <code>#24686</code> · updated: 2026-12-07 · created: 2026-12-03  
   labels: enhancement, good first issue, triage
@@ -368,7 +352,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/run-llama/llama_index/issues/23667">[Bug]: `infer_torch_device()` is missing for Intel XPU</a>  <code>#23667</code> · updated: 2026-10-27 · created: 2026-10-23  
   labels: bug, good first issue, triage
 
-## etcd-io/etcd  ⭐ 52824
+## etcd-io/etcd  ⭐ 52857
 [Repository](https://github.com/etcd-io/etcd)
 
 - <a href="https://github.com/etcd-io/etcd/issues/23011">client/pkg/transport: handle hosts without ports or with schemes in SelfCert- #22993</a>  <code>#23011</code> · updated: 2026-12-20 · created: 2026-12-02  
@@ -378,31 +362,31 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/etcd-io/etcd/issues/22763">Migrate tests/e2e/ctl_v3_lock_test.go to common testing framework</a>  <code>#22763</code> · updated: 2026-11-19 · created: 2026-11-10  
   labels: area/testing, good first issue, No AI
 
-## metabase/metabase  ⭐ 51073
+## metabase/metabase  ⭐ 51117
 [Repository](https://github.com/metabase/metabase)
 
+- <a href="https://github.com/metabase/metabase/issues/83484">Can&#x27;t select single-select dropdown filter values via keyboard</a>  <code>#83484</code> · updated: 2026-12-22 · created: 2026-10-01  
+  labels: Type:Bug, Priority:P3, .Frontend, .Needs Triage, good first issue, .Team/Gadget
 - <a href="https://github.com/metabase/metabase/issues/83643">Redundant scrollbar shows when scrolling a container that contains tooltips</a>  <code>#83643</code> · updated: 2026-12-07 · created: 2026-10-05  
   labels: Type:Bug, Priority:P3, .Frontend, .Needs Triage, good first issue, .Team/Gadget, Claude:Skip
-- <a href="https://github.com/metabase/metabase/issues/83484">Can&#x27;t select single-select dropdown filter values via keyboard</a>  <code>#83484</code> · updated: 2026-11-23 · created: 2026-10-01  
-  labels: Type:Bug, Priority:P3, .Frontend, .Needs Triage, good first issue, .Team/Gadget
 - <a href="https://github.com/metabase/metabase/issues/83439">Gauge loses all its ranges when one Min or Max is empty</a>  <code>#83439</code> · updated: 2026-11-02 · created: 2026-10-01  
   labels: Type:Bug, Priority:P3, Difficulty:Easy, .Frontend, .Needs Triage, good first issue, .Team/Gadget
 - <a href="https://github.com/metabase/metabase/issues/84219">Table editing: Description cell editor grows its row and renders behind the rows below</a>  <code>#84219</code> · updated: 2026-10-18 · created: 2026-10-12  
   labels: Type:Bug, Priority:P3, .Frontend, .Needs Triage, Querying/Actions, good first issue, .Team/Gadget
 
-## usebruno/bruno  ⭐ 48963
+## THU-MAIC/OpenMAIC  ⭐ 49117
+[Repository](https://github.com/THU-MAIC/OpenMAIC)
+
+- <a href="https://github.com/THU-MAIC/OpenMAIC/issues/1945">[Feature]: Add copy/export content function on whiteboard.</a>  <code>#1945</code> · updated: 2026-12-23 · created: 2026-10-18  
+  labels: enhancement, good first issue
+
+## usebruno/bruno  ⭐ 49005
 [Repository](https://github.com/usebruno/bruno)
 
 - <a href="https://github.com/usebruno/bruno/issues/9403">Context menu appears at wrong spot</a>  <code>#9403</code> · updated: 2026-12-15 · created: 2026-09-28  
   labels: bug, good first issue, status-tracking
 
-## THU-MAIC/OpenMAIC  ⭐ 48639
-[Repository](https://github.com/THU-MAIC/OpenMAIC)
-
-- <a href="https://github.com/THU-MAIC/OpenMAIC/issues/1945">[Feature]: Add copy/export content function on whiteboard.</a>  <code>#1945</code> · updated: 2026-12-16 · created: 2026-10-18  
-  labels: enhancement, good first issue
-
-## apache/airflow  ⭐ 48037
+## apache/airflow  ⭐ 48068
 [Repository](https://github.com/apache/airflow)
 
 - <a href="https://github.com/apache/airflow/issues/76711">PowerBI - wait for current refresh finish</a>  <code>#76711</code> · updated: 2026-12-19 · created: 2026-11-08  
@@ -414,17 +398,15 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/apache/airflow/issues/74590">Snowflake: forward workload_identity_impersonation_path to the connector</a>  <code>#74590</code> · updated: 2026-12-07 · created: 2026-10-12  
   labels: area:providers, kind:feature, good first issue, provider:snowflake
 
-## zen-browser/desktop  ⭐ 46498
+## zen-browser/desktop  ⭐ 46592
 [Repository](https://github.com/zen-browser/desktop)
 
 - <a href="https://github.com/zen-browser/desktop/issues/17468">Residue search term in Urlbar</a>  <code>#17468</code> · updated: 2026-12-22 · created: 2026-12-20  
   labels: platform: linux, good first issue, help wanted
-- <a href="https://github.com/zen-browser/desktop/issues/15557">Can not swipe between workspaces in bottom padding-block when tablist is overflowing.</a>  <code>#15557</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: platform: macOS, platform: windows, good first issue
 - <a href="https://github.com/zen-browser/desktop/issues/15993">Ctrl+L shortcut does not switch floating URL bar to current tab&#x27;s URL when triggered after Ctrl+T</a>  <code>#15993</code> · updated: 2026-12-01 · created: 2026-10-17  
   labels: platform: linux, good first issue
 
-## meteor/meteor  ⭐ 44777
+## meteor/meteor  ⭐ 44779
 [Repository](https://github.com/meteor/meteor)
 
 - <a href="https://github.com/meteor/meteor/issues/14930">Let pending Retry callbacks be cancelled with an AbortSignal</a>  <code>#14930</code> · updated: 2026-11-28 · created: 2026-10-31  
@@ -480,13 +462,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/meteor/meteor/issues/14837">Minimongo $set with undefined differs from MongoDB behavior</a>  <code>#14837</code> · updated: 2026-11-26 · created: 2026-10-12  
   labels: status: confirmed, area: minimongo, type: bug, good first issue
 
-## ManimCommunity/manim  ⭐ 44663
-[Repository](https://github.com/ManimCommunity/manim)
-
-- <a href="https://github.com/ManimCommunity/manim/issues/5032">Use `config.` instead of `config[&quot;...&quot;]` to preserve type</a>  <code>#5032</code> · updated: 2026-12-13 · created: 2026-09-25  
-  labels: good first issue, easy
-
-## ray-project/ray  ⭐ 44608
+## ray-project/ray  ⭐ 44638
 [Repository](https://github.com/ray-project/ray)
 
 - <a href="https://github.com/ray-project/ray/issues/67142">[Core] After a failed ray:// connect, a local ray.init() raises a bare AssertionError</a>  <code>#67142</code> · updated: 2026-11-22 · created: 2026-10-18  
@@ -496,26 +472,30 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ray-project/ray/issues/67129">[Core] `ray metrics launch-prometheus` doesn&#x27;t pick up new scrape targets for up to 5 minutes</a>  <code>#67129</code> · updated: 2026-10-19 · created: 2026-10-17  
   labels: good-first-issue, P3, core
 
-## lfnovo/open-notebook  ⭐ 43087
+## lfnovo/open-notebook  ⭐ 43233
 [Repository](https://github.com/lfnovo/open-notebook)
 
 - <a href="https://github.com/lfnovo/open-notebook/issues/1436">Expose the pause between dialogue turns (audio_gap_ms) on episode profiles</a>  <code>#1436</code> · updated: 2026-11-08 · created: 2026-10-04  
   labels: enhancement, good first issue, ready, area: podcast
 
-## soxoj/maigret  ⭐ 42144
-[Repository](https://github.com/soxoj/maigret)
-
-- <a href="https://github.com/soxoj/maigret/issues/3839">--with-domains looks up domains directly even when --proxy is set</a>  <code>#3839</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: bug, good first issue
-
-## llvm/llvm-project  ⭐ 41921
+## llvm/llvm-project  ⭐ 41973
 [Repository](https://github.com/llvm/llvm-project)
 
+- <a href="https://github.com/llvm/llvm-project/issues/253319">[X86] Use SchedWriteFallback to allow the WritePack classes to fallback to the WriteShuffle classes</a>  <code>#253319</code> · updated: 2026-12-25 · created: 2026-12-16  
+  labels: good first issue, backend:X86, backend:X86 Scheduler+Cost Models
+- <a href="https://github.com/llvm/llvm-project/issues/252896">[X86] Use SchedWriteFallback to have the YMM/ZMM classes to fallback to Unsupported</a>  <code>#252896</code> · updated: 2026-12-25 · created: 2026-12-15  
+  labels: good first issue, backend:X86, backend:X86 Scheduler+Cost Models
+- <a href="https://github.com/llvm/llvm-project/issues/254929">[ARM] canCreateUndefOrPoisonForTargetNode - add ARMISD::VCMP\VCMPZ handling + test coverage</a>  <code>#254929</code> · updated: 2026-12-25 · created: 2026-12-21  
+  labels: good first issue, backend:ARM
+- <a href="https://github.com/llvm/llvm-project/issues/245953">[AArch64] Misaligned nontemporal load/store lower to LDNP/STNP with -strict-align enabled</a>  <code>#245953</code> · updated: 2026-12-23 · created: 2026-11-25  
+  labels: good first issue, backend:AArch64, miscompilation
+- <a href="https://github.com/llvm/llvm-project/issues/254923">[AArch64] canCreateUndefOrPoisonForTargetNode - add AArch64ISD::ORRi handling + test coverage</a>  <code>#254923</code> · updated: 2026-12-21 · created: 2026-12-21  
+  labels: good first issue, backend:AArch64
 - <a href="https://github.com/llvm/llvm-project/issues/254661">OpenSSL benchmark slower on clang23 than gcc16 on avx512 target</a>  <code>#254661</code> · updated: 2026-12-21 · created: 2026-12-20  
   labels: good first issue, performance, optimization:AMDCPU
+- <a href="https://github.com/llvm/llvm-project/issues/254660">ZStd benchmarks slower on clang23 than gcc16 + aocc6 on avx512 target</a>  <code>#254660</code> · updated: 2026-12-21 · created: 2026-12-20  
+  labels: good first issue, performance, optimization:AMDCPU
 - <a href="https://github.com/llvm/llvm-project/issues/251048">[X86] VPMOV*2M / VPMOVM2* instructions are scheduled as cheap reg-reg moves</a>  <code>#251048</code> · updated: 2026-12-21 · created: 2026-12-10  
-  labels: good first issue, backend:X86, backend:X86 Scheduler+Cost Models
-- <a href="https://github.com/llvm/llvm-project/issues/252873">[X86] Use SchedWriteFallback to override the FADD/MUL/CMP/DIV/SQRT64 classes</a>  <code>#252873</code> · updated: 2026-12-20 · created: 2026-12-15  
   labels: good first issue, backend:X86, backend:X86 Scheduler+Cost Models
 - <a href="https://github.com/llvm/llvm-project/issues/254332">[X86] isGuaranteedNotToBeUndefOrPoisonForTargetNode - add MOVSHDUP/MOVSLDUP/MOVDDUP handling</a>  <code>#254332</code> · updated: 2026-12-19 · created: 2026-12-18  
   labels: good first issue, backend:X86
@@ -523,16 +503,12 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, backend:AMDGPU, llvm:globalisel
 - <a href="https://github.com/llvm/llvm-project/issues/248987">[InstCombine][X86] Handle basic PSIGN folds in X86InstCombineIntrinsic.cpp</a>  <code>#248987</code> · updated: 2026-12-16 · created: 2026-12-04  
   labels: good first issue, backend:X86, llvm:instcombine
-- <a href="https://github.com/llvm/llvm-project/issues/252896">[X86] Use SchedWriteFallback to have the YMM/ZMM classes to fallback to Unsupported</a>  <code>#252896</code> · updated: 2026-12-15 · created: 2026-12-15  
-  labels: good first issue, backend:X86, backend:X86 Scheduler+Cost Models
 - <a href="https://github.com/llvm/llvm-project/issues/249803">[libc][math] Adds modf function for float80</a>  <code>#249803</code> · updated: 2026-12-14 · created: 2026-12-07  
   labels: good first issue, libc
 - <a href="https://github.com/llvm/llvm-project/issues/236524">[AMDGPU][GlobalISel] inreg arguments passed in VGPRs keep a readfirstlane even when only used by VALU</a>  <code>#236524</code> · updated: 2026-12-11 · created: 2026-10-28  
   labels: good first issue, backend:AMDGPU, llvm:globalisel
 - <a href="https://github.com/llvm/llvm-project/issues/241525">[CIR][AMDGPU] Implement the remaining AMDGPU target builtins in CIRGen</a>  <code>#241525</code> · updated: 2026-12-09 · created: 2026-11-11  
   labels: good first issue, backend:AMDGPU, ClangIR
-- <a href="https://github.com/llvm/llvm-project/issues/245953">[AArch64] Misaligned nontemporal load/store lower to LDNP/STNP with -strict-align enabled</a>  <code>#245953</code> · updated: 2026-12-05 · created: 2026-11-25  
-  labels: good first issue, backend:AArch64, miscompilation
 - <a href="https://github.com/llvm/llvm-project/issues/243467">[clang] add __builtin_elementwise_mulh</a>  <code>#243467</code> · updated: 2026-12-03 · created: 2026-11-17  
   labels: enhancement, good first issue, clang:frontend
 - <a href="https://github.com/llvm/llvm-project/issues/236447">[AMDGPU][GlobalISel] Unmerge of an sgpr-&gt;vgpr copy of a 64-bit constant is not split into 32-bit constants</a>  <code>#236447</code> · updated: 2026-11-28 · created: 2026-10-28  
@@ -582,7 +558,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/llvm/llvm-project/issues/227265">[flang][OpenMP] Segfault in OmpStructureChecker::Enter(parser::Module) when modules form a USE cycle</a>  <code>#227265</code> · updated: 2026-09-29 · created: 2026-09-29  
   labels: good first issue, flang:frontend, crash, flang:openmp
 
-## TeamNewPipe/NewPipe  ⭐ 41552
+## TeamNewPipe/NewPipe  ⭐ 41613
 [Repository](https://github.com/TeamNewPipe/NewPipe)
 
 - <a href="https://github.com/TeamNewPipe/NewPipe/issues/13866">Crash on startup on Android 6.0.1: NullPointerException &quot;Attempt to read from null array&quot; in MainActivity.onCreate</a>  <code>#13866</code> · updated: 2026-12-21 · created: 2026-09-28  
@@ -590,13 +566,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/TeamNewPipe/NewPipe/issues/14065">[Dex mode] Channel name is cut</a>  <code>#14065</code> · updated: 2026-11-28 · created: 2026-11-22  
   labels: bug, good first issue, GUI
 
-## remoteintech/remote-jobs  ⭐ 41444
+## remoteintech/remote-jobs  ⭐ 41461
 [Repository](https://github.com/remoteintech/remote-jobs)
 
 - <a href="https://github.com/remoteintech/remote-jobs/issues/2295">57 company profiles missing company_size or required sections</a>  <code>#2295</code> · updated: 2026-11-14 · created: 2026-10-30  
   labels: help wanted, housekeeping, good first issue
 
-## ToolJet/ToolJet  ⭐ 41400
+## ToolJet/ToolJet  ⭐ 41408
 [Repository](https://github.com/ToolJet/ToolJet)
 
 - <a href="https://github.com/ToolJet/ToolJet/issues/18153">OpenAI logo is not visible in dark mode</a>  <code>#18153</code> · updated: 2026-12-12 · created: 2026-09-29  
@@ -612,15 +588,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ToolJet/ToolJet/issues/18152">Anthropic logo is not visible in dark mode</a>  <code>#18152</code> · updated: 2026-10-06 · created: 2026-09-29  
   labels: bug, good first issue, hacktoberfest, marketplace, community contribution
 
-## codewhale-hq/Codewhale  ⭐ 41304
-[Repository](https://github.com/codewhale-hq/Codewhale)
-
-- <a href="https://github.com/codewhale-hq/Codewhale/issues/7279">Agents over ACP: authenticated journeys and remaining controls</a>  <code>#7279</code> · updated: 2026-12-21 · created: 2026-11-10  
-  labels: help wanted, good first issue, area:sandbox, area:subagents, area:install, os:windows, tracking, area:state
-- <a href="https://github.com/codewhale-hq/Codewhale/issues/6804">号召：成立汉化组（Call to Action: Form a Chinese Localization Group）</a>  <code>#6804</code> · updated: 2026-11-23 · created: 2026-10-01  
-  labels: help wanted, good first issue, area:localization
-
-## aquasecurity/trivy  ⭐ 41278
+## aquasecurity/trivy  ⭐ 41363
 [Repository](https://github.com/aquasecurity/trivy)
 
 - <a href="https://github.com/aquasecurity/trivy/issues/11733">fix(misconf): skip AZU-0021 for PostgreSQL flexible servers 18 and later</a>  <code>#11733</code> · updated: 2026-12-17 · created: 2026-11-24  
@@ -634,19 +602,27 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/aquasecurity/trivy/issues/11411">bug(python): pylock.toml dependencies without a version are dropped from the dependency graph</a>  <code>#11411</code> · updated: 2026-10-19 · created: 2026-10-14  
   labels: kind/bug, help wanted, good first issue, scan/vulnerability
 
-## vuetifyjs/vuetify  ⭐ 41056
+## codewhale-hq/Codewhale  ⭐ 41319
+[Repository](https://github.com/codewhale-hq/Codewhale)
+
+- <a href="https://github.com/codewhale-hq/Codewhale/issues/7279">Agents over ACP: authenticated journeys and remaining controls</a>  <code>#7279</code> · updated: 2026-12-21 · created: 2026-11-10  
+  labels: help wanted, good first issue, area:sandbox, area:subagents, area:install, os:windows, tracking, area:state
+- <a href="https://github.com/codewhale-hq/Codewhale/issues/6804">号召：成立汉化组（Call to Action: Form a Chinese Localization Group）</a>  <code>#6804</code> · updated: 2026-11-23 · created: 2026-10-01  
+  labels: help wanted, good first issue, area:localization
+
+## vuetifyjs/vuetify  ⭐ 41060
 [Repository](https://github.com/vuetifyjs/vuetify)
 
 - <a href="https://github.com/vuetifyjs/vuetify/issues/23362">[Feature Request] VRangeSlider pill mode with icons</a>  <code>#23362</code> · updated: 2026-12-02 · created: 2026-11-06  
   labels: T: feature, good first issue, C: VRangeSlider
 
-## searxng/searxng  ⭐ 40737
+## searxng/searxng  ⭐ 40830
 [Repository](https://github.com/searxng/searxng)
 
 - <a href="https://github.com/searxng/searxng/issues/6997">braveapi: time range filter is sent as time_range, which the Brave API ignores (needs freshness)</a>  <code>#6997</code> · updated: 2026-12-15 · created: 2026-11-28  
   labels: good first issue
 
-## CopilotKit/CopilotKit  ⭐ 39373
+## CopilotKit/CopilotKit  ⭐ 39403
 [Repository](https://github.com/CopilotKit/CopilotKit)
 
 - <a href="https://github.com/CopilotKit/CopilotKit/issues/7638">Bug: MemoryStore treats an explicit ttlMs of 0 as no expiry, retaining entries forever</a>  <code>#7638</code> · updated: 2026-12-12 · created: 2026-10-05  
@@ -662,7 +638,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/CopilotKit/CopilotKit/issues/7590">emit_tool_calls advertises str | List[str] whitelisting that the v2 path silently ignores</a>  <code>#7590</code> · updated: 2026-12-06 · created: 2026-10-02  
   labels: good first issue
 
-## ueberdosis/tiptap  ⭐ 39360
+## ueberdosis/tiptap  ⭐ 39386
 [Repository](https://github.com/ueberdosis/tiptap)
 
 - <a href="https://github.com/ueberdosis/tiptap/issues/8468">[Markdown] Link hrefs keep HTML entities, so a URL with &amp; breaks after a round trip</a>  <code>#8468</code> · updated: 2026-12-15 · created: 2026-10-10  
@@ -670,15 +646,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ueberdosis/tiptap/issues/8432">@tiptap/extension-mention: label containing a double quote is cut off after a Markdown round-trip</a>  <code>#8432</code> · updated: 2026-10-15 · created: 2026-10-03  
   labels: status: triage, good first issue, area: markdown, complexity: easy, impact: low
 
-## servo/servo  ⭐ 39080
+## servo/servo  ⭐ 39156
 [Repository](https://github.com/servo/servo)
 
 - <a href="https://github.com/servo/servo/issues/49216">media: &lt;input type=&quot;range&quot;&gt; is not draggable in media control widget.</a>  <code>#49216</code> · updated: 2026-10-25 · created: 2026-10-24  
   labels: E-less-complex, C-assigned, A-content/media, good first issue
 
-## nextcloud/server  ⭐ 37984
+## mukul975/Anthropic-Cybersecurity-Skills  ⭐ 38154
+[Repository](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
+
+- <a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues/181">[NEW SKILL] skill-name-here</a>  <code>#181</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: good first issue, new-skill
+
+## nextcloud/server  ⭐ 38030
 [Repository](https://github.com/nextcloud/server)
 
+- <a href="https://github.com/nextcloud/server/issues/67587">Contacts menu: team filter turns the contact list into a JSON object</a>  <code>#67587</code> · updated: 2026-12-22 · created: 2026-12-03  
+  labels: bug, good first issue, 1. to develop, feature: contacts menu
 - <a href="https://github.com/nextcloud/server/issues/67351">Maintenance window is 5 hours instead of the documented 4 hours</a>  <code>#67351</code> · updated: 2026-12-21 · created: 2026-12-01  
   labels: bug, good first issue, 1. to develop
 - <a href="https://github.com/nextcloud/server/issues/65652">[Bug]: Warning produced since 35.0.2 each time `/index.php` is accessed</a>  <code>#65652</code> · updated: 2026-12-15 · created: 2026-10-17  
@@ -689,14 +673,10 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, 1. to develop, 35-feedback
 - <a href="https://github.com/nextcloud/server/issues/67518">DAV activity backend treats resource and room principals as users</a>  <code>#67518</code> · updated: 2026-12-06 · created: 2026-12-02  
   labels: bug, good first issue, 2. developing, feature: caldav, 36-feedback
-- <a href="https://github.com/nextcloud/server/issues/64787">[Bug]:  occ calendar:import stores calendar objects without the .ics suffix</a>  <code>#64787</code> · updated: 2026-12-04 · created: 2026-09-26  
-  labels: bug, good first issue, 1. to develop, feature: caldav, 35-feedback
 - <a href="https://github.com/nextcloud/server/issues/65090">[Bug]: F-34 Files: a cancelled directory fetch is logged as an error and can leave an error state behind</a>  <code>#65090</code> · updated: 2026-12-03 · created: 2026-10-03  
   labels: bug, good first issue, 1. to develop, 35-feedback
 - <a href="https://github.com/nextcloud/server/issues/67606">Files sidebar: tag creation error ignores the &quot;restrict to admins&quot; setting</a>  <code>#67606</code> · updated: 2026-12-03 · created: 2026-12-03  
   labels: bug, good first issue, 1. to develop, feature: tags
-- <a href="https://github.com/nextcloud/server/issues/67587">Contacts menu: team filter turns the contact list into a JSON object</a>  <code>#67587</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: bug, good first issue, 1. to develop, feature: contacts menu
 - <a href="https://github.com/nextcloud/server/issues/67571">[Bug]: System tag color picker remains actionable for non-admin users and fails silently with HTTP 403</a>  <code>#67571</code> · updated: 2026-12-03 · created: 2026-12-03  
   labels: bug, good first issue, 1. to develop, 33-feedback
 - <a href="https://github.com/nextcloud/server/issues/67569">`occ db:schema:check` modifies data: SchemaChecker replays `changeSchema()` against the live connection, and theming&#x27;s Version2006Date20240905111627 runs UPDATEs there</a>  <code>#67569</code> · updated: 2026-12-03 · created: 2026-12-03  
@@ -737,8 +717,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, 1. to develop, technical debt
 - <a href="https://github.com/nextcloud/server/issues/67382">config_extra_sensitive_values is not documented in config.sample.php</a>  <code>#67382</code> · updated: 2026-12-03 · created: 2026-12-01  
   labels: good first issue, 1. to develop, feature: settings
-- <a href="https://github.com/nextcloud/server/issues/67381">LDAP: next configuration prefix is computed with a string sort (s100 after s99)</a>  <code>#67381</code> · updated: 2026-12-03 · created: 2026-12-01  
-  labels: bug, good first issue, 2. developing, feature: ldap
 - <a href="https://github.com/nextcloud/server/issues/67374">auth_can_create_app_token is not documented in config.sample.php</a>  <code>#67374</code> · updated: 2026-12-03 · created: 2026-12-01  
   labels: good first issue, 2. developing, feature: authentication, technical debt
 - <a href="https://github.com/nextcloud/server/issues/67366">CertificateManager::hasCertificates() does not close the directory handle</a>  <code>#67366</code> · updated: 2026-12-03 · created: 2026-12-01  
@@ -777,6 +755,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, 1. to develop, 35-feedback
 - <a href="https://github.com/nextcloud/server/issues/66473">[Bug]: External storage (WebDAV): weak ETags W/&quot;...&quot; are stored with a leftover quote, causing 412 Precondition Failed and conflict copies</a>  <code>#66473</code> · updated: 2026-12-03 · created: 2026-11-07  
   labels: bug, good first issue, 1. to develop, 35-feedback
+- <a href="https://github.com/nextcloud/server/issues/65574">Calendar delegation: allow disabling the &quot;… on your behalf&quot; email to the calendar owner</a>  <code>#65574</code> · updated: 2026-12-03 · created: 2026-10-16  
+  labels: enhancement, good first issue, 1. to develop
 - <a href="https://github.com/nextcloud/server/issues/65507">Hide Flow user settings entry when empty</a>  <code>#65507</code> · updated: 2026-12-03 · created: 2026-10-14  
   labels: enhancement, help wanted, good first issue, 2. developing, feature: workflows
 - <a href="https://github.com/nextcloud/server/issues/65280">[Bug]: “Allow download and sync” incorrectly shown as enabled when resharing a share with downloads disabled</a>  <code>#65280</code> · updated: 2026-12-03 · created: 2026-10-07  
@@ -797,36 +777,28 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, 1. to develop, 35-feedback
 - <a href="https://github.com/nextcloud/server/issues/66480">[Bug]: External WebDAV storage — MKCOL returns HTTP 409, folder cache corruption and missing directory in Files</a>  <code>#66480</code> · updated: 2026-12-03 · created: 2026-11-08  
   labels: bug, good first issue, 1. to develop, feature: external storage, 33-feedback
-- <a href="https://github.com/nextcloud/server/issues/64763">Prompt for password when running `files_external:scan`</a>  <code>#64763</code> · updated: 2026-12-03 · created: 2026-09-25  
-  labels: enhancement, good first issue, feature: external storage, 0. Needs triage, feature: occ, 32-feedback
 
-## mukul975/Anthropic-Cybersecurity-Skills  ⭐ 37974
-[Repository](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
-
-- <a href="https://github.com/mukul975/Anthropic-Cybersecurity-Skills/issues/181">[NEW SKILL] skill-name-here</a>  <code>#181</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: good first issue, new-skill
-
-## medusajs/medusa  ⭐ 37828
+## medusajs/medusa  ⭐ 37886
 [Repository](https://github.com/medusajs/medusa)
 
-- <a href="https://github.com/medusajs/medusa/issues/16977">[Bug]: roundToCurrencyPrecision accepts negative/NaN/null amounts without validation</a>  <code>#16977</code> · updated: 2026-12-21 · created: 2026-09-24  
-  labels: good first issue, type: bug, status: needs triaging, version: 2.0, requires-team
+- <a href="https://github.com/medusajs/medusa/issues/17299">deleteCustomerAddressesStep compensation fails to restore the address (duplicate customer insert)</a>  <code>#17299</code> · updated: 2026-12-23 · created: 2026-10-15  
+  labels: good first issue, type: bug
 - <a href="https://github.com/medusajs/medusa/issues/17187">[Bug]: Left and Right arrow keys move the wrong way in the data grid, category combobox and media gallery in RTL languages</a>  <code>#17187</code> · updated: 2026-12-19 · created: 2026-10-08  
   labels: good first issue, type: bug, requires-team
-- <a href="https://github.com/medusajs/medusa/issues/16978">[Bug]: getWebhookActionAndData crashes with TypeError on non-string provider</a>  <code>#16978</code> · updated: 2026-12-17 · created: 2026-09-24  
-  labels: good first issue, type: bug, status: needs triaging, version: 2.0, requires-team
-- <a href="https://github.com/medusajs/medusa/issues/17375">[Bug]: Loyalty gift card creation rejects decimal-comma amounts with Invalid input</a>  <code>#17375</code> · updated: 2026-12-17 · created: 2026-10-20  
-  labels: good first issue, type: bug
 - <a href="https://github.com/medusajs/medusa/issues/17168">[Bug]: HttpTypes.AdminCustomerFilters is missing from phone property</a>  <code>#17168</code> · updated: 2026-12-16 · created: 2026-10-07  
   labels: good first issue, type: bug, status: needs triaging, version: 2.0, requires-team
-- <a href="https://github.com/medusajs/medusa/issues/17069">[Bug]: Promotion edit form silently swallows server errors (no toast, no message)</a>  <code>#17069</code> · updated: 2026-12-01 · created: 2026-09-29  
-  labels: good first issue, type: bug, requires-team
-- <a href="https://github.com/medusajs/medusa/issues/17299">deleteCustomerAddressesStep compensation fails to restore the address (duplicate customer insert)</a>  <code>#17299</code> · updated: 2026-12-01 · created: 2026-10-15  
-  labels: good first issue, type: bug, requires-team
 
-## FreeCAD/FreeCAD  ⭐ 36795
+## meta/astryx  ⭐ 37434
+[Repository](https://github.com/meta/astryx)
+
+- <a href="https://github.com/meta/astryx/issues/15578">Use subscribeInput instead of separate document and window listeners</a>  <code>#15578</code> · updated: 2026-12-25 · created: 2026-12-24  
+  labels: good first issue
+
+## FreeCAD/FreeCAD  ⭐ 36920
 [Repository](https://github.com/FreeCAD/FreeCAD)
 
+- <a href="https://github.com/FreeCAD/FreeCAD/issues/33133">TechDraw: Standardize the scale settings (on preferences &amp; create view)</a>  <code>#33133</code> · updated: 2026-12-23 · created: 2026-10-01  
+  labels: Mod: TechDraw, Topic: User Interface, Good first issue
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/35132">PartDesign: Deleting a body that consists of a Boolean operation between two other bodies also deletes all the nested bodies.</a>  <code>#35132</code> · updated: 2026-12-21 · created: 2026-12-17  
   labels: Mod: Part Design, Good first issue
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/34015">Sketcher: just opening a sketch sets &quot;modified&quot; status for a project</a>  <code>#34015</code> · updated: 2026-12-18 · created: 2026-10-31  
@@ -839,18 +811,14 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: Mod: Sketcher, Good first issue
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/34450">[TechDraw] Surface Finish Symbol value cannot be changed</a>  <code>#34450</code> · updated: 2026-12-07 · created: 2026-11-16  
   labels: Mod: TechDraw, Good first issue
-- <a href="https://github.com/FreeCAD/FreeCAD/issues/34159">BIM: ArchCovering should show parametric patterns on top and bottom faces</a>  <code>#34159</code> · updated: 2026-11-09 · created: 2026-11-06  
-  labels: Mod: BIM, Good first issue
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/33352">UI/UX Sketcher Text: Existing value should be preselected when editing an existing Text.</a>  <code>#33352</code> · updated: 2026-11-09 · created: 2026-10-09  
   labels: Topic: User Interface, Mod: Sketcher, Good first issue, Status: In Fork / Addon available
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/34133">&quot;Search preferences..&quot; should not show duplicate entries</a>  <code>#34133</code> · updated: 2026-11-07 · created: 2026-11-05  
   labels: Mod: Core, Good first issue, Status: Confirmed, Topic: Preferences, Status: In Fork / Addon available
-- <a href="https://github.com/FreeCAD/FreeCAD/issues/33133">TechDraw: Standardize the scale settings (on preferences &amp; create view)</a>  <code>#33133</code> · updated: 2026-10-30 · created: 2026-10-01  
-  labels: Mod: TechDraw, Topic: User Interface, Good first issue
 - <a href="https://github.com/FreeCAD/FreeCAD/issues/33067">Part: &#x27;Convert to solid&#x27; doesn&#x27;t warn when converting a mesh</a>  <code>#33067</code> · updated: 2026-10-02 · created: 2026-09-29  
   labels: Mod: Part, Topic: User Interface, Good first issue
 
-## backstage/backstage  ⭐ 35103
+## backstage/backstage  ⭐ 35120
 [Repository](https://github.com/backstage/backstage)
 
 - <a href="https://github.com/backstage/backstage/issues/37438">TechDocs: Zensical builds omit site_name and leave the reader title loading</a>  <code>#37438</code> · updated: 2026-12-15 · created: 2026-12-09  
@@ -862,35 +830,33 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/backstage/backstage/issues/36155">🐛 Bug Report: GitlabUrlReader.readTree/search serve a stale tree forever when merged commits are older than the path&#x27;s newest commit</a>  <code>#36155</code> · updated: 2026-11-17 · created: 2026-10-13  
   labels: good first issue, area:catalog, area:search, integration:gitlab
 
-## TheAlgorithms/C-Plus-Plus  ⭐ 34993
+## TheAlgorithms/C-Plus-Plus  ⭐ 34997
 [Repository](https://github.com/TheAlgorithms/C-Plus-Plus)
 
 - <a href="https://github.com/TheAlgorithms/C-Plus-Plus/issues/3234">[BUG] Doxygen does not render JAVADOC_BANNER style comments</a>  <code>#3234</code> · updated: 2026-12-21 · created: 2026-09-29  
   labels: good first issue, dont-close
 
-## jj-vcs/jj  ⭐ 32987
+## jj-vcs/jj  ⭐ 33016
 [Repository](https://github.com/jj-vcs/jj)
 
 - <a href="https://github.com/jj-vcs/jj/issues/10829">`jj diff --git` shows unnecessary context for added file</a>  <code>#10829</code> · updated: 2026-12-02 · created: 2026-12-01  
   labels: good first issue, polish🪒🐃
 
-## kubernetes/minikube  ⭐ 32312
+## kubernetes/minikube  ⭐ 32315
 [Repository](https://github.com/kubernetes/minikube)
 
-- <a href="https://github.com/kubernetes/minikube/issues/24211">stop, delete, pause, unpause: invalid `--output` value is silently ignored</a>  <code>#24211</code> · updated: 2026-12-12 · created: 2026-12-07  
+- <a href="https://github.com/kubernetes/minikube/issues/24211">stop, delete, pause, unpause: invalid `--output` value is silently ignored</a>  <code>#24211</code> · updated: 2026-12-23 · created: 2026-12-07  
   labels: help wanted, priority/important-longterm, priority/backlog, good first issue, triage/discuss
-- <a href="https://github.com/kubernetes/minikube/issues/23944">Make every curl fail on HTTP errors</a>  <code>#23944</code> · updated: 2026-10-26 · created: 2026-10-26  
+- <a href="https://github.com/kubernetes/minikube/issues/23944">Make every curl fail on HTTP errors</a>  <code>#23944</code> · updated: 2026-12-23 · created: 2026-10-26  
   labels: help wanted, area/testing, good first issue
 
-## openssl/openssl  ⭐ 31765
+## openssl/openssl  ⭐ 31791
 [Repository](https://github.com/openssl/openssl)
 
 - <a href="https://github.com/openssl/openssl/issues/34432">Non-constant-time conversion of the ECDH shared secret in ecdh_ossl.c (BN_num_bytes strips leading zeros; use BN_bn2binpad)</a>  <code>#34432</code> · updated: 2026-12-16 · created: 2026-12-14  
   labels: good first issue, help wanted, triaged: bug
 - <a href="https://github.com/openssl/openssl/issues/33689">`EVP_CIPHER_CTX_get_params()` &quot;tag&quot; on OCB, ChaCha20-Poly1305 and CCM leaves `return_size` unset and writes to NULL on a size query</a>  <code>#33689</code> · updated: 2026-12-10 · created: 2026-11-12  
   labels: branch: master, good first issue, help wanted, triaged: bug, branch: 3.5, branch: 4.0, branch: 4.1
-- <a href="https://github.com/openssl/openssl/issues/34131">test/http_test.c does not compile when strncmp is a function-like macro</a>  <code>#34131</code> · updated: 2026-12-02 · created: 2026-12-01  
-  labels: branch: master, good first issue, help wanted, triaged: bug, branch: 4.0, branch: 4.1
 - <a href="https://github.com/openssl/openssl/issues/34096">SSL_CTX_compress_certs() never compresses certificates of provider-supplied signature algorithms (e.g. ML-DSA)</a>  <code>#34096</code> · updated: 2026-12-01 · created: 2026-11-30  
   labels: branch: master, good first issue, help wanted, triaged: bug, branch: 3.5, branch: 4.0, branch: 4.1
 - <a href="https://github.com/openssl/openssl/issues/34109">genpkey, req, x509, pkey, dgst and ts exit 0 and leave an empty -out file when the output cannot be written</a>  <code>#34109</code> · updated: 2026-12-01 · created: 2026-12-01  
@@ -905,8 +871,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: branch: master, good first issue, help wanted, triaged: bug
 - <a href="https://github.com/openssl/openssl/issues/33660">s_server -unix exits on macOS while reporting the listener address</a>  <code>#33660</code> · updated: 2026-11-12 · created: 2026-11-11  
   labels: branch: master, good first issue, help wanted, branch: 3.5, branch: 4.0, branch: 4.1
-- <a href="https://github.com/openssl/openssl/issues/33665">`X509_REQ_new()` leaves the version at -1, so `X509_REQ_verify()` rejects a correctly signed request</a>  <code>#33665</code> · updated: 2026-11-12 · created: 2026-11-11  
-  labels: branch: master, good first issue, help wanted, triaged: bug, branch: 3.5, branch: 4.0, branch: 4.1
 - <a href="https://github.com/openssl/openssl/issues/33503">SM4-XTS: Incorrect ciphertext with multiple EVP_CipherUpdate calls</a>  <code>#33503</code> · updated: 2026-11-10 · created: 2026-11-03  
   labels: branch: master, good first issue, help wanted, triaged: bug, triaged: documentation, branch: 3.5, branch: 4.0, branch: 4.1
 - <a href="https://github.com/openssl/openssl/issues/33223">Windows mingw64: VPAES SEH handler is emitted into non-executable .rodata</a>  <code>#33223</code> · updated: 2026-10-19 · created: 2026-10-15  
@@ -914,56 +878,58 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/openssl/openssl/issues/33110">Decoders and i2d free private key DER buffers without clearing them</a>  <code>#33110</code> · updated: 2026-10-07 · created: 2026-10-05  
   labels: good first issue, help wanted, triaged: feature
 
-## symfony/symfony  ⭐ 31496
+## symfony/symfony  ⭐ 31508
 [Repository](https://github.com/symfony/symfony)
 
-- <a href="https://github.com/symfony/symfony/issues/69737">Missing translations for Indonesian (id)</a>  <code>#69737</code> · updated: 2026-12-22 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69752">Missing translations for Spanish (es)</a>  <code>#69752</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69752">Missing translations for Spanish (es)</a>  <code>#69752</code> · updated: 2026-12-21 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69751">Missing translations for Slovenian (sl)</a>  <code>#69751</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69731">Missing translations for Danish (da)</a>  <code>#69731</code> · updated: 2026-12-20 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69749">Missing translations for Serbian (sr_Latn)</a>  <code>#69749</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69723">Missing translations for Brazilian Portuguese (pt_BR)</a>  <code>#69723</code> · updated: 2026-12-20 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69750">Missing translations for Slovak (sk)</a>  <code>#69750</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69745">Missing translations for Portuguese (pt)</a>  <code>#69745</code> · updated: 2026-12-20 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69748">Missing translations for Serbian (sr_Cyrl)</a>  <code>#69748</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69727">Missing translations for Chinese (zh_CN)</a>  <code>#69727</code> · updated: 2026-12-20 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69745">Missing translations for Portuguese (pt)</a>  <code>#69745</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69734">Missing translations for Greek (el)</a>  <code>#69734</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69744">Missing translations for Persian (fa)</a>  <code>#69744</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69735">Missing translations for Hebrew (he)</a>  <code>#69735</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69743">Missing translations for Macedonian (mk)</a>  <code>#69743</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69736">Missing translations for Hungarian (hu)</a>  <code>#69736</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69742">Missing translations for Luxembourgish (lb)</a>  <code>#69742</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69739">Missing translations for Japanese (ja)</a>  <code>#69739</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69741">Missing translations for Latvian (lv)</a>  <code>#69741</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69738">Missing translations for Italian (it)</a>  <code>#69738</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69739">Missing translations for Japanese (ja)</a>  <code>#69739</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69740">Missing translations for Korean (ko)</a>  <code>#69740</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69738">Missing translations for Italian (it)</a>  <code>#69738</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69741">Missing translations for Latvian (lv)</a>  <code>#69741</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69736">Missing translations for Hungarian (hu)</a>  <code>#69736</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69742">Missing translations for Luxembourgish (lb)</a>  <code>#69742</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69734">Missing translations for Greek (el)</a>  <code>#69734</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69743">Missing translations for Macedonian (mk)</a>  <code>#69743</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69733">Missing translations for Estonian (et)</a>  <code>#69733</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69744">Missing translations for Persian (fa)</a>  <code>#69744</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69732">Missing translations for Dutch (nl)</a>  <code>#69732</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69748">Missing translations for Serbian (sr_Cyrl)</a>  <code>#69748</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69730">Missing translations for Czech (cs)</a>  <code>#69730</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69747">Missing translations for Russian (ru)</a>  <code>#69747</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69725">Missing translations for Catalan (ca)</a>  <code>#69725</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69749">Missing translations for Serbian (sr_Latn)</a>  <code>#69749</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69726">Missing translations for Central Kurdish (ckb)</a>  <code>#69726</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69750">Missing translations for Slovak (sk)</a>  <code>#69750</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69724">Missing translations for Bulgarian (bg)</a>  <code>#69724</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69751">Missing translations for Slovenian (sl)</a>  <code>#69751</code> · updated: 2026-12-19 · created: 2026-12-18  
+- <a href="https://github.com/symfony/symfony/issues/69722">Missing translations for Basque (eu)</a>  <code>#69722</code> · updated: 2026-12-22 · created: 2026-12-18  
+  labels: Good first issue, Help wanted, Missing translations
+- <a href="https://github.com/symfony/symfony/issues/69721">Missing translations for Armenian (hy)</a>  <code>#69721</code> · updated: 2026-12-22 · created: 2026-12-18  
+  labels: Good first issue, Help wanted, Missing translations
+- <a href="https://github.com/symfony/symfony/issues/69719">Missing translations for Albanian (sq)</a>  <code>#69719</code> · updated: 2026-12-22 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
 - <a href="https://github.com/symfony/symfony/issues/69753">Missing translations for Swedish (sv)</a>  <code>#69753</code> · updated: 2026-12-19 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
 - <a href="https://github.com/symfony/symfony/issues/69754">Missing translations for Tagalog (tl)</a>  <code>#69754</code> · updated: 2026-12-19 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69756">Missing translations for Thai (th)</a>  <code>#69756</code> · updated: 2026-12-19 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
 - <a href="https://github.com/symfony/symfony/issues/69755">Missing translations for Tajik (tg)</a>  <code>#69755</code> · updated: 2026-12-19 · created: 2026-12-18  
   labels: Good first issue, Help wanted, Missing translations
@@ -973,28 +939,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: Good first issue, Help wanted, Missing translations
 - <a href="https://github.com/symfony/symfony/issues/68435">Missing translations for Standard Moroccan Tamazight (zgh)</a>  <code>#68435</code> · updated: 2026-12-19 · created: 2026-11-25  
   labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69733">Missing translations for Estonian (et)</a>  <code>#69733</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69732">Missing translations for Dutch (nl)</a>  <code>#69732</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69730">Missing translations for Czech (cs)</a>  <code>#69730</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69728">Missing translations for Chinese (zh_TW)</a>  <code>#69728</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69725">Missing translations for Catalan (ca)</a>  <code>#69725</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69726">Missing translations for Central Kurdish (ckb)</a>  <code>#69726</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69724">Missing translations for Bulgarian (bg)</a>  <code>#69724</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69722">Missing translations for Basque (eu)</a>  <code>#69722</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69721">Missing translations for Armenian (hy)</a>  <code>#69721</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
-- <a href="https://github.com/symfony/symfony/issues/69719">Missing translations for Albanian (sq)</a>  <code>#69719</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: Good first issue, Help wanted, Missing translations
 
-## opentofu/opentofu  ⭐ 31317
+## opentofu/opentofu  ⭐ 31346
 [Repository](https://github.com/opentofu/opentofu)
 
 - <a href="https://github.com/opentofu/opentofu/issues/4851">&quot;Dependency Lock File&quot; docs needs updating for 1.12.0 behavior</a>  <code>#4851</code> · updated: 2026-12-21 · created: 2026-11-17  
@@ -1002,20 +948,34 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/opentofu/opentofu/issues/4858">Crash in `tofu init` when `aws_kms` key provider has `assume_role = null` (panic: &quot;value is null&quot;)</a>  <code>#4858</code> · updated: 2026-11-18 · created: 2026-11-18  
   labels: bug, good first issue, accepted
 
-## actualbudget/actual  ⭐ 30983
+## actualbudget/actual  ⭐ 31041
 [Repository](https://github.com/actualbudget/actual)
 
+- <a href="https://github.com/actualbudget/actual/issues/10109">Give the mobile account balance textbox an accessible name</a>  <code>#10109</code> · updated: 2026-12-24 · created: 2026-12-23  
+  labels: good first issue, help wanted, responsive, mobile
+- <a href="https://github.com/actualbudget/actual/issues/10110">Fix sign handling for pasted mobile calculator amounts</a>  <code>#10110</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: good first issue, help wanted, responsive, mobile
 - <a href="https://github.com/actualbudget/actual/issues/9415">[Bug]: safeNumber: can&#x27;t safely perform arithmetic with number</a>  <code>#9415</code> · updated: 2026-12-21 · created: 2026-11-02  
   labels: good first issue, transactions, UX
 - <a href="https://github.com/actualbudget/actual/issues/10035">Prevent payee creation during transaction import dry runs</a>  <code>#10035</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: good first issue, help wanted, API
 
-## kestra-io/kestra  ⭐ 30558
+## kestra-io/kestra  ⭐ 30602
 [Repository](https://github.com/kestra-io/kestra)
 
-- <a href="https://github.com/kestra-io/kestra/issues/23889">[Bug]: MySQL batched PurgeLogs and PurgeMetrics run all batches inside a single transaction</a>  <code>#23889</code> · updated: 2026-12-21 · created: 2026-12-16  
+- <a href="https://github.com/kestra-io/kestra/issues/24153">[Playground] Values of inputs inside a FORM are lost on the next run</a>  <code>#24153</code> · updated: 2026-12-24 · created: 2026-12-23  
+  labels: area/frontend, good first issue
+- <a href="https://github.com/kestra-io/kestra/issues/23064">Loop fails when booleans or nested lists are passed as YAML values</a>  <code>#23064</code> · updated: 2026-12-24 · created: 2026-11-24  
   labels: area/backend, good first issue
-- <a href="https://github.com/kestra-io/kestra/issues/24029">read() fails on a namespace file with a space in its name, # reads another file</a>  <code>#24029</code> · updated: 2026-12-21 · created: 2026-12-18  
+- <a href="https://github.com/kestra-io/kestra/issues/23450">[UX] Three errors a new user meets early show a regex, a Java class name, or a missing space</a>  <code>#23450</code> · updated: 2026-12-24 · created: 2026-12-03  
+  labels: area/backend, area/frontend, good first issue
+- <a href="https://github.com/kestra-io/kestra/issues/23604">Flows search: fix spacing, alignment and link contrast of the &quot;flows matched&quot; line</a>  <code>#23604</code> · updated: 2026-12-24 · created: 2026-12-08  
+  labels: area/frontend, good first issue
+- <a href="https://github.com/kestra-io/kestra/issues/24120">[Autocomplete] No suggestions for inputs, outputs and vars inside a function call or after an operator</a>  <code>#24120</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: area/frontend, good first issue
+- <a href="https://github.com/kestra-io/kestra/issues/24029">read() fails on a namespace file with a space in its name, # reads another file</a>  <code>#24029</code> · updated: 2026-12-23 · created: 2026-12-18  
+  labels: area/backend, good first issue
+- <a href="https://github.com/kestra-io/kestra/issues/23889">[Bug]: MySQL batched PurgeLogs and PurgeMetrics run all batches inside a single transaction</a>  <code>#23889</code> · updated: 2026-12-21 · created: 2026-12-16  
   labels: area/backend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/23944">Exporting selected flows downloads the unpublished draft, not the live flow</a>  <code>#23944</code> · updated: 2026-12-18 · created: 2026-12-17  
   labels: area/backend, good first issue
@@ -1027,13 +987,9 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: area/frontend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/23407">[Flows] [Jump to] Typing &quot;source&quot; shows no Flows / Source search entry</a>  <code>#23407</code> · updated: 2026-12-15 · created: 2026-12-03  
   labels: area/frontend, good first issue
-- <a href="https://github.com/kestra-io/kestra/issues/23450">[UX] Three errors a new user meets early show a regex, a Java class name, or a missing space</a>  <code>#23450</code> · updated: 2026-12-14 · created: 2026-12-03  
-  labels: area/backend, area/frontend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/23500">[Flows] Show a flow&#x27;s description on hover in the flows list</a>  <code>#23500</code> · updated: 2026-12-13 · created: 2026-12-04  
   labels: area/frontend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/21047">[Topology] Extra dot between trigger and task</a>  <code>#21047</code> · updated: 2026-12-11 · created: 2026-10-15  
-  labels: area/frontend, good first issue
-- <a href="https://github.com/kestra-io/kestra/issues/23604">Flows search: fix spacing, alignment and link contrast of the &quot;flows matched&quot; line</a>  <code>#23604</code> · updated: 2026-12-11 · created: 2026-12-08  
   labels: area/frontend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/21118">List pages show the wrong sort arrow after a refresh (Flows, Executions, Secrets)</a>  <code>#21118</code> · updated: 2026-12-05 · created: 2026-10-16  
   labels: area/frontend, good first issue
@@ -1044,8 +1000,6 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kestra-io/kestra/issues/21514">TruthUtils.isTruthy evaluates &quot;False&quot; and &quot;FALSE&quot; string literals as true breaking conditional flow tasks</a>  <code>#21514</code> · updated: 2026-11-25 · created: 2026-10-20  
   labels: area/backend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/21736">NOT_EQUALS and NOT_IN filters leave out executions and logs where the field is empty</a>  <code>#21736</code> · updated: 2026-11-25 · created: 2026-10-22  
-  labels: area/backend, good first issue
-- <a href="https://github.com/kestra-io/kestra/issues/23064">Loop fails when booleans or nested lists are passed as YAML values</a>  <code>#23064</code> · updated: 2026-11-25 · created: 2026-11-24  
   labels: area/backend, good first issue
 - <a href="https://github.com/kestra-io/kestra/issues/21730">Windows cmd: Kestra log markers are echoed with quotes and not recognized</a>  <code>#21730</code> · updated: 2026-11-21 · created: 2026-10-22  
   labels: area/backend, good first issue
@@ -1074,7 +1028,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kestra-io/kestra/issues/20665">[Bug]: Unhandled SyntaxError in useRestoreUrl crashes pages when sessionStorage contains malformed JSON</a>  <code>#20665</code> · updated: 2026-10-14 · created: 2026-10-11  
   labels: area/frontend, good first issue
 
-## modular/modular  ⭐ 30312
+## modular/modular  ⭐ 30323
 [Repository](https://github.com/modular/modular)
 
 - <a href="https://github.com/modular/modular/issues/7526">[BUG]: tcmalloc in libAsyncRTRuntimeGlobals.so segfaults on a sampled allocation (frame pointer walk without stack bounds)</a>  <code>#7526</code> · updated: 2026-12-21 · created: 2026-11-10  
@@ -1096,7 +1050,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/modular/modular/issues/7407">[BUG] `@__llvm_metadata` rejects `Int32` and `Int` values for `nvvm.minctasm`</a>  <code>#7407</code> · updated: 2026-11-10 · created: 2026-10-26  
   labels: bug, good first issue, help wanted, Team: Mojo Compiler, symptom: bad-diagnostic, compiler: backend, symptom: rejects-valid, repro: confirmed, target: any
 
-## manaflow-ai/cmux  ⭐ 29275
+## manaflow-ai/cmux  ⭐ 29318
 [Repository](https://github.com/manaflow-ai/cmux)
 
 - <a href="https://github.com/manaflow-ai/cmux/issues/15745">CLI: new-surface silently ignores unknown and missing-value flags</a>  <code>#15745</code> · updated: 2026-10-02 · created: 2026-09-29  
@@ -1104,55 +1058,61 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/manaflow-ai/cmux/issues/16193">labels sync accepts case-only duplicate names and partially applies</a>  <code>#16193</code> · updated: 2026-10-01 · created: 2026-09-30  
   labels: bug, good first issue, help wanted, S3: minor, area: build-and-ci, difficulty:1
 
-## browserbase/stagehand  ⭐ 26386
+## browserbase/stagehand  ⭐ 26419
 [Repository](https://github.com/browserbase/stagehand)
 
 - <a href="https://github.com/browserbase/stagehand/issues/3431">`browse doctor`: add a `Fix:` hint when the last browser start failed</a>  <code>#3431</code> · updated: 2026-11-10 · created: 2026-11-10  
   labels: enhancement, good first issue
 
-## cilium/cilium  ⭐ 26047
+## cilium/cilium  ⭐ 26066
 [Repository](https://github.com/cilium/cilium)
 
+- <a href="https://github.com/cilium/cilium/issues/50585">redirectpolicy: restrict address matchers to link-local IP addresses by default</a>  <code>#50585</code> · updated: 2026-12-22 · created: 2026-12-09  
+  labels: good-first-issue, area/lrp
 - <a href="https://github.com/cilium/cilium/issues/50576">hubble/resolver: consolidate LocalNodeGetter and NodeLabelsGetter into a single StateDB node watcher</a>  <code>#50576</code> · updated: 2026-12-10 · created: 2026-12-09  
   labels: good-first-issue, kind/cleanup, area/hubble
-- <a href="https://github.com/cilium/cilium/issues/50585">redirectpolicy: restrict address matchers to link-local IP addresses by default</a>  <code>#50585</code> · updated: 2026-12-10 · created: 2026-12-09  
-  labels: good-first-issue, area/lrp
 
-## super-productivity/super-productivity  ⭐ 24849
+## super-productivity/super-productivity  ⭐ 24926
 [Repository](https://github.com/super-productivity/super-productivity)
 
 - <a href="https://github.com/super-productivity/super-productivity/issues/10529">💡Short Syntax Tag Behaviour: Simple but Impactful fix</a>  <code>#10529</code> · updated: 2026-12-20 · created: 2026-10-05  
   labels: good first issue, community feedback wanted
 
-## processing/p5.js  ⭐ 24577
+## processing/p5.js  ⭐ 24609
 [Repository](https://github.com/processing/p5.js)
 
 - <a href="https://github.com/processing/p5.js/issues/9316">[p5.js 2.0+ Bug Report]: createRadio().disable(false) does not re-enable radio inputs</a>  <code>#9316</code> · updated: 2026-12-17 · created: 2026-10-22  
   labels: Area:DOM, Good First Issue, p5.js 2.0+
 
-## brave/brave-browser  ⭐ 24562
+## brave/brave-browser  ⭐ 24594
 [Repository](https://github.com/brave/brave-browser)
 
+- <a href="https://github.com/brave/brave-browser/issues/62623">Remove &quot;Check status&quot; link from payout status banner</a>  <code>#62623</code> · updated: 2026-12-22 · created: 2026-12-09  
+  labels: good first issue, feature/rewards, priority/P3, QA/Yes, release-notes/exclude, OS/Android, OS/Desktop
 - <a href="https://github.com/brave/brave-browser/issues/62283">[Code health] Remove duplicate stripping code from url_sanitizer_service</a>  <code>#62283</code> · updated: 2026-12-19 · created: 2026-11-29  
   labels: good first issue, priority/P4, dev-concern, privacy/query-filter, code-health
 - <a href="https://github.com/brave/brave-browser/issues/60317">[Vertical Tabs] Add &quot;Never&quot; and longer delay options to (brave-vertical-tab-expand-delay) flag</a>  <code>#60317</code> · updated: 2026-11-09 · created: 2026-10-30  
   labels: good first issue, priority/P5, feature-request, OS/Desktop, feature/vertical-tabs
 
-## uutils/coreutils  ⭐ 24536
+## uutils/coreutils  ⭐ 24550
 [Repository](https://github.com/uutils/coreutils)
 
+- <a href="https://github.com/uutils/coreutils/issues/15146">mknod: MAJOR/MINOR rejects hex values</a>  <code>#15146</code> · updated: 2026-12-24 · created: 2026-10-07  
+  labels: U - mknod, good first issue
+- <a href="https://github.com/uutils/coreutils/issues/15817">df: prints raw control characters in file and mount names, unlike GNU</a>  <code>#15817</code> · updated: 2026-12-24 · created: 2026-10-25  
+  labels: I - Incorrect, U - df, good first issue, oss-scanner
+- <a href="https://github.com/uutils/coreutils/issues/16497">seq: endless output when the value stops changing</a>  <code>#16497</code> · updated: 2026-12-24 · created: 2026-11-15  
+  labels: U - seq, good first issue, oss-scanner
+- <a href="https://github.com/uutils/coreutils/issues/15990">od: final offset line missing when an input file fails</a>  <code>#15990</code> · updated: 2026-12-22 · created: 2026-10-29  
+  labels: U - od, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/16646">many utilities exit 0 when a warning can&#x27;t be written to stderr</a>  <code>#16646</code> · updated: 2026-12-07 · created: 2026-11-17  
   labels: U - tail, U - du, U - numfmt, U - date, U - printf, U - cksum, U - od, U - sort, U - wc, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/16642">timeout: -k sends KILL even though the first signal already ended the command</a>  <code>#16642</code> · updated: 2026-12-06 · created: 2026-11-17  
   labels: U - timeout, good first issue, gnu testsuite
-- <a href="https://github.com/uutils/coreutils/issues/15817">df: prints raw control characters in file and mount names, unlike GNU</a>  <code>#15817</code> · updated: 2026-11-27 · created: 2026-10-25  
-  labels: I - Incorrect, U - df, good first issue, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/16436">cut: the &#x27;=&#x27; after a short option is dropped from its value</a>  <code>#16436</code> · updated: 2026-11-27 · created: 2026-11-13  
   labels: U - cut, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/14962">hostname: when domain is none, it should be outputted to stdout</a>  <code>#14962</code> · updated: 2026-11-27 · created: 2026-09-29  
   labels: U - hostname, good first issue
-- <a href="https://github.com/uutils/coreutils/issues/15146">mknod: MAJOR/MINOR rejects hex values</a>  <code>#15146</code> · updated: 2026-11-27 · created: 2026-10-07  
-  labels: U - mknod, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/15311">stty: Some Rust native test depends on system (GNU) coreutils</a>  <code>#15311</code> · updated: 2026-11-27 · created: 2026-10-13  
   labels: good first issue, U - stty
 - <a href="https://github.com/uutils/coreutils/issues/16350">csplit: --suffix-format errors differ from GNU, and %&#x27;x is accepted</a>  <code>#16350</code> · updated: 2026-11-27 · created: 2026-11-11  
@@ -1175,16 +1135,12 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, U - pr, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/16498">od: hangs instead of reporting offset overflow</a>  <code>#16498</code> · updated: 2026-11-15 · created: 2026-11-15  
   labels: U - od, good first issue, oss-scanner
-- <a href="https://github.com/uutils/coreutils/issues/16497">seq: endless output when the value stops changing</a>  <code>#16497</code> · updated: 2026-11-15 · created: 2026-11-15  
-  labels: U - seq, good first issue, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/15753">df, stat: mount points with a newline are ignored (escape not decoded)</a>  <code>#15753</code> · updated: 2026-11-12 · created: 2026-10-25  
   labels: I - Incorrect, U - stat, U - df, good first issue, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/15747">dd: drops rest of block on short write (e.g. full disk) and exits 0</a>  <code>#15747</code> · updated: 2026-11-05 · created: 2026-10-25  
   labels: I - Incorrect, U - dd, good first issue, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/16008">ls: `--block-size=0` is accepted when `--si` comes later</a>  <code>#16008</code> · updated: 2026-11-02 · created: 2026-10-29  
   labels: U - ls, good first issue
-- <a href="https://github.com/uutils/coreutils/issues/16005">numfmt: `--from` / `--invalid` do not accept unambiguous abbreviations</a>  <code>#16005</code> · updated: 2026-10-29 · created: 2026-10-29  
-  labels: U - numfmt, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/16002">mkdir: `--context` without a value should be accepted</a>  <code>#16002</code> · updated: 2026-10-29 · created: 2026-10-29  
   labels: U - install, U - mkdir, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/16001">mkdir: `-m 1,2` should be rejected as an invalid mode</a>  <code>#16001</code> · updated: 2026-10-29 · created: 2026-10-29  
@@ -1193,8 +1149,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: U - tail, U - head, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/15996">realpath: `-s -e` does not fail on a dangling symlink</a>  <code>#15996</code> · updated: 2026-10-29 · created: 2026-10-29  
   labels: U - realpath, good first issue
-- <a href="https://github.com/uutils/coreutils/issues/15990">od: final offset line missing when an input file fails</a>  <code>#15990</code> · updated: 2026-10-29 · created: 2026-10-29  
-  labels: U - od, good first issue
 - <a href="https://github.com/uutils/coreutils/issues/15768">timeout: -s KILL and -k no longer kill the whole process group</a>  <code>#15768</code> · updated: 2026-10-29 · created: 2026-10-25  
   labels: I - Incorrect, U - timeout, good first issue, oss-scanner
 - <a href="https://github.com/uutils/coreutils/issues/15738">sort: ignores temp file flush errors, silently loses lines on full TMPDIR</a>  <code>#15738</code> · updated: 2026-10-27 · created: 2026-10-25  
@@ -1222,7 +1176,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/uutils/coreutils/issues/15746">du: apparent-size total wraps on u64 overflow with huge sparse files</a>  <code>#15746</code> · updated: 2026-10-25 · created: 2026-10-25  
   labels: I - Incorrect, U - du, good first issue, oss-scanner
 
-## fosrl/pangolin  ⭐ 24358
+## fosrl/pangolin  ⭐ 24392
 [Repository](https://github.com/fosrl/pangolin)
 
 - <a href="https://github.com/fosrl/pangolin/issues/4135">Allow DNS Delegation (NS) mode for the first/base domain</a>  <code>#4135</code> · updated: 2026-12-21 · created: 2026-11-17  
@@ -1236,13 +1190,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/fosrl/pangolin/issues/4133">Domain cliping throu other content</a>  <code>#4133</code> · updated: 2026-11-23 · created: 2026-11-17  
   labels: bug, good first issue
 
-## kriasoft/react-starter-kit  ⭐ 23748
+## kriasoft/react-starter-kit  ⭐ 23750
 [Repository](https://github.com/kriasoft/react-starter-kit)
 
-- <a href="https://github.com/kriasoft/react-starter-kit/issues/2217">Replace Terraform with Opentofu or Scalr</a>  <code>#2217</code> · updated: 2026-12-20 · created: 2026-12-20  
+- <a href="https://github.com/kriasoft/react-starter-kit/issues/2217">Replace Terraform with Opentofu or Scalr</a>  <code>#2217</code> · updated: 2026-12-24 · created: 2026-12-20  
   labels: help wanted, good first issue
 
-## renovatebot/renovate  ⭐ 23608
+## renovatebot/renovate  ⭐ 23646
 [Repository](https://github.com/renovatebot/renovate)
 
 - <a href="https://github.com/renovatebot/renovate/issues/48796">pep621: extract hatch build and hook dependencies</a>  <code>#48796</code> · updated: 2026-12-10 · created: 2026-12-10  
@@ -1250,63 +1204,61 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/renovatebot/renovate/issues/48707">github-actions: reusable workflow calls in lockfile-managed workflows are never pinned</a>  <code>#48707</code> · updated: 2026-12-07 · created: 2026-12-07  
   labels: priority-3-medium, manager:github-actions, good first issue
 
-## jaegertracing/jaeger  ⭐ 23576
+## jaegertracing/jaeger  ⭐ 23584
 [Repository](https://github.com/jaegertracing/jaeger)
 
 - <a href="https://github.com/jaegertracing/jaeger/issues/9717">Retire the 16-character trace ID form and settle on 32 hex characters everywhere</a>  <code>#9717</code> · updated: 2026-12-19 · created: 2026-10-01  
   labels: help wanted, good first issue
 
-## vectordotdev/vector  ⭐ 23180
+## vectordotdev/vector  ⭐ 23212
 [Repository](https://github.com/vectordotdev/vector)
 
 - <a href="https://github.com/vectordotdev/vector/issues/26581">website: make content headings keyboard-focusable so Tab moves through the page</a>  <code>#26581</code> · updated: 2026-12-16 · created: 2026-10-07  
   labels: good first issue, domain:website
 
-## ImranR98/Obtainium  ⭐ 22949
+## zsh-users/zsh-syntax-highlighting  ⭐ 23127
+[Repository](https://github.com/zsh-users/zsh-syntax-highlighting)
+
+- <a href="https://github.com/zsh-users/zsh-syntax-highlighting/issues/1002">Named redirections highlighted as unknown-token while being typed</a>  <code>#1002</code> · updated: 2026-12-10 · created: 2026-12-10  
+  labels: Bug, good first issue
+
+## ImranR98/Obtainium  ⭐ 23050
 [Repository](https://github.com/ImranR98/Obtainium)
 
 - <a href="https://github.com/ImranR98/Obtainium/issues/3390">Feature Request: Add a Paste Button to the URL TextField</a>  <code>#3390</code> · updated: 2026-12-17 · created: 2026-10-17  
   labels: enhancement, good first issue, low priority, UI
 
-## lima-vm/lima  ⭐ 22701
-[Repository](https://github.com/lima-vm/lima)
-
-- <a href="https://github.com/lima-vm/lima/issues/5963">Make `driver.InspectStatus` return `limatype.Status` instead of string</a>  <code>#5963</code> · updated: 2026-12-07 · created: 2026-12-07  
-  labels: good first issue, priority/low, kind/refactoring, area/vmdrivers
-
-## ai-openshell/openshell  ⭐ 22673
+## ai-openshell/openshell  ⭐ 22756
 [Repository](https://github.com/ai-openshell/openshell)
 
 - <a href="https://github.com/ai-openshell/openshell/issues/6808">chore(mise): declare the tools the Gator tests need</a>  <code>#6808</code> · updated: 2026-12-22 · created: 2026-12-21  
   labels: good first issue
 
-## tangency-labs/solidcraft  ⭐ 22539
-[Repository](https://github.com/tangency-labs/solidcraft)
+## lima-vm/lima  ⭐ 22723
+[Repository](https://github.com/lima-vm/lima)
 
-- <a href="https://github.com/tangency-labs/solidcraft/issues/36349">Motion Study: with no joints in the design, the error says &#x27;add a key for a joint first&#x27; instead of &#x27;create a joint first&#x27;</a>  <code>#36349</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue, area:doc, area:ui, in progress, priority:P3
-- <a href="https://github.com/tangency-labs/solidcraft/issues/36369">History view misses the sketch behind a construction plane or point placed on a snap point</a>  <code>#36369</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue, area:ui, in progress, priority:P3
+- <a href="https://github.com/lima-vm/lima/issues/5963">Make `driver.InspectStatus` return `limatype.Status` instead of string</a>  <code>#5963</code> · updated: 2026-12-07 · created: 2026-12-07  
+  labels: good first issue, priority/low, kind/refactoring, area/vmdrivers
 
-## gleam-lang/gleam  ⭐ 22144
+## gleam-lang/gleam  ⭐ 22148
 [Repository](https://github.com/gleam-lang/gleam)
 
 - <a href="https://github.com/gleam-lang/gleam/issues/6512">Prelude TypeScript $is functions don&#x27;t narrow types</a>  <code>#6512</code> · updated: 2026-11-30 · created: 2026-11-12  
   labels: help wanted, good first issue
 
-## QwikDev/qwik  ⭐ 22087
+## QwikDev/qwik  ⭐ 22088
 [Repository](https://github.com/QwikDev/qwik)
 
 - <a href="https://github.com/QwikDev/qwik/issues/9583">Array store subscribers are not notified when an index is deleted</a>  <code>#9583</code> · updated: 2026-12-14 · created: 2026-11-22  
   labels: bug, good first issue, reactivity, P3
 
-## onnx/onnx  ⭐ 21868
+## onnx/onnx  ⭐ 21877
 [Repository](https://github.com/onnx/onnx)
 
 - <a href="https://github.com/onnx/onnx/issues/8816">Consolidate reference evaluator tests</a>  <code>#8816</code> · updated: 2026-11-18 · created: 2026-11-15  
   labels: topic: test, good first issue, module: reference implementation, contributions welcome
 
-## eclipse-theia/theia  ⭐ 21850
+## eclipse-theia/theia  ⭐ 21855
 [Repository](https://github.com/eclipse-theia/theia)
 
 - <a href="https://github.com/eclipse-theia/theia/issues/18184">Clicking absolute links in integrated terminal does not open them in an editor</a>  <code>#18184</code> · updated: 2026-12-17 · created: 2026-10-19  
@@ -1320,19 +1272,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/eclipse-theia/theia/issues/18351">FFmpeg cache mixes arm64 and x64 libraries on macOS</a>  <code>#18351</code> · updated: 2026-11-17 · created: 2026-11-10  
   labels: bug, good first issue, OS/Mac, electron-build, ffmpeg
 
-## wagtail/wagtail  ⭐ 20860
+## wagtail/wagtail  ⭐ 20937
 [Repository](https://github.com/wagtail/wagtail)
 
 - <a href="https://github.com/wagtail/wagtail/issues/14705">No GSoC on Wagtail core in 2027</a>  <code>#14705</code> · updated: 2026-10-08 · created: 2026-10-07  
   labels: good first issue, GSOC
 
-## nexu-io/openmotion  ⭐ 20625
+## nexu-io/openmotion  ⭐ 20904
 [Repository](https://github.com/nexu-io/openmotion)
 
 - <a href="https://github.com/nexu-io/openmotion/issues/841">Windows: export_request can leave a phase1 request stuck pending after EPERM rename</a>  <code>#841</code> · updated: 2026-12-11 · created: 2026-11-22  
   labels: bug, good first issue, help wanted
 
-## rizinorg/cutter  ⭐ 20416
+## rizinorg/cutter  ⭐ 20428
 [Repository](https://github.com/rizinorg/cutter)
 
 - <a href="https://github.com/rizinorg/cutter/issues/3689">use `CMakePresets.json` for all CI jobs</a>  <code>#3689</code> · updated: 2026-12-10 · created: 2026-11-26  
@@ -1340,7 +1292,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/rizinorg/cutter/issues/3684">Clean separation between local and global options</a>  <code>#3684</code> · updated: 2026-12-04 · created: 2026-11-23  
   labels: good first issue
 
-## gvisor/gvisor  ⭐ 20377
+## gvisor/gvisor  ⭐ 20410
 [Repository](https://github.com/gvisor/gvisor)
 
 - <a href="https://github.com/gvisor/gvisor/issues/16069">netstack: veth and bridge interfaces should be created down</a>  <code>#16069</code> · updated: 2026-12-01 · created: 2026-10-20  
@@ -1348,19 +1300,33 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/gvisor/gvisor/issues/16047">`madvise` returns success for an unaligned, overflowing, or unmapped range when the advice is one that gVisor ignores</a>  <code>#16047</code> · updated: 2026-11-21 · created: 2026-10-20  
   labels: type: bug, good first issue
 
-## rocketride-org/rocketride-server  ⭐ 19818
+## rocketride-org/rocketride-server  ⭐ 19803
 [Repository](https://github.com/rocketride-org/rocketride-server)
 
 - <a href="https://github.com/rocketride-org/rocketride-server/issues/2809">chore(nodes): title the text-to-speech services vendor-first (ElevenLabs, Rime, OpenAI)</a>  <code>#2809</code> · updated: 2026-11-18 · created: 2026-10-23  
   labels: good first issue, chore, module:nodes
 
-## Automattic/harper  ⭐ 18570
+## gradle/gradle  ⭐ 18984
+[Repository](https://github.com/gradle/gradle)
+
+- <a href="https://github.com/gradle/gradle/issues/40298">gradle init silently ignores --java-version for Gradle plugin builds</a>  <code>#40298</code> · updated: 2026-12-24 · created: 2026-12-14  
+  labels: a:bug, 🌳 help wanted, good first issue, in:build-init-plugin-development-templates
+
+## Automattic/harper  ⭐ 18611
 [Repository](https://github.com/Automattic/harper)
 
 - <a href="https://github.com/Automattic/harper/issues/4742">Searching for &quot;Weir&quot; on `writewithharper.com` only finds docs for WeirPacks, nothing for the Weir DSL itself</a>  <code>#4742</code> · updated: 2026-10-31 · created: 2026-10-29  
   labels: documentation, good first issue, website, weir
 
-## arc53/DocsGPT  ⭐ 18431
+## plotly/plotly.js  ⭐ 18435
+[Repository](https://github.com/plotly/plotly.js)
+
+- <a href="https://github.com/plotly/plotly.js/issues/8265">[BUG]: &quot;Log&quot; button on a labelled scattergl chart throws when the first x value is 0</a>  <code>#8265</code> · updated: 2026-12-23 · created: 2026-12-16  
+  labels: bug, good-first-issue, P3
+- <a href="https://github.com/plotly/plotly.js/issues/8117">[BUG]: contour trace updated with Plotly.react uses stale zmin/zmax</a>  <code>#8117</code> · updated: 2026-11-30 · created: 2026-10-13  
+  labels: bug, good-first-issue, P3, size: 1, ready-for-pr
+
+## arc53/DocsGPT  ⭐ 18429
 [Repository](https://github.com/arc53/DocsGPT)
 
 - <a href="https://github.com/arc53/DocsGPT/issues/2935">🚀 Feature: MotherDuck MCP connector preset</a>  <code>#2935</code> · updated: 2026-12-21 · created: 2026-10-03  
@@ -1378,15 +1344,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/arc53/DocsGPT/issues/2874">🚀 Feature: Vercel MCP connector preset</a>  <code>#2874</code> · updated: 2026-10-02 · created: 2026-10-01  
   labels: enhancement, good first issue, hacktoberfest, frontend, backend
 
-## plotly/plotly.js  ⭐ 18430
-[Repository](https://github.com/plotly/plotly.js)
-
-- <a href="https://github.com/plotly/plotly.js/issues/8265">[BUG]: &quot;Log&quot; button on a labelled scattergl chart throws when the first x value is 0</a>  <code>#8265</code> · updated: 2026-12-21 · created: 2026-12-16  
-  labels: bug, good-first-issue, P3
-- <a href="https://github.com/plotly/plotly.js/issues/8117">[BUG]: contour trace updated with Plotly.react uses stale zmin/zmax</a>  <code>#8117</code> · updated: 2026-11-30 · created: 2026-10-13  
-  labels: bug, good-first-issue, P3, size: 1, ready-for-pr
-
-## tinygo-org/tinygo  ⭐ 18262
+## tinygo-org/tinygo  ⭐ 18271
 [Repository](https://github.com/tinygo-org/tinygo)
 
 - <a href="https://github.com/tinygo-org/tinygo/issues/7332">reflect: Value.Set accepts values from unexported fields</a>  <code>#7332</code> · updated: 2026-12-19 · created: 2026-12-19  
@@ -1398,19 +1356,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/tinygo-org/tinygo/issues/6618">Global layout depends on source file names</a>  <code>#6618</code> · updated: 2026-12-03 · created: 2026-11-26  
   labels: good first issue
 
-## avante-corp/avante.nvim  ⭐ 18224
-[Repository](https://github.com/avante-corp/avante.nvim)
-
-- <a href="https://github.com/avante-corp/avante.nvim/issues/3323">structured configuration for password retreival</a>  <code>#3323</code> · updated: 2026-10-20 · created: 2026-10-20  
-  labels: enhancement, good first issue
-
-## NixOS/nix  ⭐ 18219
+## NixOS/nix  ⭐ 18237
 [Repository](https://github.com/NixOS/nix)
 
 - <a href="https://github.com/NixOS/nix/issues/16623">Make `deletePath` and `LocalStore::deleteStorePath` return statistics instead of using an out-parameter</a>  <code>#16623</code> · updated: 2026-10-28 · created: 2026-10-16  
   labels: good first issue, idea approved
 
-## coder/coder  ⭐ 17703
+## avante-corp/avante.nvim  ⭐ 18225
+[Repository](https://github.com/avante-corp/avante.nvim)
+
+- <a href="https://github.com/avante-corp/avante.nvim/issues/3323">structured configuration for password retreival</a>  <code>#3323</code> · updated: 2026-10-20 · created: 2026-10-20  
+  labels: enhancement, good first issue
+
+## coder/coder  ⭐ 17725
 [Repository](https://github.com/coder/coder)
 
 - <a href="https://github.com/coder/coder/issues/30825">bug: The coder agent is unable to connect back when an external workspace is created for another user</a>  <code>#30825</code> · updated: 2026-11-24 · created: 2026-10-15  
@@ -1420,7 +1378,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/coder/coder/issues/32263">Custom role editor offers workspace_dormant permissions that can never be granted</a>  <code>#32263</code> · updated: 2026-11-20 · created: 2026-11-16  
   labels: good first issue
 
-## apache/arrow  ⭐ 17467
+## apache/arrow  ⭐ 17474
 [Repository](https://github.com/apache/arrow)
 
 - <a href="https://github.com/apache/arrow/issues/53138">[R][Parquet] ParquetReaderProperties does not expose page_checksum_verification, so a corrupt page CRC reads silently</a>  <code>#53138</code> · updated: 2026-12-08 · created: 2026-10-10  
@@ -1428,19 +1386,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/apache/arrow/issues/51659">[R] Expose ignore_extra_columns and pad_short_rows CSV parse options</a>  <code>#51659</code> · updated: 2026-10-11 · created: 2026-09-30  
   labels: Type: enhancement, Component: R, good-first-issue
 
-## argoproj/argo-workflows  ⭐ 17171
+## argoproj/argo-workflows  ⭐ 17179
 [Repository](https://github.com/argoproj/argo-workflows)
 
 - <a href="https://github.com/argoproj/argo-workflows/issues/17666">Build the expression env once per template Replace, not once per {{=...}} tag</a>  <code>#17666</code> · updated: 2026-11-27 · created: 2026-11-27  
   labels: good first issue, area/controller, area/templating, help wanted
 
-## rust-lang/rust-analyzer  ⭐ 17136
-[Repository](https://github.com/rust-lang/rust-analyzer)
-
-- <a href="https://github.com/rust-lang/rust-analyzer/issues/23417">Add N missing match arms uses colliding bindings for struct enum variants</a>  <code>#23417</code> · updated: 2026-11-04 · created: 2026-09-25  
-  labels: good first issue, C-bug, S-blocked
-
-## suitenumerique/docs  ⭐ 17050
+## suitenumerique/docs  ⭐ 17053
 [Repository](https://github.com/suitenumerique/docs)
 
 - <a href="https://github.com/suitenumerique/docs/issues/3151">Non-members see &quot;Copy link&quot; instead of &quot;Share&quot;</a>  <code>#3151</code> · updated: 2026-12-21 · created: 2026-12-09  
@@ -1451,12 +1403,10 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, frontend
 - <a href="https://github.com/suitenumerique/docs/issues/3095">🐛(Bug) Inline math editor: caret sits a line below the placeholder</a>  <code>#3095</code> · updated: 2026-12-14 · created: 2026-11-30  
   labels: bug, good first issue, frontend, editor, blocknote-side
-- <a href="https://github.com/suitenumerique/docs/issues/3019">🐛 (bug) Don&#x27;t split the mention button in a line break</a>  <code>#3019</code> · updated: 2026-11-30 · created: 2026-11-16  
-  labels: good first issue, frontend
 - <a href="https://github.com/suitenumerique/docs/issues/3016">✨(feature)  Open document actions menu with right-click and Shift+F10</a>  <code>#3016</code> · updated: 2026-11-25 · created: 2026-11-16  
   labels: good first issue, frontend, ✅ Design approved
 
-## OpenRCT2/OpenRCT2  ⭐ 16715
+## OpenRCT2/OpenRCT2  ⭐ 16722
 [Repository](https://github.com/OpenRCT2/OpenRCT2)
 
 - <a href="https://github.com/OpenRCT2/OpenRCT2/issues/27242">Refactor tile iteration loops to TileElementsView</a>  <code>#27242</code> · updated: 2026-11-30 · created: 2026-10-04  
@@ -1464,13 +1414,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/OpenRCT2/OpenRCT2/issues/27356">Turn STREAM_SEEK_* into `enum class`</a>  <code>#27356</code> · updated: 2026-11-04 · created: 2026-10-31  
   labels: refactor, good-first-issue
 
-## quickwit-oss/tantivy  ⭐ 16618
+## quickwit-oss/tantivy  ⭐ 16637
 [Repository](https://github.com/quickwit-oss/tantivy)
 
 - <a href="https://github.com/quickwit-oss/tantivy/issues/3232">Switch winapi dependency to windows/windows-sys</a>  <code>#3232</code> · updated: 2026-11-02 · created: 2026-11-01  
   labels: good first issue
 
-## iamgio/quarkdown  ⭐ 16440
+## iamgio/quarkdown  ⭐ 16451
 [Repository](https://github.com/iamgio/quarkdown)
 
 - <a href="https://github.com/iamgio/quarkdown/issues/760">[Enhancement] AppImage and AM inclusion</a>  <code>#760</code> · updated: 2026-12-18 · created: 2026-10-24  
@@ -1478,7 +1428,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/iamgio/quarkdown/issues/796">[Enhancement] Windows ARM64 support: CI and release builds</a>  <code>#796</code> · updated: 2026-12-09 · created: 2026-12-09  
   labels: enhancement, good first issue
 
-## organicmaps/organicmaps  ⭐ 16413
+## organicmaps/organicmaps  ⭐ 16430
 [Repository](https://github.com/organicmaps/organicmaps)
 
 - <a href="https://github.com/organicmaps/organicmaps/issues/14332">Move the route save button away from the start navigation button</a>  <code>#14332</code> · updated: 2026-11-23 · created: 2026-11-22  
@@ -1488,19 +1438,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/organicmaps/organicmaps/issues/13636">Ability to add Guidepost as POI</a>  <code>#13636</code> · updated: 2026-11-12 · created: 2026-09-27  
   labels: Good first issue, Editor
 
-## quarkusio/quarkus  ⭐ 16052
+## quarkusio/quarkus  ⭐ 16061
 [Repository](https://github.com/quarkusio/quarkus)
 
 - <a href="https://github.com/quarkusio/quarkus/issues/58777">Add a “Getting Started with plain Hibernate ORM” tutorial</a>  <code>#58777</code> · updated: 2026-12-15 · created: 2026-11-25  
   labels: good first issue, area/hibernate-orm
 
-## horizon-rust/horizon  ⭐ 15663
-[Repository](https://github.com/horizon-rust/horizon)
+## cockpit-project/cockpit  ⭐ 15581
+[Repository](https://github.com/cockpit-project/cockpit)
 
-- <a href="https://github.com/horizon-rust/horizon/issues/17583">Launcher: sign-in blocked with child-account message although the account is an adult with no family group</a>  <code>#17583</code> · updated: 2026-12-20 · created: 2026-11-16  
-  labels: bug, good first issue, launcher, triaged
+- <a href="https://github.com/cockpit-project/cockpit/issues/23847">shell: on mobile, tapping the navigation search field closes the menu</a>  <code>#23847</code> · updated: 2026-11-20 · created: 2026-10-19  
+  labels: good-first-issue, bug, page:shell
 
-## corsairdev/corsair  ⭐ 15564
+## corsairdev/corsair  ⭐ 15547
 [Repository](https://github.com/corsairdev/corsair)
 
 - <a href="https://github.com/corsairdev/corsair/issues/1778">Gmail usersGetProfile has schemas but no runtime endpoint</a>  <code>#1778</code> · updated: 2026-11-27 · created: 2026-09-28  
@@ -1526,59 +1476,55 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/corsairdev/corsair/issues/1776">CLI http rejects ports with surrounding whitespace</a>  <code>#1776</code> · updated: 2026-09-28 · created: 2026-09-28  
   labels: bug, good first issue, difficulty: easy
 
-## cockpit-project/cockpit  ⭐ 15561
-[Repository](https://github.com/cockpit-project/cockpit)
-
-- <a href="https://github.com/cockpit-project/cockpit/issues/23847">shell: on mobile, tapping the navigation search field closes the menu</a>  <code>#23847</code> · updated: 2026-11-20 · created: 2026-10-19  
-  labels: good-first-issue, bug, page:shell
-
-## semantica-agi/semantica  ⭐ 15158
+## semantica-agi/semantica  ⭐ 15177
 [Repository](https://github.com/semantica-agi/semantica)
 
 - <a href="https://github.com/semantica-agi/semantica/issues/2044">[FEATURE] Add Cheaper Inference as an LLM provider</a>  <code>#2044</code> · updated: 2026-12-20 · created: 2026-10-19  
   labels: enhancement, good first issue, integration
 
-## tonhowtf/omniget  ⭐ 15042
+## tonhowtf/omniget  ⭐ 15101
 [Repository](https://github.com/tonhowtf/omniget)
 
 - <a href="https://github.com/tonhowtf/omniget/issues/449">Native speakers wanted: read the interface in your language</a>  <code>#449</code> · updated: 2026-12-13 · created: 2026-11-20  
   labels: help wanted, good first issue
 
-## kunkundi/crossdesk  ⭐ 14647
+## kunkundi/crossdesk  ⭐ 14870
 [Repository](https://github.com/kunkundi/crossdesk)
 
 - <a href="https://github.com/kunkundi/crossdesk/issues/643">[RFC] 桌面端 UI 视觉现代化演进方案（Slint Token 焕新、缩略图卡片网格、深色模式与 macOS 质感打磨）</a>  <code>#643</code> · updated: 2026-12-04 · created: 2026-12-03  
   labels: enhancement, good first issue
 
-## apache/dolphinscheduler  ⭐ 14600
+## apache/dolphinscheduler  ⭐ 14601
 [Repository](https://github.com/apache/dolphinscheduler)
 
 - <a href="https://github.com/apache/dolphinscheduler/issues/18700">[Improvement][APIServer][3.4.3] Task Instance page data loading time out.</a>  <code>#18700</code> · updated: 2026-11-30 · created: 2026-10-13  
   labels: good first issue, improvement, backend
 
-## BasedHardware/omi  ⭐ 14223
+## BasedHardware/omi  ⭐ 14247
 [Repository](https://github.com/BasedHardware/omi)
 
 - <a href="https://github.com/BasedHardware/omi/issues/19569">Cleanup: leftover references to memory modules deleted in #12697</a>  <code>#19569</code> · updated: 2026-10-11 · created: 2026-09-28  
   labels: good first issue, backend, intelligence, p3, chore, tech debt
 
-## opensearch-project/OpenSearch  ⭐ 14177
+## opensearch-project/OpenSearch  ⭐ 14190
 [Repository](https://github.com/opensearch-project/OpenSearch)
 
+- <a href="https://github.com/opensearch-project/OpenSearch/issues/23819">[Feature Request] Expose Lucene&#x27;s CJK width char filter and Japanese small-kana (sutegana) filters</a>  <code>#23819</code> · updated: 2026-12-03 · created: 2026-12-02  
+  labels: good first issue, Search:Relevance
 - <a href="https://github.com/opensearch-project/OpenSearch/issues/23777">[BUG] Descending sort on a wildcard field returns ascending order (3.10.0)</a>  <code>#23777</code> · updated: 2026-12-02 · created: 2026-11-30  
   labels: good first issue, Search
 
-## openvinotoolkit/openvino  ⭐ 13914
+## openvinotoolkit/openvino  ⭐ 13932
 [Repository](https://github.com/openvinotoolkit/openvino)
 
+- <a href="https://github.com/openvinotoolkit/openvino/issues/40296">[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant</a>  <code>#40296</code> · updated: 2026-12-23 · created: 2026-11-25  
+  labels: good first issue
+- <a href="https://github.com/openvinotoolkit/openvino/issues/39340">[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions</a>  <code>#39340</code> · updated: 2026-12-23 · created: 2026-10-29  
+  labels: bug, good first issue, support_request
 - <a href="https://github.com/openvinotoolkit/openvino/issues/39327">[Bug]: [CPU] CompiledModel::release_memory() keeps the Loop DynamicBuffer, the oneDNN scratchpad and StridedSlice index buffers sized by an earlier large input</a>  <code>#39327</code> · updated: 2026-12-20 · created: 2026-10-29  
   labels: good first issue
-- <a href="https://github.com/openvinotoolkit/openvino/issues/40296">[CPU] Avoid redundant shape inference in BatchToSpace and SpaceToBatch when attribute inputs are constant</a>  <code>#40296</code> · updated: 2026-12-20 · created: 2026-11-25  
-  labels: good first issue
-- <a href="https://github.com/openvinotoolkit/openvino/issues/39340">[Bug]:[GPU] IncreasePositionIdsPrecision does not cover YaRN RoPE: rotary angles stay fp16, wrong outputs at long positions</a>  <code>#39340</code> · updated: 2026-12-20 · created: 2026-10-29  
-  labels: bug, good first issue, support_request
 
-## github-linguist/linguist  ⭐ 13860
+## github-linguist/linguist  ⭐ 13907
 [Repository](https://github.com/github-linguist/linguist)
 
 - <a href="https://github.com/github-linguist/linguist/issues/8420">Request new language Delta Controls GCL+</a>  <code>#8420</code> · updated: 2026-12-18 · created: 2026-12-18  
@@ -1588,17 +1534,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/github-linguist/linguist/issues/8353">Add support for Magma (computational algebra system)</a>  <code>#8353</code> · updated: 2026-11-21 · created: 2026-11-21  
   labels: Add Language, Good First Issue
 
-## rust-lang/rust-clippy  ⭐ 13779
+## rust-lang/rust-clippy  ⭐ 13788
 [Repository](https://github.com/rust-lang/rust-clippy)
 
 - <a href="https://github.com/rust-lang/rust-clippy/issues/18043">`disallowed_methods` fires inside a macro defined in another crate, where the calling crate cannot change the code</a>  <code>#18043</code> · updated: 2026-12-22 · created: 2026-11-11  
   labels: C-bug, good first issue, I-false-positive
 - <a href="https://github.com/rust-lang/rust-clippy/issues/17911">`doc_markdown` lints generated doc text when a proc macro gives it a user span</a>  <code>#17911</code> · updated: 2026-12-20 · created: 2026-10-23  
   labels: C-bug, good first issue, T-macros, I-false-positive
-- <a href="https://github.com/rust-lang/rust-clippy/issues/17779">Lint for replacing `x.strip_[prefix/suffix](...).unwrap_or(x)` with `x.trim_[prefix/suffix](...)`</a>  <code>#17779</code> · updated: 2026-12-18 · created: 2026-09-24  
-  labels: good first issue, A-lint
-- <a href="https://github.com/rust-lang/rust-clippy/issues/17792">unnecessary_fold: suggest bool bitwise ops</a>  <code>#17792</code> · updated: 2026-12-18 · created: 2026-09-26  
-  labels: good first issue, C-enhancement, D-confusing
 - <a href="https://github.com/rust-lang/rust-clippy/issues/17831">automatic fix tries to remove #[async_recursion] annotation</a>  <code>#17831</code> · updated: 2026-12-18 · created: 2026-10-01  
   labels: C-bug, good first issue, I-suggestion-causes-error, D-confusing, I-false-positive
 - <a href="https://github.com/rust-lang/rust-clippy/issues/17913">False positive `unnecessary_to_owned` with non-str `split` methods</a>  <code>#17913</code> · updated: 2026-12-18 · created: 2026-10-23  
@@ -1628,13 +1570,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/rust-lang/rust-clippy/issues/18246">Prohibit boolean and with true</a>  <code>#18246</code> · updated: 2026-12-18 · created: 2026-12-13  
   labels: C-bug, good first issue, I-false-negative
 
-## CleverRaven/Cataclysm-DDA  ⭐ 13690
+## altic-dev/FluidVoice  ⭐ 13783
+[Repository](https://github.com/altic-dev/FluidVoice)
+
+- <a href="https://github.com/altic-dev/FluidVoice/issues/1573">[BUG] Command Mode fails with Gemini 3/4 models (HTTP 400: missing thought_signature in functionCall parts)</a>  <code>#1573</code> · updated: 2026-12-23 · created: 2026-12-15  
+  labels: bug, good first issue
+
+## CleverRaven/Cataclysm-DDA  ⭐ 13702
 [Repository](https://github.com/CleverRaven/Cataclysm-DDA)
 
 - <a href="https://github.com/CleverRaven/Cataclysm-DDA/issues/89316">Krecks seem to do blunt/bash damage despite being described as &quot;biting&quot; you, and leave bruises with no scratches.</a>  <code>#89316</code> · updated: 2026-11-20 · created: 2026-10-27  
   labels: Good First Issue, (S2 - Confirmed), [JSON]
 
-## trinodb/trino  ⭐ 13622
+## trinodb/trino  ⭐ 13628
 [Repository](https://github.com/trinodb/trino)
 
 - <a href="https://github.com/trinodb/trino/issues/31506">Locale formatting issue in CLI</a>  <code>#31506</code> · updated: 2026-12-19 · created: 2026-10-08  
@@ -1646,7 +1594,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/trinodb/trino/issues/32413">Expose JMX stats for Iceberg TableMetadataCache</a>  <code>#32413</code> · updated: 2026-11-26 · created: 2026-11-26  
   labels: good first issue
 
-## seerr-team/seerr  ⭐ 13600
+## seerr-team/seerr  ⭐ 13621
 [Repository](https://github.com/seerr-team/seerr)
 
 - <a href="https://github.com/seerr-team/seerr/issues/3726">Declined filter on requests field</a>  <code>#3726</code> · updated: 2026-11-17 · created: 2026-11-17  
@@ -1654,13 +1602,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/seerr-team/seerr/issues/3592">Allow users over their request quota to submit requests for admin approval</a>  <code>#3592</code> · updated: 2026-10-07 · created: 2026-10-05  
   labels: enhancement, good first issue
 
-## thaw-app/Thaw  ⭐ 13366
+## thaw-app/Thaw  ⭐ 13405
 [Repository](https://github.com/thaw-app/Thaw)
 
-- <a href="https://github.com/thaw-app/Thaw/issues/1788">[Help wanted] Open work from the December review: tests, Sonar, Punkto, small bugs and CI</a>  <code>#1788</code> · updated: 2026-12-19 · created: 2026-12-05  
+- <a href="https://github.com/thaw-app/Thaw/issues/1788">[Help wanted] Open work from the December review: tests, Sonar, Punkto, small bugs and CI</a>  <code>#1788</code> · updated: 2026-12-24 · created: 2026-12-05  
   labels: help wanted, good first issue, keep open, punkto
 
-## Pumpkin-MC/Pumpkin  ⭐ 13363
+## Pumpkin-MC/Pumpkin  ⭐ 13381
 [Repository](https://github.com/Pumpkin-MC/Pumpkin)
 
 - <a href="https://github.com/Pumpkin-MC/Pumpkin/issues/4484">Gamerule immediate_respawn non-functioning</a>  <code>#4484</code> · updated: 2026-11-26 · created: 2026-11-05  
@@ -1680,7 +1628,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Pumpkin-MC/Pumpkin/issues/4358">Console /say and /msg are not written to the server log</a>  <code>#4358</code> · updated: 2026-11-12 · created: 2026-10-27  
   labels: bug, good first issue, Java Edition, command
 
-## mozilla-mobile/firefox-ios  ⭐ 13090
+## mozilla-mobile/firefox-ios  ⭐ 13092
 [Repository](https://github.com/mozilla-mobile/firefox-ios)
 
 - <a href="https://github.com/mozilla-mobile/firefox-ios/issues/35865">#35865 ⁃ Recently closed tabs heading not distinct from History</a>  <code>#35865</code> · updated: 2026-12-08 · created: 2026-09-30  
@@ -1690,19 +1638,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/mozilla-mobile/firefox-ios/issues/36579">#36579 ⁃ [iPad] Empty 56pt keyboard accessory bar on iOS 26 reserves space and blocks touches above the keyboard</a>  <code>#36579</code> · updated: 2026-11-19 · created: 2026-11-13  
   labels: contributor-ok, good-first-issue
 
-## Heroic-Games-Launcher/HeroicGamesLauncher  ⭐ 12972
+## Heroic-Games-Launcher/HeroicGamesLauncher  ⭐ 13000
 [Repository](https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher)
 
 - <a href="https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/issues/6097">Add a PCGamingWiki link to the game menu</a>  <code>#6097</code> · updated: 2026-11-24 · created: 2026-11-19  
   labels: good first issue, feature-request, Linux
 
-## Jeffallan/claude-skills  ⭐ 12766
+## Jeffallan/claude-skills  ⭐ 12794
 [Repository](https://github.com/Jeffallan/claude-skills)
 
 - <a href="https://github.com/Jeffallan/claude-skills/issues/354">Record upstream docs and version baseline in metadata for 41 skills</a>  <code>#354</code> · updated: 2026-12-05 · created: 2026-11-26  
   labels: good first issue, skill-enhancement
 
-## LMCache/LMCache  ⭐ 12677
+## LMCache/LMCache  ⭐ 12695
 [Repository](https://github.com/LMCache/LMCache)
 
 - <a href="https://github.com/LMCache/LMCache/issues/5730">[good-first-issue] distributed: convert Bigtable L2 adapter logging to %-format</a>  <code>#5730</code> · updated: 2026-11-07 · created: 2026-10-14  
@@ -1712,7 +1660,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/LMCache/LMCache/issues/5402">[good-first-issue] tests: make flaky vllm_bench throughput comparisons reproducible</a>  <code>#5402</code> · updated: 2026-10-30 · created: 2026-09-29  
   labels: good first issue, help wanted, Testing, onboarding-2026
 
-## meshery/meshery  ⭐ 12628
+## meshery/meshery  ⭐ 12670
 [Repository](https://github.com/meshery/meshery)
 
 - <a href="https://github.com/meshery/meshery/issues/25577">[Server] Return HTTP 400 for malformed pattern_file in PatternFileHandler</a>  <code>#25577</code> · updated: 2026-12-21 · created: 2026-12-13  
@@ -1724,26 +1672,26 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/meshery/meshery/issues/24135">[mesheryctl] system dashboard panics when the external endpoint is unavailable</a>  <code>#24135</code> · updated: 2026-11-25 · created: 2026-11-22  
   labels: kind/bug, good first issue, component/mesheryctl, language/go
 
-## jason5ng32/MyIP  ⭐ 12614
+## jason5ng32/MyIP  ⭐ 12634
 [Repository](https://github.com/jason5ng32/MyIP)
 
-- <a href="https://github.com/jason5ng32/MyIP/issues/513">Service Status: add a status page for a service you rely on</a>  <code>#513</code> · updated: 2026-12-22 · created: 2026-10-22  
+- <a href="https://github.com/jason5ng32/MyIP/issues/513">Service Status: add a status page for a service you rely on</a>  <code>#513</code> · updated: 2026-12-25 · created: 2026-10-22  
   labels: enhancement, good first issue, hacktoberfest
 - <a href="https://github.com/jason5ng32/MyIP/issues/514">Ad &amp; Tracker Blocking Test: add a vendor the test doesn&#x27;t cover yet</a>  <code>#514</code> · updated: 2026-12-22 · created: 2026-10-22  
   labels: enhancement, good first issue, hacktoberfest
 - <a href="https://github.com/jason5ng32/MyIP/issues/515">Connectivity test: review the country list for where you live</a>  <code>#515</code> · updated: 2026-12-06 · created: 2026-10-22  
   labels: enhancement, good first issue, hacktoberfest
 
-## simplifaisoul/osiris  ⭐ 12536
+## simplifaisoul/osiris  ⭐ 12620
 [Repository](https://github.com/simplifaisoul/osiris)
 
 - <a href="https://github.com/simplifaisoul/osiris/issues/525">CCTV live feeds not displaying and maritime vessels missing</a>  <code>#525</code> · updated: 2026-12-03 · created: 2026-12-01  
   labels: good first issue, Triage, To-Review
 
-## ankidroid/Anki-Android  ⭐ 12525
+## ankidroid/Anki-Android  ⭐ 12537
 [Repository](https://github.com/ankidroid/Anki-Android)
 
-- <a href="https://github.com/ankidroid/Anki-Android/issues/22442">docs: add source comments to default config values from upstream Anki</a>  <code>#22442</code> · updated: 2026-12-21 · created: 2026-10-11  
+- <a href="https://github.com/ankidroid/Anki-Android/issues/22442">docs: add source comments to default config values from upstream Anki</a>  <code>#22442</code> · updated: 2026-12-23 · created: 2026-10-11  
   labels: Good First Issue, Docs
 - <a href="https://github.com/ankidroid/Anki-Android/issues/22951">Make the input stepper dialogs consistent</a>  <code>#22951</code> · updated: 2026-12-19 · created: 2026-11-04  
   labels: Good First Issue
@@ -1754,13 +1702,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ankidroid/Anki-Android/issues/22163">IDE Lint: limit test names</a>  <code>#22163</code> · updated: 2026-11-10 · created: 2026-09-28  
   labels: Good First Issue, Lint
 
-## PlayCover/PlayCover  ⭐ 12314
+## PlayCover/PlayCover  ⭐ 12324
 [Repository](https://github.com/PlayCover/PlayCover)
 
 - <a href="https://github.com/PlayCover/PlayCover/issues/2308">[Bug]: &quot;New Version Available&quot; alert shows on every launch when the source version contains a build suffix</a>  <code>#2308</code> · updated: 2026-12-04 · created: 2026-12-03  
   labels: good first issue
 
-## OpenRefine/OpenRefine  ⭐ 12253
+## OpenRefine/OpenRefine  ⭐ 12262
 [Repository](https://github.com/OpenRefine/OpenRefine)
 
 - <a href="https://github.com/OpenRefine/OpenRefine/issues/8150">Implement locale plural forms</a>  <code>#8150</code> · updated: 2026-12-22 · created: 2026-12-13  
@@ -1768,7 +1716,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/OpenRefine/OpenRefine/issues/8019">Inform user about Wikidata&#x27;s new mass-editing policy</a>  <code>#8019</code> · updated: 2026-12-17 · created: 2026-10-14  
   labels: Type: Feature Request, Good First Issue
 
-## kubescape/kubescape  ⭐ 12071
+## kubescape/kubescape  ⭐ 12079
 [Repository](https://github.com/kubescape/kubescape)
 
 - <a href="https://github.com/kubescape/kubescape/issues/6450">Add `find_workloads_by_package` to the MCP server</a>  <code>#6450</code> · updated: 2026-12-21 · created: 2026-12-08  
@@ -1776,15 +1724,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kubescape/kubescape/issues/6452">Docs: &quot;What should I fix first?&quot; with Kubescape and an MCP client</a>  <code>#6452</code> · updated: 2026-12-11 · created: 2026-12-08  
   labels: good first issue, help wanted
 
-## flxzt/rnote  ⭐ 12009
+## flxzt/rnote  ⭐ 12020
 [Repository](https://github.com/flxzt/rnote)
 
 - <a href="https://github.com/flxzt/rnote/issues/1866">Confirmation dialog for deleting workspaces</a>  <code>#1866</code> · updated: 2026-10-25 · created: 2026-10-05  
   labels: enhancement, good first issue
 
-## devicons/devicon  ⭐ 11895
+## devicons/devicon  ⭐ 11899
 [Repository](https://github.com/devicons/devicon)
 
+- <a href="https://github.com/devicons/devicon/issues/2993">[ICON REQUEST]: shipwright</a>  <code>#2993</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: request:icon, good first issue, in-develop
+- <a href="https://github.com/devicons/devicon/issues/2992">[ICON REQUEST]: umami</a>  <code>#2992</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: request:icon, good first issue, in-develop
 - <a href="https://github.com/devicons/devicon/issues/2818">[ICON REQUEST]: prisma update</a>  <code>#2818</code> · updated: 2026-12-16 · created: 2026-10-29  
   labels: request:icon, good first issue, in-develop
 - <a href="https://github.com/devicons/devicon/issues/2911">[ICON REQUEST]: rstan</a>  <code>#2911</code> · updated: 2026-12-16 · created: 2026-11-21  
@@ -1798,7 +1750,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/devicons/devicon/issues/2848">[ICON REQUEST]: checkmk</a>  <code>#2848</code> · updated: 2026-11-09 · created: 2026-11-05  
   labels: request:icon, good first issue, in-develop
 
-## PipedreamHQ/pipedream  ⭐ 11814
+## PipedreamHQ/pipedream  ⭐ 11818
 [Repository](https://github.com/PipedreamHQ/pipedream)
 
 - <a href="https://github.com/PipedreamHQ/pipedream/issues/22694">[ACTION] Zoho Mail: Expand MCP &amp; action coverage for full browser-parity mailbox management</a>  <code>#22694</code> · updated: 2026-11-29 · created: 2026-11-29  
@@ -1820,6 +1772,12 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/PipedreamHQ/pipedream/issues/22275">[ACTION]</a>  <code>#22275</code> · updated: 2026-10-16 · created: 2026-10-16  
   labels: enhancement, help wanted, good first issue, action
 
+## siderolabs/talos  ⭐ 11780
+[Repository](https://github.com/siderolabs/talos)
+
+- <a href="https://github.com/siderolabs/talos/issues/15340">Feature request: offline Kubernetes/Talos version compatibility check (for CI)</a>  <code>#15340</code> · updated: 2026-12-25 · created: 2026-12-17  
+  labels: good first issue
+
 ## owncast/owncast  ⭐ 11779
 [Repository](https://github.com/owncast/owncast)
 
@@ -1830,31 +1788,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/owncast/owncast/issues/5237">Chat slur filter can be bypassed using JSON Unicode escapes</a>  <code>#5237</code> · updated: 2026-11-09 · created: 2026-11-08  
   labels: good first issue, chat, go backend
 
-## siderolabs/talos  ⭐ 11751
-[Repository](https://github.com/siderolabs/talos)
-
-- <a href="https://github.com/siderolabs/talos/issues/15340">Feature request: offline Kubernetes/Talos version compatibility check (for CI)</a>  <code>#15340</code> · updated: 2026-12-18 · created: 2026-12-17  
-  labels: good first issue
-
-## recloudstream/cloudstream  ⭐ 11704
+## recloudstream/cloudstream  ⭐ 11737
 [Repository](https://github.com/recloudstream/cloudstream)
 
 - <a href="https://github.com/recloudstream/cloudstream/issues/3396">Show a Red Dot for Newly Added Sources</a>  <code>#3396</code> · updated: 2026-12-21 · created: 2026-12-10  
   labels: enhancement, good first issue
 
-## h5bp/server-configs-nginx  ⭐ 11570
+## h5bp/server-configs-nginx  ⭐ 11565
 [Repository](https://github.com/h5bp/server-configs-nginx)
 
 - <a href="https://github.com/h5bp/server-configs-nginx/issues/375">TLS policies: X25519MLKEM768 is allowed but not preferred (use &quot;/&quot; instead of &quot;:&quot;)</a>  <code>#375</code> · updated: 2026-12-20 · created: 2026-12-19  
   labels: enhancement, good first issue
 
-## dotnet/BenchmarkDotNet  ⭐ 11546
+## dotnet/BenchmarkDotNet  ⭐ 11547
 [Repository](https://github.com/dotnet/BenchmarkDotNet)
 
 - <a href="https://github.com/dotnet/BenchmarkDotNet/issues/3343">Introduce a suppressor for CA1515</a>  <code>#3343</code> · updated: 2026-11-20 · created: 2026-11-20  
   labels: up-for-grabs, Area:Analysers, good first issue
 
-## PrismLauncher/PrismLauncher  ⭐ 11455
+## PrismLauncher/PrismLauncher  ⭐ 11480
 [Repository](https://github.com/PrismLauncher/PrismLauncher)
 
 - <a href="https://github.com/PrismLauncher/PrismLauncher/issues/6472">UI/UX: Allow quickly changing instance sorting</a>  <code>#6472</code> · updated: 2026-12-21 · created: 2026-11-12  
@@ -1862,7 +1814,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/PrismLauncher/PrismLauncher/issues/6719">The mods in the modlist are in the wrong order</a>  <code>#6719</code> · updated: 2026-12-21 · created: 2026-12-20  
   labels: complexity: low, priority: low, bug: confirmed, good first issue
 
-## mautic/mautic  ⭐ 11269
+## mautic/mautic  ⭐ 11279
 [Repository](https://github.com/mautic/mautic)
 
 - <a href="https://github.com/mautic/mautic/issues/18728">Segment details page counts pending contacts for every email that uses the segment</a>  <code>#18728</code> · updated: 2026-12-20 · created: 2026-12-18  
@@ -1884,19 +1836,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/mautic/mautic/issues/18329">Configuration unsaved-changes guard misses file selections</a>  <code>#18329</code> · updated: 2026-11-24 · created: 2026-11-23  
   labels: T1, bug, user-interface, configuration, good first issue
 
-## hashicorp/terraform-provider-aws  ⭐ 11182
+## DeanChensj/jiangshan-map  ⭐ 11199
+[Repository](https://github.com/DeanChensj/jiangshan-map)
+
+- <a href="https://github.com/DeanChensj/jiangshan-map/issues/309">[Good First Issue] 众包校勘：为历史大事、地标事件与人物行迹补充史籍出处 / Add historical sources for milestones, events &amp; figures</a>  <code>#309</code> · updated: 2026-12-24 · created: 2026-11-07  
+  labels: help wanted, good first issue
+
+## hashicorp/terraform-provider-aws  ⭐ 11185
 [Repository](https://github.com/hashicorp/terraform-provider-aws)
 
 - <a href="https://github.com/hashicorp/terraform-provider-aws/issues/51031">r/aws_guardduty_publishing_destination: Add `expected_bucket_owner`</a>  <code>#51031</code> · updated: 2026-11-29 · created: 2026-11-16  
   labels: enhancement, good first issue, service/guardduty
 
-## DeanChensj/jiangshan-map  ⭐ 11091
-[Repository](https://github.com/DeanChensj/jiangshan-map)
-
-- <a href="https://github.com/DeanChensj/jiangshan-map/issues/309">[Good First Issue] 众包校勘：为历史大事、地标事件与人物行迹补充史籍出处 / Add historical sources for milestones, events &amp; figures</a>  <code>#309</code> · updated: 2026-12-14 · created: 2026-11-07  
-  labels: help wanted, good first issue
-
-## skypilot-org/skypilot  ⭐ 11002
+## skypilot-org/skypilot  ⭐ 11010
 [Repository](https://github.com/skypilot-org/skypilot)
 
 - <a href="https://github.com/skypilot-org/skypilot/issues/11013">[Kubernetes] enable_docker BUILD ships BuildKit v0.28.0, whose build-history listing can panic and kill buildkitd</a>  <code>#11013</code> · updated: 2026-12-08 · created: 2026-10-10  
@@ -1904,19 +1856,31 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/skypilot-org/skypilot/issues/11110">[Core] Private git workdir clone with `GIT_TOKEN` fails on Ubuntu 22.04 after the libcurl security update for CVE-2026-94266 (`could not read Username`)</a>  <code>#11110</code> · updated: 2026-12-07 · created: 2026-10-17  
   labels: good first issue, core
 
-## wxt-dev/wxt  ⭐ 10875
+## wxt-dev/wxt  ⭐ 10879
 [Repository](https://github.com/wxt-dev/wxt)
 
 - <a href="https://github.com/wxt-dev/wxt/issues/2747">@wxt-dev/i18n: `{0, n}` plurals swap counts, nested and flat keys collide, and invalid message names break Chrome loading</a>  <code>#2747</code> · updated: 2026-12-20 · created: 2026-11-14  
   labels: good first issue, pkg/i18n
+- <a href="https://github.com/wxt-dev/wxt/issues/2857">splitShadowRootCss matches @property/@font-face inside CSS comments</a>  <code>#2857</code> · updated: 2026-12-20 · created: 2026-12-17  
+  labels: good first issue, pkg/wxt
 
-## LMMS/lmms  ⭐ 10871
+## LMMS/lmms  ⭐ 10878
 [Repository](https://github.com/LMMS/lmms)
 
 - <a href="https://github.com/LMMS/lmms/issues/8750">Pattern editor instrument buttons shrinks to oblivion</a>  <code>#8750</code> · updated: 2026-12-18 · created: 2026-12-18  
   labels: bug, gui, good first issue, master branch
 
-## yugabyte/yugabyte-db  ⭐ 10706
+## SuanmoSuanyangTechnology/MemoryBear  ⭐ 10849
+[Repository](https://github.com/SuanmoSuanyangTechnology/MemoryBear)
+
+- <a href="https://github.com/SuanmoSuanyangTechnology/MemoryBear/issues/2917">[Docs/Example] Add a minimal Memory Write &amp; Read example / 新增最小记忆写入与读取示例</a>  <code>#2917</code> · updated: 2026-12-09 · created: 2026-12-03  
+  labels: documentation, good first issue
+- <a href="https://github.com/SuanmoSuanyangTechnology/MemoryBear/issues/2915">[Docs] Add an English &quot;Your First PR&quot; guide / 补充英文首次 PR 贡献指南</a>  <code>#2915</code> · updated: 2026-12-09 · created: 2026-12-03  
+  labels: documentation, good first issue
+- <a href="https://github.com/SuanmoSuanyangTechnology/MemoryBear/issues/2916">[Docs] Try the Docker Quick Start in a clean environment / 干净环境试跑 Docker 快速开始</a>  <code>#2916</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: documentation, good first issue
+
+## yugabyte/yugabyte-db  ⭐ 10709
 [Repository](https://github.com/yugabyte/yugabyte-db)
 
 - <a href="https://github.com/yugabyte/yugabyte-db/issues/40434">[YSQL] SELECT ybctid FROM &lt;temp table&gt; crashes the backend (SIGSEGV in add_vars_to_targetlist)</a>  <code>#40434</code> · updated: 2026-12-21 · created: 2026-12-06  
@@ -1928,36 +1892,32 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/yugabyte/yugabyte-db/issues/38232">[DocDB] yb-master never starts again after the fd limit is restored, once a start hit Too many open files in sys catalog bootstrap: WAL files missing</a>  <code>#38232</code> · updated: 2026-11-18 · created: 2026-11-17  
   labels: kind/bug, good first issue, area/docdb, priority/medium, status/awaiting-triage, qa_automation, qa_stress
 
-## fossasia/visdom  ⭐ 10368
+## fossasia/visdom  ⭐ 10369
 [Repository](https://github.com/fossasia/visdom)
 
 - <a href="https://github.com/fossasia/visdom/issues/2057">The connection badge says &quot;offline&quot; while the page is still connecting</a>  <code>#2057</code> · updated: 2026-12-21 · created: 2026-10-25  
   labels: bug, javascript, good first issue
 
-## npm/cli  ⭐ 10318
+## RunanywhereAI/runanywhere-sdks  ⭐ 10357
+[Repository](https://github.com/RunanywhereAI/runanywhere-sdks)
+
+- <a href="https://github.com/RunanywhereAI/runanywhere-sdks/issues/1397">Make the proto adapters&#x27; documented failure behavior match the code</a>  <code>#1397</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: p3, core, good-first-issue
+- <a href="https://github.com/RunanywhereAI/runanywhere-sdks/issues/1386">Check seek results and handle empty files in the remaining platform adapters</a>  <code>#1386</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: p3, bug, good-first-issue, binding:python, binding:electron
+
+## npm/cli  ⭐ 10321
 [Repository](https://github.com/npm/cli)
 
-- <a href="https://github.com/npm/cli/issues/10230">[BUG] `npm diff` drops a final blank context line, so its output is a corrupt patch</a>  <code>#10230</code> · updated: 2026-12-15 · created: 2026-11-05  
-  labels: Good First Issue, Bug, Needs Triage, cmd:diff, Priority 3
+- <a href="https://github.com/npm/cli/issues/10230">[BUG] `npm diff` drops a final blank context line, so its output is a corrupt patch</a>  <code>#10230</code> · updated: 2026-12-22 · created: 2026-11-05  
+  labels: Good First Issue, Bug, cmd:diff, Priority 3
 - <a href="https://github.com/npm/cli/issues/10338">[BUG] `npm config get` rejects paths with UUID directory names</a>  <code>#10338</code> · updated: 2026-12-15 · created: 2026-11-23  
   labels: Good First Issue, Bug, config:global, Priority 3
 
-## swiftlang/swift-package-manager  ⭐ 10269
-[Repository](https://github.com/swiftlang/swift-package-manager)
-
-- <a href="https://github.com/swiftlang/swift-package-manager/issues/10587">Submodule not included in `swift package archive-source` output</a>  <code>#10587</code> · updated: 2026-09-29 · created: 2026-09-26  
-  labels: enhancement, good first issue
-
-## ClickHouse/ClickStack  ⭐ 10171
-[Repository](https://github.com/ClickHouse/ClickStack)
-
-- <a href="https://github.com/ClickHouse/ClickStack/issues/3205">Dashboard tiles other than line/bar time charts show no sign they are refreshing</a>  <code>#3205</code> · updated: 2026-09-25 · created: 2026-09-24  
-  labels: good first issue, app, external
-
-## sktime/sktime  ⭐ 10150
+## sktime/sktime  ⭐ 10157
 [Repository](https://github.com/sktime/sktime)
 
-- <a href="https://github.com/sktime/sktime/issues/11375">[ENH] Performance improvements to onboard algorithms</a>  <code>#11375</code> · updated: 2026-12-20 · created: 2026-10-03  
+- <a href="https://github.com/sktime/sktime/issues/11375">[ENH] Performance improvements to onboard algorithms</a>  <code>#11375</code> · updated: 2026-12-25 · created: 2026-10-03  
   labels: good first issue, enhancement
 - <a href="https://github.com/sktime/sktime/issues/11764">[DOC] add a selection of most common parameters for `backend_params` in places where `backend_params` have to be passed</a>  <code>#11764</code> · updated: 2026-11-19 · created: 2026-11-08  
   labels: good first issue, documentation
@@ -1971,16 +1931,10 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## unoplatform/uno  ⭐ 10145
 [Repository](https://github.com/unoplatform/uno)
 
-- <a href="https://github.com/unoplatform/uno/issues/26150">`RenderTargetBitmap.RenderAsync` crashes the process from a finalizer when the render size has a zero dimension</a>  <code>#26150</code> · updated: 2026-12-22 · created: 2026-11-06  
-  labels: kind/bug, good first issue, project/media 📺, difficulty/starter 🚀, area/skia/stability ✏️, platform/desktop 🖥️
 - <a href="https://github.com/unoplatform/uno/issues/27124">Docs still say WebAssembly is single-threaded, contradicting the new WASM multithreading article</a>  <code>#27124</code> · updated: 2026-12-22 · created: 2026-12-04  
   labels: good first issue, platform/wasm 🌐, kind/documentation, project/documentation 📖, difficulty/starter 🚀, area/wasm-threading 🧵, kind/consumer-experience
-- <a href="https://github.com/unoplatform/uno/issues/24744">Selectable TextBlock drops the drag selection when the mouse is released over a Hyperlink or capture is lost</a>  <code>#24744</code> · updated: 2026-12-20 · created: 2026-09-25  
-  labels: kind/bug, good first issue, area/skia ✏️, project/pointers 🖱️, area/textblock, project/text 🔤, platform/all, difficulty/starter 🚀
-- <a href="https://github.com/unoplatform/uno/issues/24723">Pressing a `Hyperlink` in a `TextBlock` does not focus the Hyperlink</a>  <code>#24723</code> · updated: 2026-12-20 · created: 2026-09-25  
-  labels: kind/bug, good first issue, project/pointers 🖱️, area/textblock, project/text 🔤, platform/all, difficulty/starter 🚀, area/focus
-- <a href="https://github.com/unoplatform/uno/issues/24677">Hyperlink keeps its underline on hover and press (HyperlinkUnderlineVisible is ignored)</a>  <code>#24677</code> · updated: 2026-12-20 · created: 2026-09-25  
-  labels: kind/bug, good first issue, project/styling 👔, area/textblock, project/text 🔤, platform/all, difficulty/starter 🚀, area/porting 🖨️
+- <a href="https://github.com/unoplatform/uno/issues/26150">`RenderTargetBitmap.RenderAsync` crashes the process from a finalizer when the render size has a zero dimension</a>  <code>#26150</code> · updated: 2026-12-22 · created: 2026-11-06  
+  labels: kind/bug, good first issue, project/media 📺, difficulty/starter 🚀, area/skia/stability ✏️, platform/desktop 🖥️
 - <a href="https://github.com/unoplatform/uno/issues/25306">SamplesApp: unchecking &quot;Use Fluent styles&quot; crashes the WinAppSDK head</a>  <code>#25306</code> · updated: 2026-12-16 · created: 2026-10-11  
   labels: kind/bug, good first issue, area/tests 🧪, difficulty/starter 🚀, area/winui, project/samples
 - <a href="https://github.com/unoplatform/uno/issues/25282">Reordering a `ListView` whose item content has `AllowDrop` reports `DragItemsCompleted.DropResult = None`</a>  <code>#25282</code> · updated: 2026-12-15 · created: 2026-10-11  
@@ -1989,8 +1943,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: kind/bug, good first issue, platform/ios 🍎, area/skia ✏️, area/tests 🧪, project/animations 🎡, difficulty/starter 🚀
 - <a href="https://github.com/unoplatform/uno/issues/25352">Shape StrokeThickness is layout-rounded on Skia, so strokes are wider than declared at fractional scales</a>  <code>#25352</code> · updated: 2026-12-14 · created: 2026-10-12  
   labels: kind/bug, good first issue, area/skia ✏️, project/shapes-brushes 🔶, platform/all, difficulty/starter 🚀
-- <a href="https://github.com/unoplatform/uno/issues/24720">FocusProperties.HasFocusedElement ignores a focused Hyperlink, so hiding or disabling its container keeps focus on it</a>  <code>#24720</code> · updated: 2026-12-14 · created: 2026-09-25  
-  labels: kind/bug, good first issue, project/text 🔤, platform/all, difficulty/starter 🚀, area/focus, project/keyboard ⌨️
 - <a href="https://github.com/unoplatform/uno/issues/27127">winui-sync seed-area.ps1 maps mirrored theme XAML as regular sources too</a>  <code>#27127</code> · updated: 2026-12-07 · created: 2026-12-04  
   labels: kind/bug, good first issue, area/automation, difficulty/starter 🚀
 - <a href="https://github.com/unoplatform/uno/issues/25007">WASM (Skia): wheel events are always preventDefault&#x27;ed, so an embedded Uno app traps the host page&#x27;s scrolling</a>  <code>#25007</code> · updated: 2026-12-07 · created: 2026-10-05  
@@ -2079,16 +2031,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: kind/bug, good first issue, area/tests 🧪, difficulty/starter 🚀, project/samples
 - <a href="https://github.com/unoplatform/uno/issues/24877">`HRApp` and `HRUnoLib` test helpers hardcode net11.0 instead of using $(NetCurrent)</a>  <code>#24877</code> · updated: 2026-12-05 · created: 2026-10-01  
   labels: kind/bug, good first issue, area/skia ✏️, area/build, area/tests 🧪, difficulty/starter 🚀, platform/desktop 🖥️
-- <a href="https://github.com/unoplatform/uno/issues/24755">Logger obtained before the logging adapter initializes stays permanently disabled</a>  <code>#24755</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: kind/bug, good first issue, project/core-tools 🛠️, platform/all, difficulty/starter 🚀
-- <a href="https://github.com/unoplatform/uno/issues/24690">Shift+F10 / Application key doesn&#x27;t raise ContextRequested when KeyDown was handled</a>  <code>#24690</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: kind/bug, good first issue, area/skia ✏️, area/a11y, platform/all, difficulty/starter 🚀, project/keyboard ⌨️
-- <a href="https://github.com/unoplatform/uno/issues/24684">TextHighlighter.Foreground/Background accept non-SolidColorBrush values; WinUI throws ArgumentException</a>  <code>#24684</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: kind/bug, good first issue, project/text 🔤, platform/all, difficulty/starter 🚀, area/winui
-- <a href="https://github.com/unoplatform/uno/issues/24681">Selectable TextBlock copies / selects all with extra Shift or Alt modifiers, and ignores Ctrl+Insert</a>  <code>#24681</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: kind/bug, good first issue, area/textblock, project/text 🔤, platform/all, difficulty/starter 🚀
-- <a href="https://github.com/unoplatform/uno/issues/24650">Launcher.LaunchUriAsync always returns false on tvOS</a>  <code>#24650</code> · updated: 2026-12-05 · created: 2026-09-25  
-  labels: kind/bug, good first issue, platform/ios 🍎, project/non-ui ⚙️, difficulty/starter 🚀
 - <a href="https://github.com/unoplatform/uno/issues/27210">XY focus remembers a dead end forever: `TryMoveFocus` keeps failing after a new candidate appears</a>  <code>#27210</code> · updated: 2026-12-05 · created: 2026-12-04  
   labels: kind/bug, good first issue, platform/all, difficulty/starter 🚀, area/focus, area/porting 🖨️
 - <a href="https://github.com/unoplatform/uno/issues/27201">`Popup.LightDismissOverlayMode` defaults to `Auto` instead of `Off` as in WinUI</a>  <code>#27201</code> · updated: 2026-12-05 · created: 2026-12-04  
@@ -2127,44 +2069,44 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: kind/bug, good first issue, area/code-generation, project/core-tools 🛠️, platform/all, difficulty/starter 🚀
 - <a href="https://github.com/unoplatform/uno/issues/24925">[6.7] NavigationView throws NullReferenceException in UpdateTitleBarPadding when Content is replaced before the control is in a window</a>  <code>#24925</code> · updated: 2026-11-02 · created: 2026-10-02  
   labels: kind/bug, good first issue, area/navigationview 🧭, project/navigation-lifecycle 🧬, platform/all, difficulty/starter 🚀
-- <a href="https://github.com/unoplatform/uno/issues/24728">A focused TextBlock removed from the tree loses focus instead of moving it to the next focusable element</a>  <code>#24728</code> · updated: 2026-11-02 · created: 2026-09-25  
-  labels: kind/bug, good first issue, area/textblock, project/text 🔤, platform/all, difficulty/starter 🚀, area/focus
 - <a href="https://github.com/unoplatform/uno/issues/25334">Two different Uno.Sdk diagnostics share the build code UNOB0028</a>  <code>#25334</code> · updated: 2026-10-29 · created: 2026-10-12  
   labels: kind/bug, good first issue, area/build, platform/all, difficulty/starter 🚀, area/sdk
 - <a href="https://github.com/unoplatform/uno/issues/25252">TextBox doesn&#x27;t notify accessibility bridges when IsReadOnly changes</a>  <code>#25252</code> · updated: 2026-10-14 · created: 2026-10-11  
   labels: kind/bug, good first issue, platform/wasm 🌐, platform/macos 🍏, area/skia ✏️, area/a11y, difficulty/starter 🚀, platform/win32 🪟
 
-## apache/seatunnel  ⭐ 9895
+## getopenscreen/openscreen  ⭐ 9979
+[Repository](https://github.com/getopenscreen/openscreen)
+
+- <a href="https://github.com/getopenscreen/openscreen/issues/913">Native review wanted: machine-translated recording bar tooltips (14 locales)</a>  <code>#913</code> · updated: 2026-11-05 · created: 2026-09-30  
+  labels: help wanted, good first issue
+
+## apache/seatunnel  ⭐ 9900
 [Repository](https://github.com/apache/seatunnel)
 
+- <a href="https://github.com/apache/seatunnel/issues/14286">[Bug][Connector-V2][Assert] Omitting optional field_value causes a NullPointerException in the Assert sink</a>  <code>#14286</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, connectors-v2
+- <a href="https://github.com/apache/seatunnel/issues/13232">[Improve][API] Migrate multi-table sink replica validation to OptionRule</a>  <code>#13232</code> · updated: 2026-12-25 · created: 2026-11-11  
+  labels: help wanted, good first issue, feature
 - <a href="https://github.com/apache/seatunnel/issues/12809">[Umbrella][Docs][Transform-V2] Rewrite the transform plugin documents to the connector documentation standard</a>  <code>#12809</code> · updated: 2026-12-07 · created: 2026-10-15  
   labels: help wanted, document, good first issue, Transform-v2
-- <a href="https://github.com/apache/seatunnel/issues/13232">[Improve][API] Migrate multi-table sink replica validation to OptionRule</a>  <code>#13232</code> · updated: 2026-11-30 · created: 2026-11-11  
-  labels: help wanted, good first issue, feature
 - <a href="https://github.com/apache/seatunnel/issues/13223">[Umbrella][Improve] Define and enforce replica capabilities for multi-table sinks</a>  <code>#13223</code> · updated: 2026-11-25 · created: 2026-11-11  
   labels: bug, help wanted, good first issue
 
-## LearningCircuit/local-deep-research  ⭐ 9863
+## LearningCircuit/local-deep-research  ⭐ 9888
 [Repository](https://github.com/LearningCircuit/local-deep-research)
 
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10908">fix(openfda): log stopword-emptied queries and tighten trademark/NFKD query-folding edges</a>  <code>#10908</code> · updated: 2026-12-21 · created: 2026-12-13  
   labels: help wanted, good first issue, research, python, severity:nit, from-review-extraction, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/11530">select_js_tests() misses Vitest files that import an asset through a Vite alias</a>  <code>#11530</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, priority: medium, ci-cd
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/9018">search_utilities._SOURCE_PHRASE_RE: the plain-whitespace branch still reads a heading followed by a numbered list as a citation</a>  <code>#9018</code> · updated: 2026-12-21 · created: 2026-11-22  
   labels: help wanted, good first issue, priority: low, python, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10381">test: pin the two-pass release rewind&#x27;s transient raw-byte peak (or its cadence on a second shape)</a>  <code>#10381</code> · updated: 2026-12-21 · created: 2026-12-04  
   labels: help wanted, good first issue, priority: low, performance, python, tests, severity:suggested, from-review-extraction, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/7781">collections_manager.js treats the sign-in-changed 409 as &#x27;indexing already running&#x27;</a>  <code>#7781</code> · updated: 2026-12-21 · created: 2026-10-23  
   labels: help wanted, good first issue, javascript, status/checked, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/7514">test: pin the read-under-lock shape of the oldest_other_row_time race (current test pins the wider window)</a>  <code>#7514</code> · updated: 2026-12-21 · created: 2026-10-17  
-  labels: help wanted, good first issue, python, tests, severity:nit, from-review-extraction, status/checked, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/7461">rate-limit: storage-related startup lines are invisible under external ASGI servers</a>  <code>#7461</code> · updated: 2026-12-21 · created: 2026-10-15  
   labels: help wanted, good first issue, python, severity:nit, from-review-extraction, status/checked, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/7519">ui: subscription-manager.js encodes the preset set three times — drift re-opens the silent-rewrite bug #6919 fixed</a>  <code>#7519</code> · updated: 2026-12-21 · created: 2026-10-17  
   labels: help wanted, good first issue, javascript, ui-ux, severity:suggested, from-review-extraction, status/checked, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/10573">Playwright mobile specs: the display/visibility check measures controls inside closed &lt;details&gt;</a>  <code>#10573</code> · updated: 2026-12-21 · created: 2026-12-09  
-  labels: help wanted, good first issue, priority: low, tests, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/7518">news: interval-validation UX — legacy 43200 rejection doesn&#x27;t name the saved value; create-side 400 doesn&#x27;t name the setting; two unpinned branches (related: #5965)</a>  <code>#7518</code> · updated: 2026-12-21 · created: 2026-10-17  
   labels: help wanted, good first issue, python, api, severity:nit, from-review-extraction, status/checked, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10382">deps: pin pdfminer.six directly — the two-pass release rewind depends on its read-back decode behavior</a>  <code>#10382</code> · updated: 2026-12-21 · created: 2026-12-04  
@@ -2177,32 +2119,16 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: help wanted, good first issue, priority: medium, library, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/7399">openai_sampling_locked does not recognize adaptive-thinking Claude models behind OpenAI-compatible gateways</a>  <code>#7399</code> · updated: 2026-12-20 · created: 2026-10-15  
   labels: help wanted, good first issue, llm-providers, status/checked, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/10610">test_rekey_gate_creation_guard.py: concurrent gate creation test times out under large heaps (gc.collect barrier)</a>  <code>#10610</code> · updated: 2026-12-20 · created: 2026-12-09  
-  labels: help wanted, good first issue, priority: medium, tests, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/10229">api: the /api/terminate route never reports research_status for an already-finished run</a>  <code>#10229</code> · updated: 2026-12-20 · created: 2026-12-02  
-  labels: help wanted, good first issue, python, api, severity:suggested, from-review-extraction, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10327">Benchmark CLI and Python runners: --search-provider is not checked before the run starts</a>  <code>#10327</code> · updated: 2026-12-20 · created: 2026-12-03  
   labels: help wanted, good first issue, priority: low, python, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/10969">chore(scripts): harden `openrouter_smoke.py` against malformed model entries and add a mocked unit test</a>  <code>#10969</code> · updated: 2026-12-20 · created: 2026-12-14  
-  labels: help wanted, good first issue, python, tests, maintenance, llm-providers, severity:nit, from-review-extraction, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/8952">chore(citations): remove or guard _replace_comma_citations — no production caller and bypasses URL protection</a>  <code>#8952</code> · updated: 2026-12-20 · created: 2026-11-21  
   labels: help wanted, good first issue, technical-debt, python, code-quality, severity:suggested, from-review-extraction, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/6861">auto_research.js: register /api/auto_research endpoints in config/urls.js</a>  <code>#6861</code> · updated: 2026-12-20 · created: 2026-09-25  
-  labels: help wanted, good first issue, javascript, code-quality, severity:nit, from-review-extraction, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10694">test(wikinews): the publication-month live test pins live ranking and a single search page; the month names are a further hard-coded copy</a>  <code>#10694</code> · updated: 2026-12-20 · created: 2026-12-11  
   labels: help wanted, good first issue, priority: low, research, python, tests, severity:nit, from-review-extraction, issue-analyzed
-- <a href="https://github.com/LearningCircuit/local-deep-research/issues/6821">News impact badges never get their colour classes (getImpactClass returns unprefixed names)</a>  <code>#6821</code> · updated: 2026-12-20 · created: 2026-09-25  
-  labels: help wanted, good first issue, ui-ux, status/checked, issue-analyzed
 - <a href="https://github.com/LearningCircuit/local-deep-research/issues/10907">fix(benchmarks): skip error rows in human_evaluation() for parity with automated grading</a>  <code>#10907</code> · updated: 2026-12-20 · created: 2026-12-13  
   labels: help wanted, good first issue, python, testing, severity:suggested, from-review-extraction, issue-analyzed
 
-## getopenscreen/openscreen  ⭐ 9842
-[Repository](https://github.com/getopenscreen/openscreen)
-
-- <a href="https://github.com/getopenscreen/openscreen/issues/913">Native review wanted: machine-translated recording bar tooltips (14 locales)</a>  <code>#913</code> · updated: 2026-11-05 · created: 2026-09-30  
-  labels: help wanted, good first issue
-
-## NVIDIA/cudf  ⭐ 9841
+## NVIDIA/cudf  ⭐ 9843
 [Repository](https://github.com/NVIDIA/cudf)
 
 - <a href="https://github.com/NVIDIA/cudf/issues/24982">[FEA] cudf-polars: `str.slice` rejects a column or expression as the offset</a>  <code>#24982</code> · updated: 2026-11-09 · created: 2026-11-02  
@@ -2210,52 +2136,46 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/NVIDIA/cudf/issues/24983">[FEA] cudf-polars: accept `strptime(cache=True)`</a>  <code>#24983</code> · updated: 2026-11-02 · created: 2026-11-02  
   labels: feature request, good first issue, cudf-polars
 
-## apache/datafusion  ⭐ 9831
+## apache/datafusion  ⭐ 9839
 [Repository](https://github.com/apache/datafusion)
 
-- <a href="https://github.com/apache/datafusion/issues/27239">Rewrite escaped-regex error checks in sqllogictest files as plain text</a>  <code>#27239</code> · updated: 2026-12-21 · created: 2026-11-08  
+- <a href="https://github.com/apache/datafusion/issues/27239">Rewrite escaped-regex error checks in sqllogictest files as plain text</a>  <code>#27239</code> · updated: 2026-12-24 · created: 2026-11-08  
   labels: enhancement, good first issue
 
-## openbao/openbao  ⭐ 9783
+## openbao/openbao  ⭐ 9838
 [Repository](https://github.com/openbao/openbao)
 
 - <a href="https://github.com/openbao/openbao/issues/4490">Prefil correct namespace on logout from webui</a>  <code>#4490</code> · updated: 2026-11-22 · created: 2026-11-16  
   labels: good first issue, help wanted, feature, ui
 
-## probot/probot  ⭐ 9655
+## probot/probot  ⭐ 9654
 [Repository](https://github.com/probot/probot)
 
 - <a href="https://github.com/probot/probot/issues/2380">Presence of `WEBHOOK_SECRET` not enforced</a>  <code>#2380</code> · updated: 2026-10-30 · created: 2026-10-30  
   labels: bug, documentation, good first issue
 
-## cadence-workflow/cadence  ⭐ 9605
+## cadence-workflow/cadence  ⭐ 9600
 [Repository](https://github.com/cadence-workflow/cadence)
 
-- <a href="https://github.com/cadence-workflow/cadence/issues/8935">refactor(matching): stop reverse-engineering rate-limit wait time in getDispatchTimeout</a>  <code>#8935</code> · updated: 2026-12-20 · created: 2026-12-20  
+- <a href="https://github.com/cadence-workflow/cadence/issues/8935">refactor(matching): stop reverse-engineering rate-limit wait time in getDispatchTimeout</a>  <code>#8935</code> · updated: 2026-12-24 · created: 2026-12-20  
   labels: small, good-first-issue, help-wanted, kind/cleanup, area/matching
 - <a href="https://github.com/cadence-workflow/cadence/issues/8895">Emit a counter when workflow history event count exceeds the error limit</a>  <code>#8895</code> · updated: 2026-12-16 · created: 2026-12-16  
   labels: good-first-issue, help-wanted, kind/feature
 - <a href="https://github.com/cadence-workflow/cadence/issues/8880">Accept --domain_id in cadence admin workflow refresh-tasks</a>  <code>#8880</code> · updated: 2026-12-15 · created: 2026-12-15  
   labels: good-first-issue, help-wanted, kind/feature
 
-## kubernetes-sigs/kubebuilder  ⭐ 9395
+## kubernetes-sigs/kubebuilder  ⭐ 9400
 [Repository](https://github.com/kubernetes-sigs/kubebuilder)
 
 - <a href="https://github.com/kubernetes-sigs/kubebuilder/issues/6085">Integration test: a webhook extended with `create webhook` must still build, keep the user&#x27;s code, and be served under envtest</a>  <code>#6085</code> · updated: 2026-10-09 · created: 2026-10-08  
   labels: help wanted, good first issue, testing
 
-## OutlineFoundation/outline-apps  ⭐ 9313
+## OutlineFoundation/outline-apps  ⭐ 9314
 [Repository](https://github.com/OutlineFoundation/outline-apps)
 
 - <a href="https://github.com/OutlineFoundation/outline-apps/issues/2880">[Bug]: Android: forgetting a server leaves its config in the native tunnel store, so the Quick Settings tile reconnects to it</a>  <code>#2880</code> · updated: 2026-11-24 · created: 2026-10-06  
   labels: bug, good first issue, os/android
 - <a href="https://github.com/OutlineFoundation/outline-apps/issues/2907">macOS: overlay scrollbar paints over the right edge of the server cards</a>  <code>#2907</code> · updated: 2026-10-21 · created: 2026-10-21  
-  labels: good first issue
-
-## mvschwarz/openrig  ⭐ 9161
-[Repository](https://github.com/mvschwarz/openrig)
-
-- <a href="https://github.com/mvschwarz/openrig/issues/1631">`rig export` drops a rig&#x27;s culture file and its startup blocks</a>  <code>#1631</code> · updated: 2026-11-05 · created: 2026-10-20  
   labels: good first issue
 
 ## tektoncd/pipeline  ⭐ 9133
@@ -2264,19 +2184,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/tektoncd/pipeline/issues/11007">config-defaults values are not validated: invalid values silently break runs or invert limits</a>  <code>#11007</code> · updated: 2026-11-14 · created: 2026-11-13  
   labels: kind/bug, help wanted, good first issue
 
-## tryatlas/atlas  ⭐ 9056
+## tryatlas/atlas  ⭐ 9044
 [Repository](https://github.com/tryatlas/atlas)
 
 - <a href="https://github.com/tryatlas/atlas/issues/335">The memory extractor silently never runs without AI grants or a BYOK provider</a>  <code>#335</code> · updated: 2026-10-05 · created: 2026-10-01  
   labels: bug, good first issue, area: memory
 
-## anthropics/claude-agent-sdk-python  ⭐ 8841
+## anthropics/claude-agent-sdk-python  ⭐ 8858
 [Repository](https://github.com/anthropics/claude-agent-sdk-python)
 
+- <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1575">Docs: quickstart.md reports Done: success on a failed run, and omits the local-credentials fallback</a>  <code>#1575</code> · updated: 2026-12-24 · created: 2026-11-23  
+  labels: documentation, good first issue
 - <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1592">Store-backed resume only strips claudeAiOauth.refreshToken, hybridOauth and chatHistoryOauth are copied as is</a>  <code>#1592</code> · updated: 2026-12-16 · created: 2026-12-04  
   labels: bug, good first issue
-- <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1575">Docs: quickstart.md reports Done: success on a failed run, and omits the local-credentials fallback</a>  <code>#1575</code> · updated: 2026-12-10 · created: 2026-11-23  
-  labels: documentation, good first issue
 - <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1506">`fork_session` hangs forever on a cyclic `parentUuid` chain (no cycle guard in `_build_fork_lines`)</a>  <code>#1506</code> · updated: 2026-12-08 · created: 2026-11-14  
   labels: bug, good first issue
 - <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1518">Invalid UTF-8 in a session file escapes `get_session_messages` as `UnicodeDecodeError`</a>  <code>#1518</code> · updated: 2026-12-07 · created: 2026-11-14  
@@ -2308,29 +2228,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/anthropics/claude-agent-sdk-python/issues/1359">run_end_ceiling_ms falls back to the default for CLI-compatible 1e6 values</a>  <code>#1359</code> · updated: 2026-10-07 · created: 2026-10-06  
   labels: bug, good first issue
 
-## PrivateBin/PrivateBin  ⭐ 8813
+## PrivateBin/PrivateBin  ⭐ 8820
 [Repository](https://github.com/PrivateBin/PrivateBin)
 
 - <a href="https://github.com/PrivateBin/PrivateBin/issues/2167">Require/enforce test coverage in pull requests</a>  <code>#2167</code> · updated: 2026-12-08 · created: 2026-12-07  
   labels: help wanted, code quality, community, good first issue
 
-## ai-dynamo/dynamo  ⭐ 8755
+## ai-dynamo/dynamo  ⭐ 8768
 [Repository](https://github.com/ai-dynamo/dynamo)
 
 - <a href="https://github.com/ai-dynamo/dynamo/issues/18059">Migrate remaining nvidia.com/v1alpha1 DynamoGraphDeployment manifests off the unserved API</a>  <code>#18059</code> · updated: 2026-11-19 · created: 2026-11-04  
   labels: enhancement, good first issue, deployment::k8s, operator
 
-## VUILabsAI/Luna-Translator  ⭐ 8694
-[Repository](https://github.com/VUILabsAI/Luna-Translator)
-
-- <a href="https://github.com/VUILabsAI/Luna-Translator/issues/46">Add an offline / local-model provider adapter (Whisper + local LLM + Kokoro/Piper TTS)</a>  <code>#46</code> · updated: 2026-12-17 · created: 2026-12-09  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/VUILabsAI/Luna-Translator/issues/90">[Benchmark &amp; Dataset] Multi-API Simultaneous Interpretation Benchmark: Luna Public API vs OpenAI Realtime / Gemini Live / Qwen LiveTranslate</a>  <code>#90</code> · updated: 2026-12-11 · created: 2026-12-11  
-  labels: enhancement, good first issue, help wanted
-
-## repowise-dev/repowise  ⭐ 8671
+## repowise-dev/repowise  ⭐ 8691
 [Repository](https://github.com/repowise-dev/repowise)
 
+- <a href="https://github.com/repowise-dev/repowise/issues/7586">[Bug] A C# class marked [ComVisible(true)] is reported as dead code</a>  <code>#7586</code> · updated: 2026-12-22 · created: 2026-12-17  
+  labels: bug, good first issue
+- <a href="https://github.com/repowise-dev/repowise/issues/7588">[Bug] Go test timing marks a skipped first test as carrying package setup</a>  <code>#7588</code> · updated: 2026-12-22 · created: 2026-12-17  
+  labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/4426">[Bug] Extract Method for Java drops a write when a `continue` in a switch arm leaves the loop</a>  <code>#4426</code> · updated: 2026-12-22 · created: 2026-10-23  
   labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/3910">`list_repos` reports a stale `indexed_at` next to a current `last_commit_at_index`</a>  <code>#3910</code> · updated: 2026-12-22 · created: 2026-10-15  
@@ -2341,17 +2257,17 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/7844">[Bug] `test_a_build_failing_after_its_caller_timed_out_is_built_again` fails when the timeout lands before the build starts</a>  <code>#7844</code> · updated: 2026-12-21 · created: 2026-12-21  
   labels: bug, good first issue
-- <a href="https://github.com/repowise-dev/repowise/issues/7841">[Bug] Java callers in the same package count as weak on symbol cards</a>  <code>#7841</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/7843">[Bug] ADR headings and decision markers inside a fence opened after a list marker are read as real</a>  <code>#7843</code> · updated: 2026-12-21 · created: 2026-12-21  
   labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/6843">[Bug] The workspace page shows a lone &quot;.&quot; under the repo that sits at the workspace root</a>  <code>#6843</code> · updated: 2026-12-21 · created: 2026-12-04  
   labels: bug, good first issue
+- <a href="https://github.com/repowise-dev/repowise/issues/7657">[Bug] A C# .Result read on a value that was already awaited is flagged as blocking in async</a>  <code>#7657</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: bug, good first issue
+- <a href="https://github.com/repowise-dev/repowise/issues/7662">[Bug] repowise health says &quot;Of that deduction&quot; with no deduction stated before it</a>  <code>#7662</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: bug, good first issue
+- <a href="https://github.com/repowise-dev/repowise/issues/7658">[Bug] A C# Wait(0) poll inside an async method is flagged as blocking in async</a>  <code>#7658</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/7587">[Bug] Co-change and commit decision mining read a non-ASCII file name as its Git-quoted form</a>  <code>#7587</code> · updated: 2026-12-17 · created: 2026-12-17  
-  labels: bug, good first issue
-- <a href="https://github.com/repowise-dev/repowise/issues/7588">[Bug] Go test timing marks a skipped first test as carrying package setup</a>  <code>#7588</code> · updated: 2026-12-17 · created: 2026-12-17  
-  labels: bug, good first issue
-- <a href="https://github.com/repowise-dev/repowise/issues/7586">[Bug] A C# class marked [ComVisible(true)] is reported as dead code</a>  <code>#7586</code> · updated: 2026-12-17 · created: 2026-12-17  
   labels: bug, good first issue
 - <a href="https://github.com/repowise-dev/repowise/issues/7583">[Bug] Extract Helper offers a helper for a run of annotated JPA field declarations</a>  <code>#7583</code> · updated: 2026-12-17 · created: 2026-12-17  
   labels: bug, good first issue
@@ -2416,15 +2332,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/repowise-dev/repowise/issues/3477">Two server tests fail on FastAPI 0.142 / pydantic 2.13, which pyproject.toml allows</a>  <code>#3477</code> · updated: 2026-10-11 · created: 2026-10-11  
   labels: bug, good first issue
 
-## mumble-voip/mumble  ⭐ 8495
-[Repository](https://github.com/mumble-voip/mumble)
-
-- <a href="https://github.com/mumble-voip/mumble/issues/7511">Plugin API: expose self-mute / self-deaf state of other users</a>  <code>#7511</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: client, feature-request, good first issue
-- <a href="https://github.com/mumble-voip/mumble/issues/7508">ServerInformation class collision with Win32 when compiling with MinGW GCC</a>  <code>#7508</code> · updated: 2026-11-17 · created: 2026-11-15  
-  labels: client, windows, bug, good first issue
-
-## vllm-project/vllm-omni  ⭐ 8480
+## vllm-project/vllm-omni  ⭐ 8575
 [Repository](https://github.com/vllm-project/vllm-omni)
 
 - <a href="https://github.com/vllm-project/vllm-omni/issues/11923">[Feature]: Consolidate copied diffusers helpers and intra-family duplicates in diffusion pipelines</a>  <code>#11923</code> · updated: 2026-12-14 · created: 2026-12-09  
@@ -2432,7 +2340,15 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/vllm-project/vllm-omni/issues/11925">[RFC][Performance][NPU]: Native Ascend NPU optimization roadmap for MiniMax-H3 (under diffusion/models/minimax_h3/npu)</a>  <code>#11925</code> · updated: 2026-12-11 · created: 2026-12-09  
   labels: help wanted, good first issue, NPU, diffusion, RFC
 
-## kyverno/kyverno  ⭐ 8467
+## mumble-voip/mumble  ⭐ 8498
+[Repository](https://github.com/mumble-voip/mumble)
+
+- <a href="https://github.com/mumble-voip/mumble/issues/7511">Plugin API: expose self-mute / self-deaf state of other users</a>  <code>#7511</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: client, feature-request, good first issue
+- <a href="https://github.com/mumble-voip/mumble/issues/7508">ServerInformation class collision with Win32 when compiling with MinGW GCC</a>  <code>#7508</code> · updated: 2026-11-17 · created: 2026-11-15  
+  labels: client, windows, bug, good first issue
+
+## kyverno/kyverno  ⭐ 8472
 [Repository](https://github.com/kyverno/kyverno)
 
 - <a href="https://github.com/kyverno/kyverno/issues/18509">[Feature] Ensure the PSS policy set can generate native VAPs</a>  <code>#18509</code> · updated: 2026-12-17 · created: 2026-11-07  
@@ -2442,25 +2358,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kyverno/kyverno/issues/19115">test(engine): cover nil-credentials path in legacy registry client factory</a>  <code>#19115</code> · updated: 2026-12-09 · created: 2026-12-07  
   labels: good first issue, area/engine, kind/tests, type_legacy, triage:decision
 
-## iyear/tdl  ⭐ 8441
+## iyear/tdl  ⭐ 8456
 [Repository](https://github.com/iyear/tdl)
 
 - <a href="https://github.com/iyear/tdl/issues/1431">[Feat] Use .thumb as the video cover when uploading</a>  <code>#1431</code> · updated: 2026-11-24 · created: 2026-11-24  
   labels: enhancement, help wanted, good first issue
 
-## woodpecker-ci/woodpecker  ⭐ 8433
+## woodpecker-ci/woodpecker  ⭐ 8456
 [Repository](https://github.com/woodpecker-ci/woodpecker)
 
 - <a href="https://github.com/woodpecker-ci/woodpecker/issues/7574">Expose the exit status of the previous step as an environment variable</a>  <code>#7574</code> · updated: 2026-11-16 · created: 2026-11-15  
   labels: enhancement, good first issue
 
-## zeek/zeek  ⭐ 8391
+## zeek/zeek  ⭐ 8403
 [Repository](https://github.com/zeek/zeek)
 
 - <a href="https://github.com/zeek/zeek/issues/5947">DHCPv6 analyzer additions</a>  <code>#5947</code> · updated: 2026-10-20 · created: 2026-10-07  
   labels: Good First Issue, Area: Protocol Analysis
 
-## Acode-Foundation/Acode  ⭐ 8295
+## Acode-Foundation/Acode  ⭐ 8332
 [Repository](https://github.com/Acode-Foundation/Acode)
 
 - <a href="https://github.com/Acode-Foundation/Acode/issues/3045">Search in files: confirm before replace-all</a>  <code>#3045</code> · updated: 2026-12-14 · created: 2026-11-12  
@@ -2468,29 +2384,35 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Acode-Foundation/Acode/issues/3037">feat(search): remember recent search/replace patterns in Search in files</a>  <code>#3037</code> · updated: 2026-11-15 · created: 2026-11-11  
   labels: enhancement, good first issue
 
-## longhorn/longhorn  ⭐ 8117
+## happycola233/tchMaterial-parser  ⭐ 8237
+[Repository](https://github.com/happycola233/tchMaterial-parser)
+
+- <a href="https://github.com/happycola233/tchMaterial-parser/issues/105">课本与音频下载分离</a>  <code>#105</code> · updated: 2026-12-23 · created: 2026-11-12  
+  labels: good first issue, 下载/downloading, 改进/improvement
+- <a href="https://github.com/happycola233/tchMaterial-parser/issues/102">请使用`--onedir`模式打包，任务栏显示的图标错误</a>  <code>#102</code> · updated: 2026-12-23 · created: 2026-10-24  
+  labels: good first issue, 改进/improvement, 构建/build
+- <a href="https://github.com/happycola233/tchMaterial-parser/issues/98">下载英语教材，部分音频下载失败</a>  <code>#98</code> · updated: 2026-12-23 · created: 2026-10-10  
+  labels: 漏洞/bug, good first issue, 下载/downloading
+
+## longhorn/longhorn  ⭐ 8122
 [Repository](https://github.com/longhorn/longhorn)
 
-- <a href="https://github.com/longhorn/longhorn/issues/14105">[BUG] Unlimited retry for a permanently dead v1 backing image</a>  <code>#14105</code> · updated: 2026-12-17 · created: 2026-09-24  
-  labels: kind/bug, good first issue, component/longhorn-manager, priority/1, require/auto-e2e-test, severity/4, area/backing-image, component/backing-image-manager
 - <a href="https://github.com/longhorn/longhorn/issues/14427">[IMPROVEMENT] Make repository build/validate scripts work in Git worktrees and jj workspaces</a>  <code>#14427</code> · updated: 2026-11-04 · created: 2026-10-30  
   labels: good first issue, kind/improvement, help wanted
 
-## prefix-dev/pixi  ⭐ 8082
+## prefix-dev/pixi  ⭐ 8087
 [Repository](https://github.com/prefix-dev/pixi)
 
 - <a href="https://github.com/prefix-dev/pixi/issues/7484">`pixi list`: Don&#x27;t throw error for zero dependencies environments</a>  <code>#7484</code> · updated: 2026-12-11 · created: 2026-11-08  
   labels: bug, good first issue, area:list, approved
 
-## Qiskit/qiskit  ⭐ 8071
+## Qiskit/qiskit  ⭐ 8076
 [Repository](https://github.com/Qiskit/qiskit)
 
-- <a href="https://github.com/Qiskit/qiskit/issues/17056">HoareOptimizer incorrectly cancels Pauli evolution/rotation gates with different Pauli operators</a>  <code>#17056</code> · updated: 2026-12-14 · created: 2026-09-26  
-  labels: bug, good first issue, mod: transpiler
 - <a href="https://github.com/Qiskit/qiskit/issues/17199">Method naming convention for Python-facing structs</a>  <code>#17199</code> · updated: 2026-12-13 · created: 2026-10-12  
   labels: good first issue, on hold, Rust
 
-## logisim-evolution/logisim-evolution  ⭐ 8060
+## logisim-evolution/logisim-evolution  ⭐ 8072
 [Repository](https://github.com/logisim-evolution/logisim-evolution)
 
 - <a href="https://github.com/logisim-evolution/logisim-evolution/issues/3268">Tool-tips do not work correctly in v5.1.0.</a>  <code>#3268</code> · updated: 2026-12-05 · created: 2026-12-05  
@@ -2499,26 +2421,20 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: enhancement, help wanted, good first issue
 - <a href="https://github.com/logisim-evolution/logisim-evolution/issues/3164">Proposal: Improve Graphical Representations of TTL Chips</a>  <code>#3164</code> · updated: 2026-11-30 · created: 2026-11-02  
   labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/logisim-evolution/logisim-evolution/issues/3006">Keyboard shortcut for toolbar tool 15 (Add Register) cannot be configured</a>  <code>#3006</code> · updated: 2026-09-24 · created: 2026-09-24  
-  labels: enhancement, help wanted, good first issue
 
-## kubevela/kubevela  ⭐ 7948
+## kubevela/kubevela  ⭐ 7949
 [Repository](https://github.com/kubevela/kubevela)
 
+- <a href="https://github.com/kubevela/kubevela/issues/8040">vela top shows a partial cluster list when its load times out</a>  <code>#8040</code> · updated: 2026-12-25 · created: 2026-12-16  
+  labels: type/bug, good first issue, area/multi-cluster, area/cli, backport release-1.10, backport release-1.11, backport release-1.12
 - <a href="https://github.com/kubevela/kubevela/issues/8091">helmchart: follow-ups to condition.status in health criteria (#8047)</a>  <code>#8091</code> · updated: 2026-12-22 · created: 2026-12-21  
   labels: type/bug, good first issue, priority/nice-to-have, backport release-1.11, area/helm, backport release-1.12, area/definitions
-- <a href="https://github.com/kubevela/kubevela/issues/8038">The last-applied size check counts the RFC3339 layout, not the timestamp written</a>  <code>#8038</code> · updated: 2026-12-21 · created: 2026-12-16  
-  labels: type/bug, good first issue, area/controller, backport release-1.12
 - <a href="https://github.com/kubevela/kubevela/issues/8036">A helmchart render on a managed cluster fails with --cluster-gateway-url when the hub kubeconfig skips TLS verification</a>  <code>#8036</code> · updated: 2026-12-19 · created: 2026-12-16  
   labels: type/bug, good first issue, area/multi-cluster, backport release-1.11, area/helm, backport release-1.12
 - <a href="https://github.com/kubevela/kubevela/issues/8042">vela top and metrics tests that don&#x27;t reach what they cover</a>  <code>#8042</code> · updated: 2026-12-17 · created: 2026-12-16  
   labels: good first issue, area/cli, type/test, area/testing, backport release-1.12
-- <a href="https://github.com/kubevela/kubevela/issues/8048">vela def test silently skips test cases nested under a grouping struct</a>  <code>#8048</code> · updated: 2026-12-17 · created: 2026-12-17  
-  labels: type/bug, good first issue, area/cli, area/testing
 - <a href="https://github.com/kubevela/kubevela/issues/8037">A non-definition file in workflowsteps/ hides the workflows/ step of the same name</a>  <code>#8037</code> · updated: 2026-12-17 · created: 2026-12-16  
   labels: type/bug, good first issue, area/cli, area/defkit, backport release-1.12
-- <a href="https://github.com/kubevela/kubevela/issues/8040">vela top shows a partial cluster list when its load times out</a>  <code>#8040</code> · updated: 2026-12-17 · created: 2026-12-16  
-  labels: type/bug, good first issue, area/multi-cluster, area/cli, backport release-1.10, backport release-1.11, backport release-1.12
 - <a href="https://github.com/kubevela/kubevela/issues/7757">[Bug] Config Nacos sync: an endpoint Secret without the velacore-config label is used but never watched</a>  <code>#7757</code> · updated: 2026-12-04 · created: 2026-11-28  
   labels: type/bug, good first issue, area/controller, area/config
 - <a href="https://github.com/kubevela/kubevela/issues/7794">[Enhancement] vela show --web: list every definition version, and use &quot;version&quot; in the not-found error</a>  <code>#7794</code> · updated: 2026-12-02 · created: 2026-12-02  
@@ -2534,7 +2450,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kubevela/kubevela/issues/7602">[Bug] vela show --web and --format md fail when SourceDefinitions are installed</a>  <code>#7602</code> · updated: 2026-11-22 · created: 2026-11-18  
   labels: type/bug, good first issue, help wanted, priority/important-soon, effort/small, area/cli
 
-## open-telemetry/opentelemetry-collector  ⭐ 7913
+## open-telemetry/opentelemetry-collector  ⭐ 7923
 [Repository](https://github.com/open-telemetry/opentelemetry-collector)
 
 - <a href="https://github.com/open-telemetry/opentelemetry-collector/issues/16286">Specify 60 seconds as suggested default interval for database scraping metrics receivers</a>  <code>#16286</code> · updated: 2026-12-20 · created: 2026-11-02  
@@ -2544,7 +2460,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/open-telemetry/opentelemetry-collector/issues/16363">[cmd/mdatagen] Telemetry metric `stability` is documented as an optional nested object</a>  <code>#16363</code> · updated: 2026-11-10 · created: 2026-11-10  
   labels: good first issue, cmd/mdatagen, contribfest
 
-## go-git/go-git  ⭐ 7881
+## go-git/go-git  ⭐ 7883
 [Repository](https://github.com/go-git/go-git)
 
 - <a href="https://github.com/go-git/go-git/issues/2442">Support exclude pathspecs (`:(exclude)` / `:!`)</a>  <code>#2442</code> · updated: 2026-11-28 · created: 2026-09-30  
@@ -2552,13 +2468,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/go-git/go-git/issues/2441">`Worktree.Add` walks the entire worktree even when adding a single subdirectory</a>  <code>#2441</code> · updated: 2026-09-30 · created: 2026-09-30  
   labels: good first issue, help wanted
 
-## flyteorg/flyte  ⭐ 7814
-[Repository](https://github.com/flyteorg/flyte)
-
-- <a href="https://github.com/flyteorg/flyte/issues/8192">[v2][Observability] Add metrics to monitor active actions</a>  <code>#8192</code> · updated: 2026-10-17 · created: 2026-10-17  
-  labels: good first issue, flyte2
-
-## kubernetes-sigs/headlamp  ⭐ 7803
+## kubernetes-sigs/headlamp  ⭐ 7819
 [Repository](https://github.com/kubernetes-sigs/headlamp)
 
 - <a href="https://github.com/kubernetes-sigs/headlamp/issues/8803">frontend: router: Add unit tests for router helpers</a>  <code>#8803</code> · updated: 2026-11-29 · created: 2026-11-27  
@@ -2576,25 +2486,43 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kubernetes-sigs/headlamp/issues/8799">frontend: Sidebar: Add unit tests for NavigationTabs and useSidebarItems</a>  <code>#8799</code> · updated: 2026-11-27 · created: 2026-11-27  
   labels: kind/feature, good first issue, frontend, testing
 
-## parcel-bundler/lightningcss  ⭐ 7760
+## flyteorg/flyte  ⭐ 7816
+[Repository](https://github.com/flyteorg/flyte)
+
+- <a href="https://github.com/flyteorg/flyte/issues/8192">[v2][Observability] Add metrics to monitor active actions</a>  <code>#8192</code> · updated: 2026-10-17 · created: 2026-10-17  
+  labels: good first issue, flyte2
+
+## mufeedvh/code2prompt  ⭐ 7802
+[Repository](https://github.com/mufeedvh/code2prompt)
+
+- <a href="https://github.com/mufeedvh/code2prompt/issues/345">Vim navigation feature</a>  <code>#345</code> · updated: 2026-12-24 · created: 2026-10-19  
+  labels: enhancement, help wanted, good first issue
+
+## parcel-bundler/lightningcss  ⭐ 7763
 [Repository](https://github.com/parcel-bundler/lightningcss)
 
 - <a href="https://github.com/parcel-bundler/lightningcss/issues/1406">A `calc()` in a `resolution` media feature is a parse error</a>  <code>#1406</code> · updated: 2026-11-22 · created: 2026-10-28  
   labels: bug, good first issue
 
-## apache/hertzbeat  ⭐ 7525
+## apache/hertzbeat  ⭐ 7585
 [Repository](https://github.com/apache/hertzbeat)
 
 - <a href="https://github.com/apache/hertzbeat/issues/4416">[Question] &lt;title&gt;Docker-compose install version 1.9.0, the browser open often appear, you with this link non-private link, prompt to login account, constantly pop-up</a>  <code>#4416</code> · updated: 2026-10-07 · created: 2026-10-01  
   labels: good first issue, question
 
-## kvcache-ai/Mooncake  ⭐ 7344
+## kvcache-ai/Mooncake  ⭐ 7363
 [Repository](https://github.com/kvcache-ai/Mooncake)
 
 - <a href="https://github.com/kvcache-ai/Mooncake/issues/4399">[Bug]: HA snapshot recovery does not update applied sequence metric</a>  <code>#4399</code> · updated: 2026-10-16 · created: 2026-09-29  
   labels: bug, good first issue
 
-## pyrefly-org/pyrefly  ⭐ 7304
+## datajuicer/data-juicer  ⭐ 7361
+[Repository](https://github.com/datajuicer/data-juicer)
+
+- <a href="https://github.com/datajuicer/data-juicer/issues/1413">[Bug]: suffix_filter raises KeyError: &#x27;__dj__suffix__&#x27; on JSONL input in Ray mode</a>  <code>#1413</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: bug, good first issue
+
+## pyrefly-org/pyrefly  ⭐ 7307
 [Repository](https://github.com/pyrefly-org/pyrefly)
 
 - <a href="https://github.com/pyrefly-org/pyrefly/issues/5960">Deleting read-only properties does not raise an error</a>  <code>#5960</code> · updated: 2026-12-22 · created: 2026-12-11  
@@ -2602,8 +2530,6 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pyrefly-org/pyrefly/issues/5738">Report NewType calls on a value that already has the type (like redundant-cast)</a>  <code>#5738</code> · updated: 2026-12-22 · created: 2026-11-23  
   labels: good first issue, typechecking
 - <a href="https://github.com/pyrefly-org/pyrefly/issues/5961">If a class defines __bool__, it should return bool</a>  <code>#5961</code> · updated: 2026-12-22 · created: 2026-12-11  
-  labels: good first issue, typechecking, has-open-pr
-- <a href="https://github.com/pyrefly-org/pyrefly/issues/5950">no error when overriding `__init__`/`__new__` method decorated with `@final`</a>  <code>#5950</code> · updated: 2026-12-19 · created: 2026-12-10  
   labels: good first issue, typechecking, has-open-pr
 - <a href="https://github.com/pyrefly-org/pyrefly/issues/5927">Improve `workspace/symbol` ordering in LSP</a>  <code>#5927</code> · updated: 2026-12-18 · created: 2026-12-08  
   labels: good first issue, language-server
@@ -2620,7 +2546,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pyrefly-org/pyrefly/issues/5094">move a function to an existed file.</a>  <code>#5094</code> · updated: 2026-11-13 · created: 2026-10-04  
   labels: good first issue, language-server
 
-## flashinfer-ai/flashinfer  ⭐ 7156
+## flashinfer-ai/flashinfer  ⭐ 7177
 [Repository](https://github.com/flashinfer-ai/flashinfer)
 
 - <a href="https://github.com/flashinfer-ai/flashinfer/issues/6560">[Perf/Feature] KDA decode: recurrent path 4.2–5.7x behind vendored Triton at the 64-head geometry; fused ops reject H=64; fp32 state crashes instead of raising</a>  <code>#6560</code> · updated: 2026-11-12 · created: 2026-10-15  
@@ -2628,69 +2554,73 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/flashinfer-ai/flashinfer/issues/5878">bug(sampling): top_k_arr/min_p_arr are validated against input rows but indexed by output row, reading out of bounds when indices is longer than probs</a>  <code>#5878</code> · updated: 2026-10-18 · created: 2026-10-01  
   labels: good first issue, op: misc
 
-## Mbed-TLS/mbedtls  ⭐ 7133
-[Repository](https://github.com/Mbed-TLS/mbedtls)
-
-- <a href="https://github.com/Mbed-TLS/mbedtls/issues/11001">mbedtls_oid_get_numeric_string caps an OID subidentifier at 32 bits, rejecting conformant OIDs (decode-side sibling of #10910)</a>  <code>#11001</code> · updated: 2026-10-15 · created: 2026-10-09  
-  labels: bug, component-x509, good-first-issue
-
-## ARahim3/DigUp  ⭐ 7125
+## ARahim3/DigUp  ⭐ 7171
 [Repository](https://github.com/ARahim3/DigUp)
 
 - <a href="https://github.com/ARahim3/DigUp/issues/66">Search by file name only (e.g. a name: prefix)</a>  <code>#66</code> · updated: 2026-12-07 · created: 2026-10-14  
   labels: enhancement, good first issue
 
-## internetarchive/openlibrary  ⭐ 7040
+## Mbed-TLS/mbedtls  ⭐ 7139
+[Repository](https://github.com/Mbed-TLS/mbedtls)
+
+- <a href="https://github.com/Mbed-TLS/mbedtls/issues/11001">mbedtls_oid_get_numeric_string caps an OID subidentifier at 32 bits, rejecting conformant OIDs (decode-side sibling of #10910)</a>  <code>#11001</code> · updated: 2026-10-15 · created: 2026-10-09  
+  labels: bug, component-x509, good-first-issue
+
+## internetarchive/openlibrary  ⭐ 7045
 [Repository](https://github.com/internetarchive/openlibrary)
 
+- <a href="https://github.com/internetarchive/openlibrary/issues/14385">Serve Infogami redirect documents (/type/redirect) from FastAPI</a>  <code>#14385</code> · updated: 2026-12-22 · created: 2026-11-11  
+  labels: Priority: 3, Good First Issue, Needs: Review, Affects: Server, Module: Infogami, Lead: @RayBB, Theme: Redirects, Module: FastAPI
 - <a href="https://github.com/internetarchive/openlibrary/issues/14656">Add a /stats/tags page showing how Book Tags grow over time</a>  <code>#14656</code> · updated: 2026-12-22 · created: 2026-11-22  
   labels: Priority: 3, Good First Issue, Lead: @mekarpeles, Theme: Book Tags, Needs: Response
 - <a href="https://github.com/internetarchive/openlibrary/issues/14456">Publisher pages show 0 works when an all-caps name contains &quot;OR&quot;, &quot;AND&quot; or &quot;NOT&quot;</a>  <code>#14456</code> · updated: 2026-12-22 · created: 2026-11-12  
   labels: Theme: Search, Module: Solr, Good First Issue, Theme: Publishers, Needs: Review, Priority: 4, Lead: @cdrini, Affects: Experience, Theme: Subjects
-- <a href="https://github.com/internetarchive/openlibrary/issues/14011">Clean up cache-refresh thread registrations on every worker exit</a>  <code>#14011</code> · updated: 2026-12-22 · created: 2026-10-18  
-  labels: Good First Issue, Module: Memcache, Affects: Server, Priority: 4, Lead: @RayBB
-- <a href="https://github.com/internetarchive/openlibrary/issues/14385">Serve Infogami redirect documents (/type/redirect) from FastAPI</a>  <code>#14385</code> · updated: 2026-12-18 · created: 2026-11-11  
-  labels: Priority: 3, Good First Issue, Needs: Review, Affects: Server, Module: Infogami, Lead: @RayBB, Needs: Response, Theme: Redirects, Module: FastAPI
 
-## awesomeWM/awesome  ⭐ 7017
-[Repository](https://github.com/awesomeWM/awesome)
-
-- <a href="https://github.com/awesomeWM/awesome/issues/4135">Sloppy Focus not always following</a>  <code>#4135</code> · updated: 2026-12-21 · created: 2026-10-30  
-  labels: bug, good first issue
-- <a href="https://github.com/awesomeWM/awesome/issues/4143">X11 int16 overflow during mouse resize that needs clamping</a>  <code>#4143</code> · updated: 2026-12-21 · created: 2026-11-08  
-  labels: bug, good first issue
-
-## external-secrets/external-secrets  ⭐ 7016
+## external-secrets/external-secrets  ⭐ 7027
 [Repository](https://github.com/external-secrets/external-secrets)
 
 - <a href="https://github.com/external-secrets/external-secrets/issues/7329">Azure KeyVault + AKS: Support for Identity Binding</a>  <code>#7329</code> · updated: 2026-11-21 · created: 2026-11-18  
   labels: good first issue, kind/feature, area/azure
 
-## GreptimeTeam/greptimedb  ⭐ 6908
+## awesomeWM/awesome  ⭐ 7020
+[Repository](https://github.com/awesomeWM/awesome)
+
+- <a href="https://github.com/awesomeWM/awesome/issues/4143">X11 int16 overflow during mouse resize that needs clamping</a>  <code>#4143</code> · updated: 2026-12-21 · created: 2026-11-08  
+  labels: bug, good first issue
+
+## VUILabsAI/Luna-Translator  ⭐ 7007
+[Repository](https://github.com/VUILabsAI/Luna-Translator)
+
+- <a href="https://github.com/VUILabsAI/Luna-Translator/issues/46">Add an offline / local-model provider adapter (Whisper + local LLM + Kokoro/Piper TTS)</a>  <code>#46</code> · updated: 2026-12-17 · created: 2026-12-09  
+  labels: enhancement, good first issue, help wanted
+- <a href="https://github.com/VUILabsAI/Luna-Translator/issues/90">[Benchmark &amp; Dataset] Multi-API Simultaneous Interpretation Benchmark: Luna Public API vs OpenAI Realtime / Gemini Live / Qwen LiveTranslate</a>  <code>#90</code> · updated: 2026-12-11 · created: 2026-12-11  
+  labels: enhancement, good first issue, help wanted
+
+## GreptimeTeam/greptimedb  ⭐ 6920
 [Repository](https://github.com/GreptimeTeam/greptimedb)
 
 - <a href="https://github.com/GreptimeTeam/greptimedb/issues/10471">Elasticsearch _bulk returns 201 for documents that fail to insert</a>  <code>#10471</code> · updated: 2026-12-03 · created: 2026-11-17  
   labels: C-bug, good first issue, help wanted
 
-## supercollider/supercollider  ⭐ 6892
+## supercollider/supercollider  ⭐ 6897
 [Repository](https://github.com/supercollider/supercollider)
 
 - <a href="https://github.com/supercollider/supercollider/issues/7853">Fix minor problems in docs</a>  <code>#7853</code> · updated: 2026-11-08 · created: 2026-11-08  
   labels: bug, comp: help, good-first-issue
 
-## opencost/opencost  ⭐ 6863
+## opencost/opencost  ⭐ 6868
 [Repository](https://github.com/opencost/opencost)
 
 - <a href="https://github.com/opencost/opencost/issues/4330">Confine config and export file writes with os.Root</a>  <code>#4330</code> · updated: 2026-12-13 · created: 2026-12-12  
   labels: enhancement, good first issue, security
 
-## k0sproject/k0s  ⭐ 6650
-[Repository](https://github.com/k0sproject/k0s)
+## mesonbuild/meson  ⭐ 6700
+[Repository](https://github.com/mesonbuild/meson)
 
-- <a href="https://github.com/k0sproject/k0s/issues/8371">Move internal-only packages under internal/</a>  <code>#8371</code> · updated: 2026-12-11 · created: 2026-09-24  
-  labels: good first issue, chore
+- <a href="https://github.com/mesonbuild/meson/issues/16283">copy a readonly file will cause error</a>  <code>#16283</code> · updated: 2026-12-23 · created: 2026-10-21  
+  labels: bug, good first issue, exception
 
-## open-telemetry/opentelemetry-go  ⭐ 6639
+## open-telemetry/opentelemetry-go  ⭐ 6641
 [Repository](https://github.com/open-telemetry/opentelemetry-go)
 
 - <a href="https://github.com/open-telemetry/opentelemetry-go/issues/9397">Show stopping a log Record attribute walk</a>  <code>#9397</code> · updated: 2026-12-19 · created: 2026-11-04  
@@ -2710,21 +2640,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/open-telemetry/opentelemetry-go/issues/9430">Document resource environment merging on provider WithResource options</a>  <code>#9430</code> · updated: 2026-11-16 · created: 2026-11-04  
   labels: help wanted, good first issue, contribfest
 
-## open-edge-platform/anomalib  ⭐ 6504
+## open-edge-platform/anomalib  ⭐ 6517
 [Repository](https://github.com/open-edge-platform/anomalib)
 
 - <a href="https://github.com/open-edge-platform/anomalib/issues/3964">✨ Stop unit and integration tests after the first failure</a>  <code>#3964</code> · updated: 2026-12-01 · created: 2026-11-27  
   labels: CI, Good First Issue, Tests, Feature Request
 
-## roc-lang/roc  ⭐ 6372
+## roc-lang/roc  ⭐ 6380
 [Repository](https://github.com/roc-lang/roc)
 
-- <a href="https://github.com/roc-lang/roc/issues/14149">Website, tutorial, and language reference do not cover the improved `expect` behaviour</a>  <code>#14149</code> · updated: 2026-12-21 · created: 2026-12-21  
+- <a href="https://github.com/roc-lang/roc/issues/14149">Website, tutorial, and language reference do not cover the improved `expect` behaviour</a>  <code>#14149</code> · updated: 2026-12-25 · created: 2026-12-21  
   labels: good first issue, repo docs
 
-## kserve/kserve  ⭐ 6345
+## kserve/kserve  ⭐ 6353
 [Repository](https://github.com/kserve/kserve)
 
+- <a href="https://github.com/kserve/kserve/issues/6858">Add Helm render tests for controller resource overrides</a>  <code>#6858</code> · updated: 2026-12-19 · created: 2026-12-11  
+  labels: help wanted, good first issue
 - <a href="https://github.com/kserve/kserve/issues/6723">Consider moving UBI-based images to UBI 10</a>  <code>#6723</code> · updated: 2026-12-11 · created: 2026-11-30  
   labels: help wanted, good first issue
 - <a href="https://github.com/kserve/kserve/issues/6393">cpu_count() misses CPU limits set on parent cgroups</a>  <code>#6393</code> · updated: 2026-12-04 · created: 2026-10-15  
@@ -2734,39 +2666,223 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kserve/kserve/issues/6699">Align llm-d component versions across KServe</a>  <code>#6699</code> · updated: 2026-12-02 · created: 2026-11-27  
   labels: help wanted, good first issue
 
-## maziyarpanahi/openmed  ⭐ 6301
+## maziyarpanahi/openmed  ⭐ 6312
 [Repository](https://github.com/maziyarpanahi/openmed)
 
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5301">Add a synthetic i2b2-format corpus builder for offline tests</a>  <code>#5301</code> · updated: 2026-12-22 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5300">Test that the Android model catalog ignores new manifest fields</a>  <code>#5300</code> · updated: 2026-12-22 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5295">Add a synthetic successive-release fixture for composition tests</a>  <code>#5295</code> · updated: 2026-12-22 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6100">Add a secret-token detector to OpenMedKit for Swift</a>  <code>#6100</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6050">Report registered calendars and their year ranges in openmed doctor</a>  <code>#6050</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6043">Pin keyed text hashes with synthetic golden and negative vectors</a>  <code>#6043</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6079">Record SHA-256 and size for each GGUF artifact and add an export verifier</a>  <code>#6079</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6078">Add MapleTaskResult.from_dict to reload saved Maple task results strictly</a>  <code>#6078</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6093">Publish a JSON Schema for multimodal abstention records</a>  <code>#6093</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6039">Raise typed errors that name the bad argument in text_normalize</a>  <code>#6039</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/4665">Capture stated LI-RADS, PI-RADS, TI-RADS and O-RADS categories</a>  <code>#4665</code> · updated: 2026-12-23 · created: 2026-11-07  
+  labels: help wanted, good first issue, improvement, P2, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6055">Map Presidio&#x27;s country-specific entity types to canonical labels</a>  <code>#6055</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6015">Read WAVE_FORMAT_EXTENSIBLE headers in the WAV metadata reader</a>  <code>#6015</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6070">Filter `openmed benchmark list-suites` by access class and task</a>  <code>#6070</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6097">Return request-id and proxy headers on privacy-proxy error responses</a>  <code>#6097</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6104">Add a property test that streamed placeholder restoration ignores chunk boundaries</a>  <code>#6104</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/4765">Count EDF signals by kind in the content-free EDF report</a>  <code>#4765</code> · updated: 2026-12-23 · created: 2026-11-07  
+  labels: help wanted, good first issue, improvement, P2, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6095">Detect credentials in URL query parameters in the secret detector</a>  <code>#6095</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6091">Add a dry-run plan with JSON output to the GGUF export command</a>  <code>#6091</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6073">Reject malformed Presidio results with errors that name the field</a>  <code>#6073</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6107">Add round-trip property tests for EvidenceRef and PolicyReceipt</a>  <code>#6107</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6102">Reject invalid OPENMED_MCP settings when openmed-mcp starts</a>  <code>#6102</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6035">Fold Gurmukhi, Gujarati, Odia, Tamil, Kannada and Malayalam digits in normalize_digits</a>  <code>#6035</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6115">Add a --no-offsets flag to openmed redact for counts-only reports</a>  <code>#6115</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P3, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6114">Serialize a parsed Android SDK config to canonical JSON with value equality</a>  <code>#6114</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6113">Add an openmed receipt verify command with JSON output</a>  <code>#6113</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6112">Document the privacy-proxy transport contract with tested snippets</a>  <code>#6112</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6111">Render the 5.0 removals ledger as a migration docs table</a>  <code>#6111</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6109">Document redact-files report fields and error codes with a drift test</a>  <code>#6109</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6108">Add a runnable policy-receipt sign-and-verify example</a>  <code>#6108</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6106">Add synthetic line-ending fixtures with expected output for openmed redact</a>  <code>#6106</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6105">Add hostile-entity negative controls for the redact-files report</a>  <code>#6105</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6103">Add property tests for secret-detector span invariants</a>  <code>#6103</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6101">Detect secrets under quoted keys and stop header spans at a closing quote</a>  <code>#6101</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6099">Add a secret-token detector to the web kit for the Python token shapes</a>  <code>#6099</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6098">Report an unknown --encoding as a usage error in openmed redact</a>  <code>#6098</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6096">Detect GitLab, SendGrid and DigitalOcean tokens and Slack webhook URLs</a>  <code>#6096</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6094">Map each generative model policy rule to the code that enforces it</a>  <code>#6094</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P3, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6092">Add a verify mode to the Maple MLX variant export command</a>  <code>#6092</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6090">Add a runnable offline generated-text guard example</a>  <code>#6090</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6089">Add a runnable offline edge-VLM example with a synthetic provider</a>  <code>#6089</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6088">Document every Maple response error code and test the table against the code</a>  <code>#6088</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6087">Table-test calibration profile validation in openmedkit-web</a>  <code>#6087</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6086">Add shared multilingual Maple response vectors with offset truth</a>  <code>#6086</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6085">Add property tests for Maple span parsing and redaction</a>  <code>#6085</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6084">Add Swift boundary tests for the generated-text guard limits</a>  <code>#6084</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6083">Add negative tests for Maple redaction parsing in the Android demo</a>  <code>#6083</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6082">Reject Maple entity and relation rows whose evidence is absent from the source on Android</a>  <code>#6082</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6081">Pick a document delimiter that source text cannot close in Swift Maple prompts</a>  <code>#6081</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6080">Render ambient draft evaluation reports as Markdown with suppressed cells marked</a>  <code>#6080</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6077">Reject non-positive token limits and out-of-range sampling values in Maple calls</a>  <code>#6077</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6076">Keep model-emitted key names out of Maple response error messages</a>  <code>#6076</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6075">Reject duplicate keys in Maple JSON responses instead of keeping the last value</a>  <code>#6075</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6074">Report the file line when a JSONL eval fixture row cannot be loaded</a>  <code>#6074</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6072">Add `openmed benchmark check-fixtures` to validate fixture files offline</a>  <code>#6072</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6071">Publish a JSON Schema for the cloud price table</a>  <code>#6071</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6069">Document the false-negative explorer command</a>  <code>#6069</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6068">Add a runnable comparator matrix example with a custom runner</a>  <code>#6068</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6067">Document the Philter, pyDeid and scrubadub adapters</a>  <code>#6067</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6066">Reject inverted and out-of-range spans in the Philter and pyDeid adapters</a>  <code>#6066</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6065">Add negative-control tests for the comparator matrix</a>  <code>#6065</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6064">Expand the Bulgarian, Greek and Croatian i18n fixtures to three notes each</a>  <code>#6064</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6063">Add lab-flag rows to the multilingual normalization fixture</a>  <code>#6063</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6062">Export OpenMedKit de-identification entities as Presidio analyzer results</a>  <code>#6062</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6061">Export Android kit span actions as Presidio analyzer results</a>  <code>#6061</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6060">Export web kit spans as Presidio analyzer results</a>  <code>#6060</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6059">Score recorded kit-parity results with the eval harness</a>  <code>#6059</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6058">Add an in-process scrubadub comparator runner</a>  <code>#6058</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6057">Record PII spans the spaCy component cannot align to tokens</a>  <code>#6057</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6056">Add minimum-score and top-k filters to the scispaCy linker adapter</a>  <code>#6056</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6054">Export a JSON Schema for calendar table documents</a>  <code>#6054</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P3, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6053">Document which boundary-label prefixes each runtime&#x27;s token decoder accepts</a>  <code>#6053</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P3, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6052">Pin the ISO date and time parser with golden and negative vectors</a>  <code>#6052</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P3, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6051">Report which Python identifier validators have no shared parity vectors</a>  <code>#6051</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6049">Add a runnable offline example that shifts non-Gregorian calendar dates</a>  <code>#6049</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6048">Document detection normalization: NFKC, digit folding and the offset map</a>  <code>#6048</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6047">Document the identifier checksum validators and which kits port each one</a>  <code>#6047</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6046">Add direct unit tests for the web kit&#x27;s decodeBioTokenSpans boundary handling</a>  <code>#6046</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6045">Pin BILOU and underscore boundary prefixes in Kotlin token aggregation tests</a>  <code>#6045</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6044">Test that checksum validators reject every single-digit substitution</a>  <code>#6044</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6042">Replay the shared validator edge-case vectors in the Swift validator tests</a>  <code>#6042</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6041">Accept bytearray and memoryview keys in the date-shift offset helper</a>  <code>#6041</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6040">Report value-free error codes from Kotlin DateShift failures</a>  <code>#6040</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6038">Reject id2label maps with missing or non-contiguous ids in build_label_info</a>  <code>#6038</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6037">Group E- and S- tagged tokens in Swift PostProcessing.decodeEntities</a>  <code>#6037</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6036">Stop reading superscript and circled digits as decimal digits in locale parsing</a>  <code>#6036</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6034">Pin untested refusals in speech endpoints, voice embeddings and language routing</a>  <code>#6034</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P3, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6033">Pin the untested WAV metadata refusal categories</a>  <code>#6033</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P3, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6032">Export a JSON Schema for the physiological waveform quality report</a>  <code>#6032</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6031">Export a JSON Schema for multimodal review results</a>  <code>#6031</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6030">List the notice catalog from the multimodal notice command</a>  <code>#6030</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6029">Add a runnable offline example that plans windows and resampling for a WAV</a>  <code>#6029</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6028">Add a comparison page for the EDF, WFDB, aECG and DICOM ECG waveform readers</a>  <code>#6028</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6027">Link the ECG, waveform and audio pages from the multimodal docs index</a>  <code>#6027</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6026">Rewrite the WAV metadata page as a reference with every refusal category</a>  <code>#6026</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6025">Share EDF refusal vectors between the Python and Swift readers</a>  <code>#6025</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6024">Generate synthetic lung-sound clips with wheeze and crackle interval truth</a>  <code>#6024</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6023">Sweep audio resampling plans for rounding and duration-error invariants</a>  <code>#6023</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6022">Accept bytearray and memoryview sources in the EDF, WFDB and WAV readers</a>  <code>#6022</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6021">Reject WAV headers with PCM bit depths no decoder accepts</a>  <code>#6021</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6020">Validate digest-bound multimodal review results in the web kit</a>  <code>#6020</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6019">Plan audio windows in the Android kit from shared vectors</a>  <code>#6019</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6018">Read bounded WAV header metadata in OpenMedKit</a>  <code>#6018</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6017">Add six-by-two and rhythm-strip presets to the ECG lead layout</a>  <code>#6017</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, feature, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/6016">Reject channel quality reports whose codes, counts and state disagree</a>  <code>#6016</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: help wanted, good first issue, improvement, P2, contributor-reserved, roadmap-v6
+- <a href="https://github.com/maziyarpanahi/openmed/issues/4980">Add cited cloud price rows for DetectPHI and Sensitive Data Protection</a>  <code>#4980</code> · updated: 2026-12-22 · created: 2026-11-07  
+  labels: help wanted, good first issue, improvement, P2, roadmap-v5
+- <a href="https://github.com/maziyarpanahi/openmed/issues/5085">Add a runnable offline Maple structured-task example with an injected runner</a>  <code>#5085</code> · updated: 2026-12-22 · created: 2026-11-07  
+  labels: documentation, help wanted, good first issue, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/5081">Export a JSON Schema for Maple structured task results</a>  <code>#5081</code> · updated: 2026-12-22 · created: 2026-11-07  
   labels: help wanted, good first issue, feature, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4763">Generate synthetic EDF+ hypnogram fixtures with Sleep-EDF stage annotations</a>  <code>#4763</code> · updated: 2026-12-22 · created: 2026-11-07  
   labels: help wanted, good first issue, improvement, P2, roadmap-v6
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4767">Add an example that prints content-free reports for synthetic waveform files</a>  <code>#4767</code> · updated: 2026-12-22 · created: 2026-11-07  
   labels: documentation, help wanted, good first issue, P2, roadmap-v6
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5298">Add an eval CLI command for the clinical validation study runner</a>  <code>#5298</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: help wanted, good first issue, feature, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5290">Replace the 1.8 LTS row in the release channels page</a>  <code>#5290</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: documentation, help wanted, good first issue, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5291">Refuse minor and major bumps in the changelog tool for an LTS line</a>  <code>#5291</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5292">Add a field-safety notice template to the compliance templates</a>  <code>#5292</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: documentation, help wanted, good first issue, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5294">Document running the i2b2 de-identification suite on local credentialed data</a>  <code>#5294</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: documentation, help wanted, good first issue, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5296">Add a synthetic free-text quasi-identifier fixture set</a>  <code>#5296</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5299">Lint documentation for medical-device and certification claims</a>  <code>#5299</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5302">Record since, remove_in and replacement for deprecated symbols in the API diff</a>  <code>#5302</code> · updated: 2026-12-21 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v4
-- <a href="https://github.com/maziyarpanahi/openmed/issues/4665">Capture stated LI-RADS, PI-RADS, TI-RADS and O-RADS categories</a>  <code>#4665</code> · updated: 2026-12-12 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v6
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4971">Add a BC4CHEMD corpus source to the biomedical NER suite</a>  <code>#4971</code> · updated: 2026-12-12 · created: 2026-11-07  
   labels: help wanted, good first issue, feature, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4657">Add an offline ValueSet validate-code example with a synthetic ValueSet</a>  <code>#4657</code> · updated: 2026-12-12 · created: 2026-11-07  
@@ -2817,8 +2933,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: help wanted, good first issue, improvement, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/5087">Add a Markdown renderer for decision qualification reports</a>  <code>#5087</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: help wanted, good first issue, feature, P2, roadmap-v5
-- <a href="https://github.com/maziyarpanahi/openmed/issues/5085">Add a runnable offline Maple structured-task example with an injected runner</a>  <code>#5085</code> · updated: 2026-11-07 · created: 2026-11-07  
-  labels: documentation, help wanted, good first issue, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/5084">Publish a JSON Schema for edge-VLM result metadata</a>  <code>#5084</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: help wanted, good first issue, feature, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/5083">Reject duplicate keys and other hostile manifests in the Maple ONNX bundle validator</a>  <code>#5083</code> · updated: 2026-11-07 · created: 2026-11-07  
@@ -2838,8 +2952,6 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4982">Document the Presidio RecognizerResult adapter</a>  <code>#4982</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: documentation, help wanted, good first issue, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4981">Add synthetic Spark NLP annotation conformance fixtures</a>  <code>#4981</code> · updated: 2026-11-07 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v5
-- <a href="https://github.com/maziyarpanahi/openmed/issues/4980">Add cited cloud price rows for DetectPHI and Sensitive Data Protection</a>  <code>#4980</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: help wanted, good first issue, improvement, P2, roadmap-v5
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4979">Cite sources and threshold provenance in the re-identification guide</a>  <code>#4979</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: documentation, help wanted, good first issue, P2, roadmap-v5
@@ -2879,8 +2991,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: help wanted, good first issue, improvement, P2, roadmap-v6
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4766">Document HealthKit and Health Connect data availability for integrators</a>  <code>#4766</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: documentation, help wanted, good first issue, P2, roadmap-v6
-- <a href="https://github.com/maziyarpanahi/openmed/issues/4765">Count EDF signals by kind in the content-free EDF report</a>  <code>#4765</code> · updated: 2026-11-07 · created: 2026-11-07  
-  labels: help wanted, good first issue, improvement, P2, roadmap-v6
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4764">Check waveform reader notices match between Python and Swift</a>  <code>#4764</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: help wanted, good first issue, improvement, P2, roadmap-v6
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4762">Generate synthetic heart-sound waveforms with S1 and S2 timing truth</a>  <code>#4762</code> · updated: 2026-11-07 · created: 2026-11-07  
@@ -2920,25 +3030,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/maziyarpanahi/openmed/issues/4543">Write a readiness checklist for sites joining an offline evaluation</a>  <code>#4543</code> · updated: 2026-11-07 · created: 2026-11-07  
   labels: documentation, help wanted, good first issue, P2, roadmap-v7
 
-## containers/podman-compose  ⭐ 6299
+## containers/podman-compose  ⭐ 6300
 [Repository](https://github.com/containers/podman-compose)
 
 - <a href="https://github.com/containers/podman-compose/issues/1622">Release workflow never publishes a binary</a>  <code>#1622</code> · updated: 2026-11-18 · created: 2026-11-18  
   labels: bug, good first issue
 
-## WeblateOrg/weblate  ⭐ 6220
+## newton-physics/newton  ⭐ 6256
+[Repository](https://github.com/newton-physics/newton)
+
+- <a href="https://github.com/newton-physics/newton/issues/5539">ViewerViser.url emits an unbracketed URL for IPv6 bind addresses</a>  <code>#5539</code> · updated: 2026-12-22 · created: 2026-11-22  
+  labels: good first issue, viewer
+
+## WeblateOrg/weblate  ⭐ 6223
 [Repository](https://github.com/WeblateOrg/weblate)
 
 - <a href="https://github.com/WeblateOrg/weblate/issues/22938">Add check for C++ `std::format` template strings</a>  <code>#22938</code> · updated: 2026-11-19 · created: 2026-11-18  
   labels: Waiting for: Demand, good first issue, Area: Quality checks
 
-## newton-physics/newton  ⭐ 6217
-[Repository](https://github.com/newton-physics/newton)
-
-- <a href="https://github.com/newton-physics/newton/issues/5539">ViewerViser.url emits an unbracketed URL for IPv6 bind addresses</a>  <code>#5539</code> · updated: 2026-11-25 · created: 2026-11-22  
-  labels: good first issue, viewer
-
-## foxcpp/maddy  ⭐ 6149
+## foxcpp/maddy  ⭐ 6152
 [Repository](https://github.com/foxcpp/maddy)
 
 - <a href="https://github.com/foxcpp/maddy/issues/905">TLS support for milter client</a>  <code>#905</code> · updated: 2026-12-13 · created: 2026-11-16  
@@ -2946,26 +3056,36 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/foxcpp/maddy/issues/882">smtp/pipeline: Skip body buffering if both source and target support it</a>  <code>#882</code> · updated: 2026-11-11 · created: 2026-10-28  
   labels: performance, mta-out, mta-in, good first issue, enhancement
 
-## Vita3K/Vita3K  ⭐ 6103
+## Vita3K/Vita3K  ⭐ 6114
 [Repository](https://github.com/Vita3K/Vita3K)
 
 - <a href="https://github.com/Vita3K/Vita3K/issues/4586">[Feature Request]:  Three features I have been thinking about...</a>  <code>#4586</code> · updated: 2026-12-18 · created: 2026-12-11  
   labels: good first issue, feature request
 
-## Marker-Inc-Korea/AutoRAG  ⭐ 6095
+## Marker-Inc-Korea/AutoRAG  ⭐ 6105
 [Repository](https://github.com/Marker-Inc-Korea/AutoRAG)
 
 - <a href="https://github.com/Marker-Inc-Korea/AutoRAG/issues/2082">datasource: Anarlog (local-first meeting notetaker) local archive crawler</a>  <code>#2082</code> · updated: 2026-11-26 · created: 2026-11-02  
   labels: enhancement, good first issue, help wanted, AutoRAG-2.0, datasource-skill, Low Priority
 
-## stdlib-js/stdlib  ⭐ 6061
+## scenario-labs/skills  ⭐ 6086
+[Repository](https://github.com/scenario-labs/skills)
+
+- <a href="https://github.com/scenario-labs/skills/issues/192">Install a whole skill group from the command line (e.g. --group scenario-blender)</a>  <code>#192</code> · updated: 2026-10-15 · created: 2026-10-07  
+  labels: good first issue
+
+## stdlib-js/stdlib  ⭐ 6067
 [Repository](https://github.com/stdlib-js/stdlib)
 
+- <a href="https://github.com/stdlib-js/stdlib/issues/16453">Fix JavaScript lint errors</a>  <code>#16453</code> · updated: 2026-12-24 · created: 2026-11-02  
+  labels: Good First Issue
 - <a href="https://github.com/stdlib-js/stdlib/issues/16407">Fix broken Markdown link: https://docs.travis-ci.com/user/customizing-the-build</a>  <code>#16407</code> · updated: 2026-12-19 · created: 2026-11-01  
   labels: Good First Issue
 - <a href="https://github.com/stdlib-js/stdlib/issues/16654">[RFC]: Improve zero-dimensional ndarray creation in tests and examples</a>  <code>#16654</code> · updated: 2026-12-16 · created: 2026-11-16  
   labels: RFC, Documentation, difficulty: 1, Accepted, Good First Issue, Tracking Issue, JavaScript, Modernization
-- <a href="https://github.com/stdlib-js/stdlib/issues/16453">Fix JavaScript lint errors</a>  <code>#16453</code> · updated: 2026-11-26 · created: 2026-11-02  
+- <a href="https://github.com/stdlib-js/stdlib/issues/17026">Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/develop/docs/misc/built_in_math_bugs.md</a>  <code>#17026</code> · updated: 2026-12-08 · created: 2026-12-01  
+  labels: Good First Issue
+- <a href="https://github.com/stdlib-js/stdlib/issues/17032">Fix broken Markdown link: https://github.com/stdlib-js/stdlib/blob/78e0cfd8b6c0429a443b07fd39fa9dd53bf44d23/lib/node_modules/%40stdlib/lapack/base/dgttrf/lib/base.js#L75</a>  <code>#17032</code> · updated: 2026-12-02 · created: 2026-12-01  
   labels: Good First Issue
 - <a href="https://github.com/stdlib-js/stdlib/issues/16470">Fix JavaScript lint errors</a>  <code>#16470</code> · updated: 2026-11-26 · created: 2026-11-03  
   labels: Good First Issue
@@ -2982,19 +3102,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/stdlib-js/stdlib/issues/15831">Fix JavaScript lint errors</a>  <code>#15831</code> · updated: 2026-10-03 · created: 2026-10-03  
   labels: Good First Issue
 
-## scenario-labs/skills  ⭐ 5929
-[Repository](https://github.com/scenario-labs/skills)
-
-- <a href="https://github.com/scenario-labs/skills/issues/192">Install a whole skill group from the command line (e.g. --group scenario-blender)</a>  <code>#192</code> · updated: 2026-10-15 · created: 2026-10-07  
-  labels: good first issue
-
-## Eventual-Inc/Daft  ⭐ 5906
+## Eventual-Inc/Daft  ⭐ 5912
 [Repository](https://github.com/Eventual-Inc/Daft)
 
 - <a href="https://github.com/Eventual-Inc/Daft/issues/7707">Track thinking tokens count as a separate metric from output_tokens in `prompt` function</a>  <code>#7707</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: enhancement, good first issue, help wanted
 
-## TabularisDB/tabularis  ⭐ 5827
+## TabularisDB/tabularis  ⭐ 5840
 [Repository](https://github.com/TabularisDB/tabularis)
 
 - <a href="https://github.com/TabularisDB/tabularis/issues/1158">[Feat]: Offer an optional UTF8 BOM for CSV file exports</a>  <code>#1158</code> · updated: 2026-12-06 · created: 2026-10-17  
@@ -3002,7 +3116,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/TabularisDB/tabularis/issues/1696">[Feat]: SQL editor: compact the selection or the current statement onto one line</a>  <code>#1696</code> · updated: 2026-12-01 · created: 2026-12-01  
   labels: good first issue, feature request
 
-## melgarafael/DeskcommCRM  ⭐ 5789
+## melgarafael/DeskcommCRM  ⭐ 5819
 [Repository](https://github.com/melgarafael/DeskcommCRM)
 
 - <a href="https://github.com/melgarafael/DeskcommCRM/issues/6809">Hotelaria › Hotéis em inglês: a lista de hotéis fica em português</a>  <code>#6809</code> · updated: 2026-12-22 · created: 2026-12-21  
@@ -3014,7 +3128,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pylint-dev/pylint/issues/11702">Clarification about `--logging-format-style` (old/new) in documentation</a>  <code>#11702</code> · updated: 2026-10-23 · created: 2026-10-20  
   labels: Good first issue, Documentation :green_book:
 
-## openemr/openemr  ⭐ 5712
+## openemr/openemr  ⭐ 5723
 [Repository](https://github.com/openemr/openemr)
 
 - <a href="https://github.com/openemr/openemr/issues/16622">bug(search): token search throws on integer values</a>  <code>#16622</code> · updated: 2026-12-20 · created: 2026-12-20  
@@ -3022,43 +3136,59 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/openemr/openemr/issues/14701">fix(vitals): Replace imprecise temperature and length conversion constants</a>  <code>#14701</code> · updated: 2026-10-20 · created: 2026-10-19  
   labels: good first issue
 
-## rmax/scrapy-redis  ⭐ 5650
+## clipy-recorder/clipy  ⭐ 5668
+[Repository](https://github.com/clipy-recorder/clipy)
+
+- <a href="https://github.com/clipy-recorder/clipy/issues/210">Shortcuts editor: say when a shortcut is set but not working</a>  <code>#210</code> · updated: 2026-12-18 · created: 2026-11-28  
+  labels: accessibility, enhancement, good first issue, tier: easy, needs: desktop, area: desktop
+
+## rmax/scrapy-redis  ⭐ 5651
 [Repository](https://github.com/rmax/scrapy-redis)
 
 - <a href="https://github.com/rmax/scrapy-redis/issues/327">Warnings: different warning message pops out when running tox</a>  <code>#327</code> · updated: 2026-11-02 · created: 2026-10-26  
   labels: good first issue
 
-## armbian/build  ⭐ 5609
+## armbian/build  ⭐ 5618
 [Repository](https://github.com/armbian/build)
 
-- <a href="https://github.com/armbian/build/issues/12022">[Bug]: expand_kernel_defconfig.sh fails on linux-rk35xx-vendor.config against mainline 6.1</a>  <code>#12022</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/armbian/build/issues/12029">[Feature Request]: RK3588 DDR frequency scaling (DMC) on mainline kernels, starting with Turing RK1</a>  <code>#12029</code> · updated: 2026-12-23 · created: 2026-12-22  
   labels: Good first issue
 - <a href="https://github.com/armbian/build/issues/11832">radxa-cubie-a7a: NPU inference hangs with the vendor VIPLite 2.0.3.5 driver and the public 2.0.3.2 userspace</a>  <code>#11832</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: Good first issue
 - <a href="https://github.com/armbian/build/issues/10862">boot-*.cmd: one failing DT overlay discards every selected overlay for that boot</a>  <code>#10862</code> · updated: 2026-09-30 · created: 2026-09-30  
   labels: Good first issue
 
-## Project-HAMi/HAMi  ⭐ 5524
+## Project-HAMi/HAMi  ⭐ 5583
 [Repository](https://github.com/Project-HAMi/HAMi)
 
-- <a href="https://github.com/Project-HAMi/HAMi/issues/3881">fix(nvidia): mask zero-GPU containers in mixed GPU pods</a>  <code>#3881</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/Project-HAMi/HAMi/issues/3977">Kunlun vXPU silently accepts invalid vxpu-memory requests</a>  <code>#3977</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: kind/bug, good first issue
 
-## apache/iggy  ⭐ 5468
+## Nwflower/Reims-Go  ⭐ 5486
+[Repository](https://github.com/Nwflower/Reims-Go)
+
+- <a href="https://github.com/Nwflower/Reims-Go/issues/204">[Bug]: 任务栏软件图标比正常小了一圈</a>  <code>#204</code> · updated: 2026-12-20 · created: 2026-12-05  
+  labels: bug, good first issue
+
+## apache/iggy  ⭐ 5475
 [Repository](https://github.com/apache/iggy)
 
-- <a href="https://github.com/apache/iggy/issues/5035">Go SDK: Test ClusterNodeRole conversion and binary encoding</a>  <code>#5035</code> · updated: 2026-12-22 · created: 2026-11-23  
+- <a href="https://github.com/apache/iggy/issues/5035">Go SDK: Test ClusterNodeRole conversion and binary encoding</a>  <code>#5035</code> · updated: 2026-12-23 · created: 2026-11-23  
   labels: good first issue, test, go, needs-assignment
 - <a href="https://github.com/apache/iggy/issues/5033">Node.js SDK: Add unit tests for cluster node and metadata decoders</a>  <code>#5033</code> · updated: 2026-12-21 · created: 2026-11-23  
   labels: good first issue, test, javascript, needs-assignment
-- <a href="https://github.com/apache/iggy/issues/5031">Node.js SDK: Add unit tests for the toDate timestamp helper</a>  <code>#5031</code> · updated: 2026-12-21 · created: 2026-11-23  
-  labels: good first issue, test, javascript
-- <a href="https://github.com/apache/iggy/issues/4929">Go SDK: Test header key constructors</a>  <code>#4929</code> · updated: 2026-12-21 · created: 2026-11-16  
-  labels: good first issue, test, go
-- <a href="https://github.com/apache/iggy/issues/4647">Python SDK: Expose create_personal_access_token</a>  <code>#4647</code> · updated: 2026-12-21 · created: 2026-10-25  
-  labels: good first issue, python
 
-## zigtools/zls  ⭐ 5443
+## microsoft/PyRIT  ⭐ 5449
+[Repository](https://github.com/microsoft/PyRIT)
+
+- <a href="https://github.com/microsoft/PyRIT/issues/5579">FEAT: Label `WildGuardScorer` scores with what they measure, such as `refusal`, and count blocked responses as refusals</a>  <code>#5579</code> · updated: 2026-12-24 · created: 2026-12-23  
+  labels: good first issue, help wanted
+- <a href="https://github.com/microsoft/PyRIT/issues/5572">FEAT: Add `dra` attack technique (disguise a request letter by letter, then ask the target to rebuild and answer it)</a>  <code>#5572</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: good first issue, help wanted
+- <a href="https://github.com/microsoft/PyRIT/issues/4499">DOC: Document `XPIAManualProcessingWorkflow` on the Workflows page</a>  <code>#4499</code> · updated: 2026-12-23 · created: 2026-11-21  
+  labels: documentation, good first issue, help wanted
+
+## zigtools/zls  ⭐ 5444
 [Repository](https://github.com/zigtools/zls)
 
 - <a href="https://github.com/zigtools/zls/issues/3347">lookup `zls.json` config file in a subdirectory</a>  <code>#3347</code> · updated: 2026-12-08 · created: 2026-12-07  
@@ -3074,51 +3204,47 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/flybywiresim/aircraft/issues/11080">[A32NX/ATSU] KEY NOT ACTIVE message missing for slew key presses</a>  <code>#11080</code> · updated: 2026-12-06 · created: 2026-12-05  
   labels: Bug, Good First Issue, A32NX
 
-## microsoft/PyRIT  ⭐ 5419
-[Repository](https://github.com/microsoft/PyRIT)
+## pierridotite/mobile-agent-testers  ⭐ 5380
+[Repository](https://github.com/pierridotite/mobile-agent-testers)
 
-- <a href="https://github.com/microsoft/PyRIT/issues/4499">DOC: Document `XPIAManualProcessingWorkflow` on the Workflows page</a>  <code>#4499</code> · updated: 2026-11-21 · created: 2026-11-21  
-  labels: documentation, good first issue, help wanted
+- <a href="https://github.com/pierridotite/mobile-agent-testers/issues/19">Translate the README into your language</a>  <code>#19</code> · updated: 2026-12-24 · created: 2026-11-25  
+  labels: documentation, good first issue
 
-## cilium/tetragon  ⭐ 5331
+## cilium/tetragon  ⭐ 5341
 [Repository](https://github.com/cilium/tetragon)
 
 - <a href="https://github.com/cilium/tetragon/issues/5744">mbset: `RemoveID` returns early and leaks the followChildren ID (duplicate value, small programs)</a>  <code>#5744</code> · updated: 2026-10-23 · created: 2026-10-01  
   labels: good first issue, help wanted, area/tracing
 
-## IsmaelMartinez/teams-for-linux  ⭐ 5325
-[Repository](https://github.com/IsmaelMartinez/teams-for-linux)
-
-- <a href="https://github.com/IsmaelMartinez/teams-for-linux/issues/3338">Remove the dead WebRTCPipeWireCapturer flag and document WebRtcPipeWireCamera</a>  <code>#3338</code> · updated: 2026-12-09 · created: 2026-12-09  
-  labels: good first issue, wayland, media, screen-sharing
-
-## grafana/mimir  ⭐ 5319
+## grafana/mimir  ⭐ 5320
 [Repository](https://github.com/grafana/mimir)
 
 - <a href="https://github.com/grafana/mimir/issues/17101">MQE: Add support for bitwise operators</a>  <code>#17101</code> · updated: 2026-10-29 · created: 2026-10-29  
   labels: enhancement, good first issue, mqe
 
-## biopython/biopython  ⭐ 5306
+## biopython/biopython  ⭐ 5308
 [Repository](https://github.com/biopython/biopython)
 
+- <a href="https://github.com/biopython/biopython/issues/5481">Tm_NN and Tm_GC raise unhelpful errors for empty sequences</a>  <code>#5481</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: good first issue
 - <a href="https://github.com/biopython/biopython/issues/5460">Avoid subprocess.call with shell=True in Bio/PDB/ResidueDepth.py S602</a>  <code>#5460</code> · updated: 2026-12-15 · created: 2026-12-15  
   labels: Enhancement, good first issue
 - <a href="https://github.com/biopython/biopython/issues/5461">Avoid tempfile.mktemp() in Tests/test_Phylo.py S306</a>  <code>#5461</code> · updated: 2026-12-15 · created: 2026-12-15  
   labels: Enhancement, good first issue
 
-## XRPLF/xrpld  ⭐ 5264
-[Repository](https://github.com/XRPLF/xrpld)
-
-- <a href="https://github.com/XRPLF/xrpld/issues/8671">[Serialize the transaction in ApplyStateTable::apply only when it is written] (Version: [xrpld 3.5.0])</a>  <code>#8671</code> · updated: 2026-11-13 · created: 2026-11-03  
-  labels: Good First Issue
-
-## vllm-project/aibrix  ⭐ 5263
+## vllm-project/aibrix  ⭐ 5270
 [Repository](https://github.com/vllm-project/aibrix)
 
 - <a href="https://github.com/vllm-project/aibrix/issues/3100">[Call for Testing] Try ModelWarmup in AIBrix v0.8.0 or master branch</a>  <code>#3100</code> · updated: 2026-11-21 · created: 2026-10-15  
   labels: good first issue, help wanted, kind/misc, area/website
 
-## pytorch/executorch  ⭐ 5250
+## XRPLF/xrpld  ⭐ 5269
+[Repository](https://github.com/XRPLF/xrpld)
+
+- <a href="https://github.com/XRPLF/xrpld/issues/8671">[Serialize the transaction in ApplyStateTable::apply only when it is written] (Version: [xrpld 3.5.0])</a>  <code>#8671</code> · updated: 2026-11-13 · created: 2026-11-03  
+  labels: Good First Issue
+
+## pytorch/executorch  ⭐ 5263
 [Repository](https://github.com/pytorch/executorch)
 
 - <a href="https://github.com/pytorch/executorch/issues/25606">[MLX] Any empty output fails at runtime with &quot;write_output: arr.data&lt;void&gt;() is null after wait()&quot;</a>  <code>#25606</code> · updated: 2026-12-21 · created: 2026-11-23  
@@ -3130,13 +3256,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pytorch/executorch/issues/23955">executor_runner segfaults in portable kernels when a .pte tensor has neither a data buffer nor a memory plan (null data pointer)</a>  <code>#23955</code> · updated: 2026-11-10 · created: 2026-10-18  
   labels: good first issue, module: runtime, triaged, bug
 
-## InternLM/xtuner  ⭐ 5225
-[Repository](https://github.com/InternLM/xtuner)
+## ros-navigation/navigation2  ⭐ 5258
+[Repository](https://github.com/ros-navigation/navigation2)
 
-- <a href="https://github.com/InternLM/xtuner/issues/2246">[Perf] Reuse single-element media tensors in qwen3_vl_sft_collator and SequenceContext.cat (follow-up of #2239)</a>  <code>#2246</code> · updated: 2026-11-04 · created: 2026-11-03  
-  labels: enhancement, good first issue
+- <a href="https://github.com/ros-navigation/navigation2/issues/6843">Use Twist from the Odom Smoother in Nav2 Controller rather than Raw Twist</a>  <code>#6843</code> · updated: 2026-11-24 · created: 2026-11-24  
+  labels: bug, good first issue
 
-## f3d-app/f3d  ⭐ 5215
+## f3d-app/f3d  ⭐ 5229
 [Repository](https://github.com/f3d-app/f3d)
 
 - <a href="https://github.com/f3d-app/f3d/issues/3750">More detailed report in Metadata</a>  <code>#3750</code> · updated: 2026-12-19 · created: 2026-11-25  
@@ -3146,22 +3272,16 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/f3d-app/f3d/issues/3573">LDraw support</a>  <code>#3573</code> · updated: 2026-11-16 · created: 2026-10-12  
   labels: good first issue, source:libf3d, help wanted
 
-## pierridotite/mobile-agent-testers  ⭐ 5210
-[Repository](https://github.com/pierridotite/mobile-agent-testers)
+## InternLM/xtuner  ⭐ 5227
+[Repository](https://github.com/InternLM/xtuner)
 
-- <a href="https://github.com/pierridotite/mobile-agent-testers/issues/19">Translate the README into your language</a>  <code>#19</code> · updated: 2026-12-19 · created: 2026-11-25  
-  labels: documentation, good first issue
+- <a href="https://github.com/InternLM/xtuner/issues/2246">[Perf] Reuse single-element media tensors in qwen3_vl_sft_collator and SequenceContext.cat (follow-up of #2239)</a>  <code>#2246</code> · updated: 2026-11-04 · created: 2026-11-03  
+  labels: enhancement, good first issue
 
-## Nwflower/Reims-Go  ⭐ 5155
-[Repository](https://github.com/Nwflower/Reims-Go)
-
-- <a href="https://github.com/Nwflower/Reims-Go/issues/204">[Bug]: 任务栏软件图标比正常小了一圈</a>  <code>#204</code> · updated: 2026-12-20 · created: 2026-12-05  
-  labels: bug, good first issue
-
-## line/armeria  ⭐ 5152
+## line/armeria  ⭐ 5154
 [Repository](https://github.com/line/armeria)
 
-- <a href="https://github.com/line/armeria/issues/7207">Report successful client connection replacements</a>  <code>#7207</code> · updated: 2026-12-11 · created: 2026-12-11  
+- <a href="https://github.com/line/armeria/issues/7207">Report successful client connection replacements</a>  <code>#7207</code> · updated: 2026-12-25 · created: 2026-12-11  
   labels: good first issue
 
 ## quantumlib/Cirq  ⭐ 5129
@@ -3170,7 +3290,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/quantumlib/Cirq/issues/8632">Control gate phase is reduced before gate construction (e.g. `cu`)</a>  <code>#8632</code> · updated: 2026-12-09 · created: 2026-12-09  
   labels: good first issue, kind/bug-report, triage/accepted, area/qasm
 
-## open-telemetry/opentelemetry-collector-contrib  ⭐ 5115
+## open-telemetry/opentelemetry-collector-contrib  ⭐ 5120
 [Repository](https://github.com/open-telemetry/opentelemetry-collector-contrib)
 
 - <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52509">Use generated semantic conventions references instead of local ones</a>  <code>#52509</code> · updated: 2026-12-12 · created: 2026-10-29  
@@ -3184,43 +3304,35 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/52962">[CI CD] consider running AIX build and tests with a label</a>  <code>#52962</code> · updated: 2026-12-01 · created: 2026-11-10  
   labels: help wanted, good first issue, ci-cd
 
-## EvoScientist/EvoScientist  ⭐ 5069
+## EvoScientist/EvoScientist  ⭐ 5075
 [Repository](https://github.com/EvoScientist/EvoScientist)
 
-- <a href="https://github.com/EvoScientist/EvoScientist/issues/955">WeChat plain text: inline Markdown rules change the code inside fenced blocks</a>  <code>#955</code> · updated: 2026-12-07 · created: 2026-12-07  
-  labels: bug, good first issue
 - <a href="https://github.com/EvoScientist/EvoScientist/issues/899">Redact configured channel secrets from log output</a>  <code>#899</code> · updated: 2026-11-26 · created: 2026-11-24  
   labels: enhancement, good first issue, priority: 2
 
-## IBM/mcp-context-forge  ⭐ 5054
+## IBM/mcp-context-forge  ⭐ 5074
 [Repository](https://github.com/IBM/mcp-context-forge)
 
 - <a href="https://github.com/IBM/mcp-context-forge/issues/7901">Chore: Refactor live gateway test fixture sharing and separate deny-path assertions</a>  <code>#7901</code> · updated: 2026-12-13 · created: 2026-12-10  
   labels: good first issue, triage, chore
 
-## sktime/pytorch-forecasting  ⭐ 5036
+## sktime/pytorch-forecasting  ⭐ 5038
 [Repository](https://github.com/sktime/pytorch-forecasting)
 
+- <a href="https://github.com/sktime/pytorch-forecasting/issues/2515">[DOC] Update the v2 docs</a>  <code>#2515</code> · updated: 2026-12-24 · created: 2026-11-14  
+  labels: documentation, good first issue, ptf-v2
 - <a href="https://github.com/sktime/pytorch-forecasting/issues/2549">[ENH] Wishlist for `pytorch-forecasting` v2 models</a>  <code>#2549</code> · updated: 2026-12-14 · created: 2026-11-27  
   labels: enhancement, good first issue, hackathons
 - <a href="https://github.com/sktime/pytorch-forecasting/issues/2561">[ENH] Rename all the places `pkg` to `forecaster` in v2</a>  <code>#2561</code> · updated: 2026-12-02 · created: 2026-11-28  
   labels: enhancement, good first issue, ptf-v2
-- <a href="https://github.com/sktime/pytorch-forecasting/issues/2515">[DOC] Update the v2 docs</a>  <code>#2515</code> · updated: 2026-11-30 · created: 2026-11-14  
-  labels: documentation, good first issue, ptf-v2
 
-## uptrace/bun  ⭐ 5020
+## uptrace/bun  ⭐ 5021
 [Repository](https://github.com/uptrace/bun)
 
 - <a href="https://github.com/uptrace/bun/issues/1442">Upgrade dependencies and modernize the maintenance toolchain</a>  <code>#1442</code> · updated: 2026-12-11 · created: 2026-10-03  
   labels: good first issue, no stalebot
 
-## clipy-recorder/clipy  ⭐ 5014
-[Repository](https://github.com/clipy-recorder/clipy)
-
-- <a href="https://github.com/clipy-recorder/clipy/issues/210">Shortcuts editor: say when a shortcut is set but not working</a>  <code>#210</code> · updated: 2026-12-18 · created: 2026-11-28  
-  labels: accessibility, enhancement, good first issue, tier: easy, needs: desktop, area: desktop
-
-## YosysHQ/yosys  ⭐ 5005
+## YosysHQ/yosys  ⭐ 5015
 [Repository](https://github.com/YosysHQ/yosys)
 
 - <a href="https://github.com/YosysHQ/yosys/issues/6311">synth_xilinx: DSP packing drops sign-extension bits</a>  <code>#6311</code> · updated: 2026-12-19 · created: 2026-10-08  
@@ -3236,23 +3348,21 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/YosysHQ/yosys/issues/6316">synth_nexus: pre-adder operands are swapped</a>  <code>#6316</code> · updated: 2026-12-07 · created: 2026-10-09  
   labels: Good First Issue
 
-## JabRef/jabref  ⭐ 4985
+## JabRef/jabref  ⭐ 4989
 [Repository](https://github.com/JabRef/jabref)
 
-- <a href="https://github.com/JabRef/jabref/issues/18147">Fix dark background in Chat with Groups</a>  <code>#18147</code> · updated: 2026-12-20 · created: 2026-12-17  
+- <a href="https://github.com/JabRef/jabref/issues/18147">Fix dark background in Chat with Groups</a>  <code>#18147</code> · updated: 2026-12-24 · created: 2026-12-17  
   labels: good first issue, 📍 Assigned, 📌 Pinned
-- <a href="https://github.com/JabRef/jabref/issues/18086">Beautify PDF linking walkthrough</a>  <code>#18086</code> · updated: 2026-12-19 · created: 2026-12-10  
-  labels: good first issue, 📍 Assigned, 🔔 reminder-sent
-- <a href="https://github.com/JabRef/jabref/issues/17686">Link &quot;On Disk&quot; header to location of backup file</a>  <code>#17686</code> · updated: 2026-12-06 · created: 2026-11-03  
-  labels: good first issue, component: backup, 📍 Assigned, 📌 Pinned, 🔔 reminder-sent
+- <a href="https://github.com/JabRef/jabref/issues/18086">Beautify PDF linking walkthrough</a>  <code>#18086</code> · updated: 2026-12-23 · created: 2026-12-10  
+  labels: good first issue, 📍 Assigned, 📌 Pinned, 🔔 reminder-sent
 
-## style-dictionary/style-dictionary  ⭐ 4951
+## style-dictionary/style-dictionary  ⭐ 4957
 [Repository](https://github.com/style-dictionary/style-dictionary)
 
 - <a href="https://github.com/style-dictionary/style-dictionary/issues/1773">[Docs] Basic example filter is wrong for DTCG</a>  <code>#1773</code> · updated: 2026-10-25 · created: 2026-10-10  
   labels: help wanted, documentation, good first issue, 5.0
 
-## lobsters/lobsters  ⭐ 4874
+## lobsters/lobsters  ⭐ 4882
 [Repository](https://github.com/lobsters/lobsters)
 
 - <a href="https://github.com/lobsters/lobsters/issues/2238">Deleting the second copy of a private message returns 500 when its notification exists</a>  <code>#2238</code> · updated: 2026-11-30 · created: 2026-09-30  
@@ -3274,15 +3384,17 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pytorch/ignite/issues/3969">Checkpoint silently rejects valid scores after storing a NaN priority</a>  <code>#3969</code> · updated: 2026-12-21 · created: 2026-12-04  
   labels: bug, good first issue
 
-## CorsixTH/CorsixTH  ⭐ 4786
+## CorsixTH/CorsixTH  ⭐ 4789
 [Repository](https://github.com/CorsixTH/CorsixTH)
 
 - <a href="https://github.com/CorsixTH/CorsixTH/issues/3606">Good First Issue: Observe Random Announcements behaviour in regular gameplay</a>  <code>#3606</code> · updated: 2026-11-24 · created: 2026-10-24  
   labels: Good First Issue
 
-## code-charity/youtube  ⭐ 4731
+## code-charity/youtube  ⭐ 4741
 [Repository](https://github.com/code-charity/youtube)
 
+- <a href="https://github.com/code-charity/youtube/issues/4593">🐞&quot;Show time remaining with reference to playback speed&quot; not working then playing videos in a queue (temporary playlist)</a>  <code>#4593</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: Bug, help wanted, good first issue, up-for-grabs
 - <a href="https://github.com/code-charity/youtube/issues/4573">🐞Any timeline on a fix?</a>  <code>#4573</code> · updated: 2026-12-18 · created: 2026-12-16  
   labels: Bug, help wanted, good first issue, up-for-grabs
 - <a href="https://github.com/code-charity/youtube/issues/4570">💡add keyboard shortcut for skipping the sponsor/intro, currently I have to click on the button to do it</a>  <code>#4570</code> · updated: 2026-12-15 · created: 2026-12-15  
@@ -3291,6 +3403,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: Bug, help wanted, good first issue, up-for-grabs
 - <a href="https://github.com/code-charity/youtube/issues/4560">Does not switch to standard player properly🐞</a>  <code>#4560</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: Bug, help wanted, good first issue, up-for-grabs
+- <a href="https://github.com/code-charity/youtube/issues/4557">🐞 YouTube broke &quot;Force shorts to use the standard player&quot; setting.</a>  <code>#4557</code> · updated: 2026-12-10 · created: 2026-12-10  
+  labels: Bug, Feature request, help wanted, good first issue, up-for-grabs
 - <a href="https://github.com/code-charity/youtube/issues/4451">🐞</a>  <code>#4451</code> · updated: 2026-12-08 · created: 2026-11-05  
   labels: Bug, Feature request, help wanted, good first issue, up-for-grabs
 - <a href="https://github.com/code-charity/youtube/issues/4454">🐞 simply not working at all in mobile website mode</a>  <code>#4454</code> · updated: 2026-12-06 · created: 2026-11-06  
@@ -3338,25 +3452,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/code-charity/youtube/issues/4370">💡</a>  <code>#4370</code> · updated: 2026-10-03 · created: 2026-10-03  
   labels: Feature request, help wanted, good first issue, up-for-grabs
 
-## NVIDIA/nvidia-container-toolkit  ⭐ 4686
+## matthart1983/netwatch  ⭐ 4718
+[Repository](https://github.com/matthart1983/netwatch)
+
+- <a href="https://github.com/matthart1983/netwatch/issues/243">Diagnose: add a corpus episode for tcp.bufferbloat_local</a>  <code>#243</code> · updated: 2026-12-22 · created: 2026-12-16  
+  labels: good first issue
+
+## NVIDIA/nvidia-container-toolkit  ⭐ 4688
 [Repository](https://github.com/NVIDIA/nvidia-container-toolkit)
 
 - <a href="https://github.com/NVIDIA/nvidia-container-toolkit/issues/2114">Address TODO comments in internal/platform-support/dgpu/dgpu.go</a>  <code>#2114</code> · updated: 2026-10-09 · created: 2026-09-30  
   labels: good-first-issue, dsx-ws-0930
 
-## matthart1983/netwatch  ⭐ 4656
-[Repository](https://github.com/matthart1983/netwatch)
-
-- <a href="https://github.com/matthart1983/netwatch/issues/243">Diagnose: add a corpus episode for tcp.bufferbloat_local</a>  <code>#243</code> · updated: 2026-12-16 · created: 2026-12-16  
-  labels: good first issue
-
-## microsoft/apm  ⭐ 4643
+## microsoft/apm  ⭐ 4661
 [Repository](https://github.com/microsoft/apm)
 
-- <a href="https://github.com/microsoft/apm/issues/3450">[TEST] Refactor test smells in unit tests</a>  <code>#3450</code> · updated: 2026-12-21 · created: 2026-11-02  
-  labels: help wanted, good first issue, type/feature, status/in-flight, priority/p3
+- <a href="https://github.com/microsoft/apm/issues/3450">[TEST] Refactor test smells in unit tests</a>  <code>#3450</code> · updated: 2026-12-25 · created: 2026-11-02  
+  labels: help wanted, good first issue, type/feature, status/accepted, status/in-flight, priority/p3
 
-## Asymptote-Labs/agent-beacon  ⭐ 4547
+## Asymptote-Labs/agent-beacon  ⭐ 4572
 [Repository](https://github.com/Asymptote-Labs/agent-beacon)
 
 - <a href="https://github.com/Asymptote-Labs/agent-beacon/issues/1661">browser-extension: Perplexity coverage gaps (bare host, Spaces, uploads, Labs)</a>  <code>#1661</code> · updated: 2026-12-15 · created: 2026-12-10  
@@ -3372,25 +3486,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Asymptote-Labs/agent-beacon/issues/1654">browser-extension: capture DeepSeek (chat.deepseek.com) chats</a>  <code>#1654</code> · updated: 2026-12-10 · created: 2026-12-10  
   labels: documentation, enhancement, good first issue, go, javascript, browser-extension, chat-site
 
-## trifectatechfoundation/sudo-rs  ⭐ 4540
-[Repository](https://github.com/trifectatechfoundation/sudo-rs)
-
-- <a href="https://github.com/trifectatechfoundation/sudo-rs/issues/1685">Output for longer list format differs compared to original sudo</a>  <code>#1685</code> · updated: 2026-10-02 · created: 2026-09-25  
-  labels: enhancement, good first issue, non-compliant
-
-## moraroy/NonSteamLaunchers-On-Steam-Deck  ⭐ 4461
+## moraroy/NonSteamLaunchers-On-Steam-Deck  ⭐ 4462
 [Repository](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck)
 
 - <a href="https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck/issues/996">no launcher selection prompt on ArmadaOS</a>  <code>#996</code> · updated: 2026-11-13 · created: 2026-11-07  
   labels: bug, good first issue
 
-## Mesh-LLM/mesh-llm  ⭐ 4404
-[Repository](https://github.com/Mesh-LLM/mesh-llm)
+## unitycatalog/unitycatalog  ⭐ 4442
+[Repository](https://github.com/unitycatalog/unitycatalog)
 
-- <a href="https://github.com/Mesh-LLM/mesh-llm/issues/3337">`mesh-llm gpus` on M1 Pro (16 GB): two figures for device memory, RAM shown in decimal GB, and an error line on a successful run</a>  <code>#3337</code> · updated: 2026-12-16 · created: 2026-12-10  
+- <a href="https://github.com/unitycatalog/unitycatalog/issues/2356">[Server] Use upstream Casbin indexes after adapter upgrade</a>  <code>#2356</code> · updated: 2026-11-24 · created: 2026-11-23  
   labels: good first issue
+- <a href="https://github.com/unitycatalog/unitycatalog/issues/1952">[UI] BugBash and road to Deprecation of the 1.0 UI.</a>  <code>#1952</code> · updated: 2026-11-17 · created: 2026-10-02  
+  labels: good first issue
+- <a href="https://github.com/unitycatalog/unitycatalog/issues/2255">[CI] Submit the sbt dependency graph so Dependabot alerts cover the server&#x27;s Java dependencies</a>  <code>#2255</code> · updated: 2026-11-17 · created: 2026-11-16  
+  labels: enhancement, good first issue
 
-## beyond-all-reason/Beyond-All-Reason  ⭐ 4393
+## beyond-all-reason/Beyond-All-Reason  ⭐ 4395
 [Repository](https://github.com/beyond-all-reason/Beyond-All-Reason)
 
 - <a href="https://github.com/beyond-all-reason/Beyond-All-Reason/issues/10465">Game design - Hold Fire stops commands but keeps targeting</a>  <code>#10465</code> · updated: 2026-12-15 · created: 2026-12-13  
@@ -3404,17 +3516,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/elastic/elasticsearch-py/issues/3608">ApiError.__str__ can raise an exception for certain errors</a>  <code>#3608</code> · updated: 2026-12-08 · created: 2026-11-04  
   labels: Category: Bug, good first issue, Area: Client, tracking, P2
 
-## unitycatalog/unitycatalog  ⭐ 4372
-[Repository](https://github.com/unitycatalog/unitycatalog)
+## jamesondh/chimera-vocal-synth  ⭐ 4380
+[Repository](https://github.com/jamesondh/chimera-vocal-synth)
 
-- <a href="https://github.com/unitycatalog/unitycatalog/issues/2356">[Server] Use upstream Casbin indexes after adapter upgrade</a>  <code>#2356</code> · updated: 2026-11-24 · created: 2026-11-23  
-  labels: good first issue
-- <a href="https://github.com/unitycatalog/unitycatalog/issues/1952">[UI] BugBash and road to Deprecation of the 1.0 UI.</a>  <code>#1952</code> · updated: 2026-11-17 · created: 2026-10-02  
-  labels: good first issue
-- <a href="https://github.com/unitycatalog/unitycatalog/issues/2255">[CI] Submit the sbt dependency graph so Dependabot alerts cover the server&#x27;s Java dependencies</a>  <code>#2255</code> · updated: 2026-11-17 · created: 2026-11-16  
-  labels: enhancement, good first issue
+- <a href="https://github.com/jamesondh/chimera-vocal-synth/issues/97">Demo songs wanted for more languages</a>  <code>#97</code> · updated: 2026-11-14 · created: 2026-11-14  
+  labels: help wanted, good first issue
 
-## xemu-project/xemu  ⭐ 4372
+## xemu-project/xemu  ⭐ 4378
 [Repository](https://github.com/xemu-project/xemu)
 
 - <a href="https://github.com/xemu-project/xemu/issues/3179">Programmable vertex shaders: point sprite size is not scaled by the resolution scale (sprites shrink at 2x/3x)</a>  <code>#3179</code> · updated: 2026-11-20 · created: 2026-11-19  
@@ -3422,55 +3530,43 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/xemu-project/xemu/issues/3116">xemutest and related ISO repos should be part of the main xemu tree</a>  <code>#3116</code> · updated: 2026-10-17 · created: 2026-10-17  
   labels: enhancement, help wanted, good first issue
 
-## calibrain/shelfmark  ⭐ 4350
+## calibrain/shelfmark  ⭐ 4362
 [Repository](https://github.com/calibrain/shelfmark)
 
-- <a href="https://github.com/calibrain/shelfmark/issues/1406">[Feature Request] Allow a book to be emailed in addition to its folder/Grimmory destination</a>  <code>#1406</code> · updated: 2026-12-16 · created: 2026-09-30  
+- <a href="https://github.com/calibrain/shelfmark/issues/1695">[Feature Request] Use Standard Ebooks as a download source</a>  <code>#1695</code> · updated: 2026-12-25 · created: 2026-11-10  
   labels: enhancement, good first issue
-- <a href="https://github.com/calibrain/shelfmark/issues/1664">Search releases using all edition titles matching the selected language and content type</a>  <code>#1664</code> · updated: 2026-12-01 · created: 2026-11-05  
+- <a href="https://github.com/calibrain/shelfmark/issues/1406">[Feature Request] Allow a book to be emailed in addition to its folder/Grimmory destination</a>  <code>#1406</code> · updated: 2026-12-23 · created: 2026-09-30  
   labels: enhancement, good first issue
-- <a href="https://github.com/calibrain/shelfmark/issues/1695">[Feature Request] Use Standard Ebooks as a download source</a>  <code>#1695</code> · updated: 2026-11-25 · created: 2026-11-10  
-  labels: enhancement, good first issue
-- <a href="https://github.com/calibrain/shelfmark/issues/1469">[Feature Request] Download audiobooks by pasting an AudiobookBay page URL</a>  <code>#1469</code> · updated: 2026-10-23 · created: 2026-10-15  
+- <a href="https://github.com/calibrain/shelfmark/issues/1469">[Feature Request] Download audiobooks by pasting an AudiobookBay page URL</a>  <code>#1469</code> · updated: 2026-12-23 · created: 2026-10-15  
   labels: enhancement, good first issue
 
-## rizinorg/rizin  ⭐ 4343
-[Repository](https://github.com/rizinorg/rizin)
-
-- <a href="https://github.com/rizinorg/rizin/issues/6792">Update unicode tables to unicode 18.0.0</a>  <code>#6792</code> · updated: 2026-11-15 · created: 2026-09-24  
-  labels: good first issue, RzUtil
-
-## jamesondh/chimera-vocal-synth  ⭐ 4327
-[Repository](https://github.com/jamesondh/chimera-vocal-synth)
-
-- <a href="https://github.com/jamesondh/chimera-vocal-synth/issues/97">Demo songs wanted for more languages</a>  <code>#97</code> · updated: 2026-11-14 · created: 2026-11-14  
-  labels: help wanted, good first issue
-
-## open-policy-agent/gatekeeper  ⭐ 4314
+## open-policy-agent/gatekeeper  ⭐ 4315
 [Repository](https://github.com/open-policy-agent/gatekeeper)
 
 - <a href="https://github.com/open-policy-agent/gatekeeper/issues/4914">Sample disk-export reader crashes before its directory exists</a>  <code>#4914</code> · updated: 2026-11-10 · created: 2026-11-10  
   labels: bug, good first issue
 
-## p2r3/convert  ⭐ 4283
-[Repository](https://github.com/p2r3/convert)
+## reacher-z/Awesome-REA  ⭐ 4239
+[Repository](https://github.com/reacher-z/Awesome-REA)
 
-- <a href="https://github.com/p2r3/convert/issues/752">[File format] OpenSSH Key -&gt; Putty Private Key</a>  <code>#752</code> · updated: 2026-12-11 · created: 2026-09-24  
-  labels: good first issue, format request
+- <a href="https://github.com/reacher-z/Awesome-REA/issues/155">Add the Protocol target to the shared social card</a>  <code>#155</code> · updated: 2026-10-20 · created: 2026-10-17  
+  labels: bug, good first issue
+- <a href="https://github.com/reacher-z/Awesome-REA/issues/727">Show case and tool counts on README “Case studies” and “Tools” sub-headings</a>  <code>#727</code> · updated: 2026-10-18 · created: 2026-10-18  
+  labels: enhancement, good first issue
 
-## arnegiacomo/fugleramme  ⭐ 4228
+## arnegiacomo/fugleramme  ⭐ 4232
 [Repository](https://github.com/arnegiacomo/fugleramme)
 
-- <a href="https://github.com/arnegiacomo/fugleramme/issues/193">Rufous Hornero</a>  <code>#193</code> · updated: 2026-12-20 · created: 2026-09-30  
-  labels: help wanted, good first issue, artwork
 - <a href="https://github.com/arnegiacomo/fugleramme/issues/195">Red-vented Bulbul</a>  <code>#195</code> · updated: 2026-12-20 · created: 2026-09-30  
   labels: help wanted, good first issue, artwork
 - <a href="https://github.com/arnegiacomo/fugleramme/issues/196">Brown-eared Bulbul</a>  <code>#196</code> · updated: 2026-12-20 · created: 2026-09-30  
   labels: help wanted, good first issue, artwork
 
-## pipeshub-ai/pipeshub-ai  ⭐ 4219
+## pipeshub-ai/pipeshub-ai  ⭐ 4225
 [Repository](https://github.com/pipeshub-ai/pipeshub-ai)
 
+- <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/6385">Add NetSuite to the MCP server catalog</a>  <code>#6385</code> · updated: 2026-12-23 · created: 2026-11-24  
+  labels: good first issue
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/5037">Re-enable Sentry in the MCP server catalog</a>  <code>#5037</code> · updated: 2026-12-19 · created: 2026-10-29  
   labels: good first issue
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/5935">Add unit tests for chat_helpers.format_code_locator and block_qualified_name</a>  <code>#5935</code> · updated: 2026-12-06 · created: 2026-11-17  
@@ -3484,8 +3580,6 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/6383">Add GlobalData to the MCP server catalog</a>  <code>#6383</code> · updated: 2026-11-28 · created: 2026-11-24  
   labels: good first issue
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/5079">Add Square to the MCP server catalog</a>  <code>#5079</code> · updated: 2026-11-28 · created: 2026-10-29  
-  labels: good first issue
-- <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/6385">Add NetSuite to the MCP server catalog</a>  <code>#6385</code> · updated: 2026-11-28 · created: 2026-11-24  
   labels: good first issue
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/5044">Re-enable Greenhouse in the MCP server catalog</a>  <code>#5044</code> · updated: 2026-11-27 · created: 2026-10-29  
   labels: good first issue
@@ -3516,23 +3610,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pipeshub-ai/pipeshub-ai/issues/4753">Add unit tests for docling_doc_to_blocks.collect_reachable_table_refs</a>  <code>#4753</code> · updated: 2026-10-26 · created: 2026-10-26  
   labels: good first issue, python
 
-## reacher-z/Awesome-REA  ⭐ 4217
-[Repository](https://github.com/reacher-z/Awesome-REA)
-
-- <a href="https://github.com/reacher-z/Awesome-REA/issues/155">Add the Protocol target to the shared social card</a>  <code>#155</code> · updated: 2026-10-20 · created: 2026-10-17  
-  labels: bug, good first issue
-- <a href="https://github.com/reacher-z/Awesome-REA/issues/727">Show case and tool counts on README “Case studies” and “Tools” sub-headings</a>  <code>#727</code> · updated: 2026-10-18 · created: 2026-10-18  
-  labels: enhancement, good first issue
-
-## wild-linker/wild  ⭐ 4177
+## wild-linker/wild  ⭐ 4185
 [Repository](https://github.com/wild-linker/wild)
 
 - <a href="https://github.com/wild-linker/wild/issues/2756">version script: restrict identifiers on non-WASI targets</a>  <code>#2756</code> · updated: 2026-11-09 · created: 2026-10-17  
   labels: good first issue
 
-## AgenticResourceRegistry/AgenticResourceRegistry  ⭐ 4163
+## AgenticResourceRegistry/AgenticResourceRegistry  ⭐ 4161
 [Repository](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry)
 
+- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2079">Add dedicated unit tests for observal_cli/harness/copilot.py adapter gaps</a>  <code>#2079</code> · updated: 2026-12-25 · created: 2026-11-09  
+  labels: good first issue, cli, tests, harness-support
+- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2104">Add a copy button to the install command on the registry home page</a>  <code>#2104</code> · updated: 2026-12-25 · created: 2026-11-09  
+  labels: good first issue, frontend, web
+- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2080">Add unit tests for observal_cli/harness/cursor.py adapter</a>  <code>#2080</code> · updated: 2026-12-23 · created: 2026-11-09  
+  labels: good first issue, cli, tests, harness-support
+- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2085">Add tests for Goose server adapter skill output and registry-derived paths</a>  <code>#2085</code> · updated: 2026-12-23 · created: 2026-11-09  
+  labels: good first issue, tests, server, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2082">Add unit tests for observal_cli/harness/opencode.py adapter</a>  <code>#2082</code> · updated: 2026-12-20 · created: 2026-11-09  
   labels: good first issue, cli, tests, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2160">Humanise duration display in trace detail and audit log</a>  <code>#2160</code> · updated: 2026-12-14 · created: 2026-11-09  
@@ -3549,10 +3643,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, tests, server, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2102">Log instead of silently swallowing errors in observal_cli/shared/utils.py</a>  <code>#2102</code> · updated: 2026-11-25 · created: 2026-11-09  
   labels: good first issue, cli, reliability
-- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2079">Add dedicated unit tests for observal_cli/harness/copilot.py adapter gaps</a>  <code>#2079</code> · updated: 2026-11-25 · created: 2026-11-09  
-  labels: good first issue, cli, tests, harness-support
-- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2104">Add a copy button to the install command on the registry home page</a>  <code>#2104</code> · updated: 2026-11-24 · created: 2026-11-09  
-  labels: good first issue, frontend, web
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2092">Add docs for the observal-agents MCP server</a>  <code>#2092</code> · updated: 2026-11-24 · created: 2026-11-09  
   labels: documentation, good first issue
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2066">Add unit tests for session_parsers/cursor.py</a>  <code>#2066</code> · updated: 2026-11-24 · created: 2026-11-09  
@@ -3581,8 +3671,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, keep open
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2096">Add a how-to: files written when pulling one agent into multiple harnesses</a>  <code>#2096</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: documentation, good first issue
-- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2085">Add tests for Goose server adapter skill output and registry-derived paths</a>  <code>#2085</code> · updated: 2026-11-09 · created: 2026-11-09  
-  labels: good first issue, tests, server, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2081">Add tests for Kiro adapter scan_project and discover_home/discover_project gaps</a>  <code>#2081</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: good first issue, cli, tests, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2078">Add unit tests for the uncovered parts of observal_cli/harness/copilot_cli.py adapter</a>  <code>#2078</code> · updated: 2026-11-09 · created: 2026-11-09  
@@ -3609,8 +3697,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: documentation, good first issue
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2089">Add docs/reference/dynamic-settings.md</a>  <code>#2089</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: documentation, good first issue
-- <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2080">Add unit tests for observal_cli/harness/cursor.py adapter</a>  <code>#2080</code> · updated: 2026-11-09 · created: 2026-11-09  
-  labels: good first issue, cli, tests, harness-support
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2076">Add Vitest unit tests for web/src/lib/utils.ts</a>  <code>#2076</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: good first issue, frontend, tests, web
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2075">Add Vitest unit tests for web/src/lib/mcp-parser.ts</a>  <code>#2075</code> · updated: 2026-11-09 · created: 2026-11-09  
@@ -3646,195 +3732,279 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/2053">Add unit tests for observal_cli/cmd_co_authors.py</a>  <code>#2053</code> · updated: 2026-11-09 · created: 2026-11-09  
   labels: good first issue, cli, tests
 
-## vllm-project/llm-compressor  ⭐ 4049
+## vllm-project/llm-compressor  ⭐ 4056
 [Repository](https://github.com/vllm-project/llm-compressor)
 
 - <a href="https://github.com/vllm-project/llm-compressor/issues/3340">Add Masking to modifiers and observers</a>  <code>#3340</code> · updated: 2026-12-04 · created: 2026-10-20  
   labels: enhancement, good first issue, good follow-up issue, gptq
 
-## lingdojo/kana-dojo  ⭐ 4043
+## lingdojo/kana-dojo  ⭐ 4049
 [Repository](https://github.com/lingdojo/kana-dojo)
 
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36031">[good first issue, hacktoberfest] 🐡 Add new Japanese Proverb 1693 (good-first-issue)</a>  <code>#36031</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36285">[good first issue, hacktoberfest] 🎌 Add new Japanese Proverb 1671 (good-first-issue)</a>  <code>#36285</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36017">[good first issue, hacktoberfest] 🍁 Add new False Friend Pair 551 (good-first-issue)</a>  <code>#36017</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36138">[good first issue, hacktoberfest] 🌺 Add new Etiquette Tip 100 (good-first-issue)</a>  <code>#36138</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36260">[good first issue, hacktoberfest] 🦊 Add new Japan Fact 2196 (good-first-issue)</a>  <code>#36260</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36019">[good first issue, hacktoberfest] 🍁 Add new Example Sentence 1006 (good-first-issue)</a>  <code>#36019</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36279">[good first issue, hacktoberfest] 🍛 Add new Learner Mistake 414 (good-first-issue)</a>  <code>#36279</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35937">[good first issue, hacktoberfest] 🍘 Add new Grammar Point 1239 (good-first-issue)</a>  <code>#35937</code> · updated: 2026-12-22 · created: 2026-12-21  
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36277">[good first issue, hacktoberfest] 🗾 Add new Etiquette Tip 280 (good-first-issue)</a>  <code>#36277</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36057">[good first issue, hacktoberfest] 🎍 Add new Dialect Entry 379 (good-first-issue)</a>  <code>#36057</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36275">[good first issue, hacktoberfest] 🏯 Add new False Friend Pair 793 (good-first-issue)</a>  <code>#36275</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36273">[good first issue, hacktoberfest] 🦑 Add new Dialect Entry 113 (good-first-issue)</a>  <code>#36273</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36103">[good first issue, hacktoberfest] 🀄 Add new Dialect Entry 383 (good-first-issue)</a>  <code>#36103</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36105">[good first issue, hacktoberfest] 🥟 Add new False Friend Pair 1103 (good-first-issue)</a>  <code>#36105</code> · updated: 2026-12-25 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36107">[good first issue, hacktoberfest] 🏯 Add new Etiquette Tip 700 (good-first-issue)</a>  <code>#36107</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36109">[good first issue, hacktoberfest] 🎋 Add new Example Sentence 780 (good-first-issue)</a>  <code>#36109</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36115">[good first issue, hacktoberfest] 🍘 Add new Learner Mistake 758 (good-first-issue)</a>  <code>#36115</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36117">[good first issue, hacktoberfest] 🗻 Add new Community Note Line #35 (good-first-issue)</a>  <code>#36117</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36271">[good first issue, hacktoberfest] 🌺 Add new Japanese Idiom 794 (good-first-issue)</a>  <code>#36271</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36269">[good first issue, hacktoberfest] 🎑 Add new Grammar Point 1347 (good-first-issue)</a>  <code>#36269</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36121">[good first issue, hacktoberfest] ⛩️ Add new Japan Fact 754 (good-first-issue)</a>  <code>#36121</code> · updated: 2026-12-25 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36265">[good first issue, hacktoberfest] ⛩️ Add new Trivia Question 1131 (good-first-issue)</a>  <code>#36265</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36263">[good first issue, hacktoberfest] 🍘 Add new Japanese Proverb 1446 (good-first-issue)</a>  <code>#36263</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36258">[good first issue, hacktoberfest] 🦊 Add new Theme: Tsukimi Night (good-first-issue)</a>  <code>#36258</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36256">[good first issue, hacktoberfest] 🍶 Add new Wallpaper URL #27 (good-first-issue)</a>  <code>#36256</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36254">[good first issue, hacktoberfest] 🍵 Add new Learner Mistake 523 (good-first-issue)</a>  <code>#36254</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36249">[good first issue, hacktoberfest] 🌸 Add new Example Sentence 466 (good-first-issue)</a>  <code>#36249</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35848">[good first issue, hacktoberfest] 🍶 Add new Wallpaper URL #42 (good-first-issue)</a>  <code>#35848</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36085">[good first issue, hacktoberfest] 🥢 Add new Japan Fact 2742 (good-first-issue)</a>  <code>#36085</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36088">[good first issue, hacktoberfest] 🦑 Add new Japanese Proverb 461 (good-first-issue)</a>  <code>#36088</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36096">[good first issue, hacktoberfest] 🍜 Add new Anime Quote 544 (good-first-issue)</a>  <code>#36096</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36098">[good first issue, hacktoberfest] 🌺 Add new Video Game Quote 745 (good-first-issue)</a>  <code>#36098</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36247">[good first issue, hacktoberfest] 🗻 Add new Etiquette Tip 476 (good-first-issue)</a>  <code>#36247</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36242">[good first issue, hacktoberfest] 🥢 Add new Dialect Entry 176 (good-first-issue)</a>  <code>#36242</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36240">[good first issue, hacktoberfest] ⛩️ Add new Japanese Idiom 840 (good-first-issue)</a>  <code>#36240</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36238">[good first issue, hacktoberfest] 🎎 Add new Video Game Quote 288 (good-first-issue)</a>  <code>#36238</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36236">[good first issue, hacktoberfest] ⛩️ Add new Anime Quote 892 (good-first-issue)</a>  <code>#36236</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36234">[good first issue, hacktoberfest] 🎑 Add new Trivia Question 375 (good-first-issue)</a>  <code>#36234</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35970">[good first issue, hacktoberfest] 🧧 Add new Grammar Point 393 (good-first-issue)</a>  <code>#35970</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36021">[good first issue, hacktoberfest] 🦊 Add new Learner Mistake 860 (good-first-issue)</a>  <code>#36021</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36048">[good first issue, hacktoberfest] 🍥 Add new Video Game Quote 1142 (good-first-issue)</a>  <code>#36048</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36057">[good first issue, hacktoberfest] 🎍 Add new Dialect Entry 379 (good-first-issue)</a>  <code>#36057</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36081">[good first issue, hacktoberfest] 🎏 Add new Theme: Pagoda Twilight (good-first-issue)</a>  <code>#36081</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36232">[good first issue, hacktoberfest] 🦑 Add new Japanese Proverb 1136 (good-first-issue)</a>  <code>#36232</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36230">[good first issue, hacktoberfest] 🏯 Add new Japan Fact 3161 (good-first-issue)</a>  <code>#36230</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36065">[good first issue, hacktoberfest] 🎌 Add new Etiquette Tip 553 (good-first-issue)</a>  <code>#36065</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36070">[good first issue, hacktoberfest] 🎎 Add new Learner Mistake 1027 (good-first-issue)</a>  <code>#36070</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36228">[good first issue, hacktoberfest] 🍡 Add new Theme: Yakuza Tattoo (good-first-issue)</a>  <code>#36228</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36225">[good first issue, hacktoberfest] 🧧 Add new Learner Mistake 1116 (good-first-issue)</a>  <code>#36225</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36223">[good first issue, hacktoberfest] 🎋 Add new Example Sentence 581 (good-first-issue)</a>  <code>#36223</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35855">[good first issue, hacktoberfest] 🌊 Add new Japanese Proverb 176 (good-first-issue)</a>  <code>#35855</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35932">[good first issue, hacktoberfest] 🍘 Add new Japanese Proverb 1343 (good-first-issue)</a>  <code>#35932</code> · updated: 2026-12-24 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35937">[good first issue, hacktoberfest] 🍘 Add new Grammar Point 1239 (good-first-issue)</a>  <code>#35937</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35947">[good first issue, hacktoberfest] 🍥 Add new Dialect Entry 953 (good-first-issue)</a>  <code>#35947</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36009">[good first issue, hacktoberfest] 🥢 Add new Trivia Question 1334 (good-first-issue)</a>  <code>#36009</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36011">[good first issue, hacktoberfest] 🍶 Add new Anime Quote 1360 (good-first-issue)</a>  <code>#36011</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36013">[good first issue, hacktoberfest] 🎑 Add new Video Game Quote 444 (good-first-issue)</a>  <code>#36013</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36015">[good first issue, hacktoberfest] 🐡 Add new Dialect Entry 152 (good-first-issue)</a>  <code>#36015</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36017">[good first issue, hacktoberfest] 🍁 Add new False Friend Pair 551 (good-first-issue)</a>  <code>#36017</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36019">[good first issue, hacktoberfest] 🍁 Add new Example Sentence 1006 (good-first-issue)</a>  <code>#36019</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36031">[good first issue, hacktoberfest] 🐡 Add new Japanese Proverb 1693 (good-first-issue)</a>  <code>#36031</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36218">[good first issue, hacktoberfest] 🪭 Add new Etiquette Tip 337 (good-first-issue)</a>  <code>#36218</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36215">[good first issue, hacktoberfest] 🍙 Add new Dialect Entry 515 (good-first-issue)</a>  <code>#36215</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35815">[good first issue, hacktoberfest] 🗻 Add new Japanese Haiku 122 (good-first-issue)</a>  <code>#35815</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35824">[good first issue, hacktoberfest] 🦊 Add new Video Game Quote 520 (good-first-issue)</a>  <code>#35824</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35919">[good first issue, hacktoberfest] 🍘 Add new Example Sentence 1048 (good-first-issue)</a>  <code>#35919</code> · updated: 2026-12-24 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35934">[good first issue, hacktoberfest] 🪭 Add new Trivia Question 768 (good-first-issue)</a>  <code>#35934</code> · updated: 2026-12-24 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35941">[good first issue, hacktoberfest] 🗻 Add new Video Game Quote 1208 (good-first-issue)</a>  <code>#35941</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35943">[good first issue, hacktoberfest] 🌋 Add new Japanese Idiom 391 (good-first-issue)</a>  <code>#35943</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35949">[good first issue, hacktoberfest] 🎍 Add new False Friend Pair 614 (good-first-issue)</a>  <code>#35949</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35953">[good first issue, hacktoberfest] 🍶 Add new Community Note Line #55 (good-first-issue)</a>  <code>#35953</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35957">[good first issue, hacktoberfest] 🏯 Add new Theme: Shibuya Haze (good-first-issue)</a>  <code>#35957</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35973">[good first issue, hacktoberfest] 🎴 Add new Anime Quote 100 (good-first-issue)</a>  <code>#35973</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35986">[good first issue, hacktoberfest] 🍡 Add new False Friend Pair 660 (good-first-issue)</a>  <code>#35986</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36007">[good first issue, hacktoberfest] 🐡 Add new Japanese Proverb 1779 (good-first-issue)</a>  <code>#36007</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36027">[good first issue, hacktoberfest] 🐡 Add new Theme: Autumn Maple (good-first-issue)</a>  <code>#36027</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36034">[good first issue, hacktoberfest] 🌊 Add new Trivia Question 410 (good-first-issue)</a>  <code>#36034</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36036">[good first issue, hacktoberfest] 🍡 Add new Grammar Point 620 (good-first-issue)</a>  <code>#36036</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36053">[good first issue, hacktoberfest] 🍱 Add new Japanese Idiom 145 (good-first-issue)</a>  <code>#36053</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36213">[good first issue, hacktoberfest] 🍚 Add new Japanese Idiom 372 (good-first-issue)</a>  <code>#36213</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36211">[good first issue, hacktoberfest] 🍣 Add new Anime Quote 410 (good-first-issue)</a>  <code>#36211</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36209">[good first issue, hacktoberfest] 🗻 Add new Grammar Point 348 (good-first-issue)</a>  <code>#36209</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35850">[good first issue, hacktoberfest] 🍚 Add new Theme: Inkstone (good-first-issue)</a>  <code>#35850</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36207">[good first issue, hacktoberfest] 🐉 Add new Trivia Question 247 (good-first-issue)</a>  <code>#36207</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36004">[good first issue, hacktoberfest] 🐙 Add new Theme: Saffron Dusk (good-first-issue)</a>  <code>#36004</code> · updated: 2026-12-24 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36205">[good first issue, hacktoberfest] 🀄 Add new Wallpaper URL #33 (good-first-issue)</a>  <code>#36205</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35895">[good first issue, hacktoberfest] 🌺 Add new Trivia Question 338 (good-first-issue)</a>  <code>#35895</code> · updated: 2026-12-24 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35930">[good first issue, hacktoberfest] 🍶 Add new Japan Fact 2412 (good-first-issue)</a>  <code>#35930</code> · updated: 2026-12-24 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36176">[good first issue, hacktoberfest] 🐙 Add new Example Sentence 1036 (good-first-issue)</a>  <code>#36176</code> · updated: 2026-12-24 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36203">[good first issue, hacktoberfest] 🎏 Add new Learner Mistake 969 (good-first-issue)</a>  <code>#36203</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36184">[good first issue, hacktoberfest] ⛩️ Add new Japanese Proverb 1624 (good-first-issue)</a>  <code>#36184</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36201">[good first issue, hacktoberfest] 🍤 Add new Example Sentence 735 (good-first-issue)</a>  <code>#36201</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36199">[good first issue, hacktoberfest] 🎍 Add new Etiquette Tip 1087 (good-first-issue)</a>  <code>#36199</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36025">[good first issue, hacktoberfest] 🍢 Add new Wallpaper URL #55 (good-first-issue)</a>  <code>#36025</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36197">[good first issue, hacktoberfest] 🥢 Add new False Friend Pair 1130 (good-first-issue)</a>  <code>#36197</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36192">[good first issue, hacktoberfest] 🐡 Add new Dialect Entry 353 (good-first-issue)</a>  <code>#36192</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36190">[good first issue, hacktoberfest] 🐙 Add new Japanese Idiom 381 (good-first-issue)</a>  <code>#36190</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36188">[good first issue, hacktoberfest] 🎑 Add new Video Game Quote 1023 (good-first-issue)</a>  <code>#36188</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36186">[good first issue, hacktoberfest] 🍘 Add new Anime Quote 625 (good-first-issue)</a>  <code>#36186</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36180">[good first issue, hacktoberfest] 🍘 Add new Theme: City Rain (good-first-issue)</a>  <code>#36180</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36178">[good first issue, hacktoberfest] 🍥 Add new Learner Mistake 270 (good-first-issue)</a>  <code>#36178</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35994">[good first issue, hacktoberfest] 🍡 Add new Example Sentence 138 (good-first-issue)</a>  <code>#35994</code> · updated: 2026-12-23 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36174">[good first issue, hacktoberfest] 🍡 Add new Etiquette Tip 403 (good-first-issue)</a>  <code>#36174</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36172">[good first issue, hacktoberfest] 🌸 Add new False Friend Pair 145 (good-first-issue)</a>  <code>#36172</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36160">[good first issue, hacktoberfest] 🍢 Add new Video Game Quote 1017 (good-first-issue)</a>  <code>#36160</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36162">[good first issue, hacktoberfest] 🌸 Add new Japanese Idiom 859 (good-first-issue)</a>  <code>#36162</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36165">[good first issue, hacktoberfest] 🌺 Add new Dialect Entry 536 (good-first-issue)</a>  <code>#36165</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35883">[good first issue, hacktoberfest] 🍤 Add new Theme: Tokyo Metro (good-first-issue)</a>  <code>#35883</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35908">[good first issue, hacktoberfest] 🎌 Add new Dialect Entry 295 (good-first-issue)</a>  <code>#35908</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36158">[good first issue, hacktoberfest] 🍡 Add new Anime Quote 168 (good-first-issue)</a>  <code>#36158</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35804">[good first issue, hacktoberfest] 🌊 Add new Etiquette Tip 1201 (good-first-issue)</a>  <code>#35804</code> · updated: 2026-12-23 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35857">[good first issue, hacktoberfest] 🍥 Add new Trivia Question 484 (good-first-issue)</a>  <code>#35857</code> · updated: 2026-12-23 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35861">[good first issue, hacktoberfest] 🍜 Add new Video Game Quote 334 (good-first-issue)</a>  <code>#35861</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35926">[good first issue, hacktoberfest] 🍁 Add new Learner Mistake 625 (good-first-issue)</a>  <code>#35926</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35928">[good first issue, hacktoberfest] 🀄 Add new Theme: Kimono Silk (good-first-issue)</a>  <code>#35928</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35976">[good first issue, hacktoberfest] 🍵 Add new Video Game Quote 680 (good-first-issue)</a>  <code>#35976</code> · updated: 2026-12-23 · created: 2026-12-21  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36156">[good first issue, hacktoberfest] 🍱 Add new Grammar Point 1314 (good-first-issue)</a>  <code>#36156</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36149">[good first issue, hacktoberfest] 🎏 Add new Japanese Proverb 1508 (good-first-issue)</a>  <code>#36149</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36147">[good first issue, hacktoberfest] 🗾 Add new Japan Fact 2478 (good-first-issue)</a>  <code>#36147</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36152">[good first issue, hacktoberfest] 🍙 Add new Trivia Question 951 (good-first-issue)</a>  <code>#36152</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36141">[good first issue, hacktoberfest] 🍘 Add new Example Sentence 1065 (good-first-issue)</a>  <code>#36141</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36135">[good first issue, hacktoberfest] 🎍 Add new False Friend Pair 1126 (good-first-issue)</a>  <code>#36135</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36129">[good first issue, hacktoberfest] 🍥 Add new Grammar Point 1365 (good-first-issue)</a>  <code>#36129</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/36143">[good first issue, hacktoberfest] 🍢 Add new Learner Mistake 547 (good-first-issue)</a>  <code>#36143</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35835">[good first issue, hacktoberfest] 🥢 Add new Dialect Entry 391 (good-first-issue)</a>  <code>#35835</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35837">[good first issue, hacktoberfest] 🗻 Add new False Friend Pair 343 (good-first-issue)</a>  <code>#35837</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35839">[good first issue, hacktoberfest] 🎋 Add new Etiquette Tip 1179 (good-first-issue)</a>  <code>#35839</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35843">[good first issue, hacktoberfest] 🌸 Add new Example Sentence 496 (good-first-issue)</a>  <code>#35843</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35863">[good first issue, hacktoberfest] 🎎 Add new Japanese Idiom 981 (good-first-issue)</a>  <code>#35863</code> · updated: 2026-12-22 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35905">[good first issue, hacktoberfest] 🍱 Add new Japanese Idiom 1003 (good-first-issue)</a>  <code>#35905</code> · updated: 2026-12-22 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35897">[good first issue, hacktoberfest] 🍣 Add new Grammar Point 1104 (good-first-issue)</a>  <code>#35897</code> · updated: 2026-12-22 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35808">[good first issue, hacktoberfest] 🎴 Add new Learner Mistake 980 (good-first-issue)</a>  <code>#35808</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35845">[good first issue, hacktoberfest] 🍥 Add new Learner Mistake 797 (good-first-issue)</a>  <code>#35845</code> · updated: 2026-12-22 · created: 2026-12-19  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35890">[good first issue, hacktoberfest] 🍡 Add new Japanese Proverb 974 (good-first-issue)</a>  <code>#35890</code> · updated: 2026-12-22 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- <a href="https://github.com/lingdojo/kana-dojo/issues/35899">[good first issue, hacktoberfest] 🌋 Add new Anime Quote 274 (good-first-issue)</a>  <code>#35899</code> · updated: 2026-12-22 · created: 2026-12-20  
+  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
 - <a href="https://github.com/lingdojo/kana-dojo/issues/35871">[good first issue, hacktoberfest] ⛩️ Add new Etiquette Tip 576 (good-first-issue)</a>  <code>#35871</code> · updated: 2026-12-22 · created: 2026-12-20  
   labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35886">[good first issue, hacktoberfest] 🐉 Add new Japan Fact 2178 (good-first-issue)</a>  <code>#35886</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36053">[good first issue, hacktoberfest] 🍱 Add new Japanese Idiom 145 (good-first-issue)</a>  <code>#36053</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36027">[good first issue, hacktoberfest] 🐡 Add new Theme: Autumn Maple (good-first-issue)</a>  <code>#36027</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35934">[good first issue, hacktoberfest] 🪭 Add new Trivia Question 768 (good-first-issue)</a>  <code>#35934</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36007">[good first issue, hacktoberfest] 🐡 Add new Japanese Proverb 1779 (good-first-issue)</a>  <code>#36007</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35919">[good first issue, hacktoberfest] 🍘 Add new Example Sentence 1048 (good-first-issue)</a>  <code>#35919</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36011">[good first issue, hacktoberfest] 🍶 Add new Anime Quote 1360 (good-first-issue)</a>  <code>#36011</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35957">[good first issue, hacktoberfest] 🏯 Add new Theme: Shibuya Haze (good-first-issue)</a>  <code>#35957</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35953">[good first issue, hacktoberfest] 🍶 Add new Community Note Line #55 (good-first-issue)</a>  <code>#35953</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36009">[good first issue, hacktoberfest] 🥢 Add new Trivia Question 1334 (good-first-issue)</a>  <code>#36009</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36015">[good first issue, hacktoberfest] 🐡 Add new Dialect Entry 152 (good-first-issue)</a>  <code>#36015</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36048">[good first issue, hacktoberfest] 🍥 Add new Video Game Quote 1142 (good-first-issue)</a>  <code>#36048</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36013">[good first issue, hacktoberfest] 🎑 Add new Video Game Quote 444 (good-first-issue)</a>  <code>#36013</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35815">[good first issue, hacktoberfest] 🗻 Add new Japanese Haiku 122 (good-first-issue)</a>  <code>#35815</code> · updated: 2026-12-22 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35824">[good first issue, hacktoberfest] 🦊 Add new Video Game Quote 520 (good-first-issue)</a>  <code>#35824</code> · updated: 2026-12-22 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36034">[good first issue, hacktoberfest] 🌊 Add new Trivia Question 410 (good-first-issue)</a>  <code>#36034</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35932">[good first issue, hacktoberfest] 🍘 Add new Japanese Proverb 1343 (good-first-issue)</a>  <code>#35932</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35943">[good first issue, hacktoberfest] 🌋 Add new Japanese Idiom 391 (good-first-issue)</a>  <code>#35943</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35941">[good first issue, hacktoberfest] 🗻 Add new Video Game Quote 1208 (good-first-issue)</a>  <code>#35941</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35949">[good first issue, hacktoberfest] 🎍 Add new False Friend Pair 614 (good-first-issue)</a>  <code>#35949</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35986">[good first issue, hacktoberfest] 🍡 Add new False Friend Pair 660 (good-first-issue)</a>  <code>#35986</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35973">[good first issue, hacktoberfest] 🎴 Add new Anime Quote 100 (good-first-issue)</a>  <code>#35973</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36036">[good first issue, hacktoberfest] 🍡 Add new Grammar Point 620 (good-first-issue)</a>  <code>#36036</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35873">[good first issue, hacktoberfest] 🎌 Add new Example Sentence 728 (good-first-issue)</a>  <code>#35873</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35875">[good first issue, hacktoberfest] 🎎 Add new Learner Mistake 742 (good-first-issue)</a>  <code>#35875</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35878">[good first issue, hacktoberfest] 🀄 Add new Community Note Line #25 (good-first-issue)</a>  <code>#35878</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35850">[good first issue, hacktoberfest] 🍚 Add new Theme: Inkstone (good-first-issue)</a>  <code>#35850</code> · updated: 2026-12-22 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35930">[good first issue, hacktoberfest] 🍶 Add new Japan Fact 2412 (good-first-issue)</a>  <code>#35930</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35895">[good first issue, hacktoberfest] 🌺 Add new Trivia Question 338 (good-first-issue)</a>  <code>#35895</code> · updated: 2026-12-22 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36025">[good first issue, hacktoberfest] 🍢 Add new Wallpaper URL #55 (good-first-issue)</a>  <code>#36025</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36021">[good first issue, hacktoberfest] 🦊 Add new Learner Mistake 860 (good-first-issue)</a>  <code>#36021</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/36004">[good first issue, hacktoberfest] 🐙 Add new Theme: Saffron Dusk (good-first-issue)</a>  <code>#36004</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35994">[good first issue, hacktoberfest] 🍡 Add new Example Sentence 138 (good-first-issue)</a>  <code>#35994</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35822">[good first issue, hacktoberfest] 🎋 Add new Anime Quote 598 (good-first-issue)</a>  <code>#35822</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35989">[good first issue, hacktoberfest] 🍛 Add new Etiquette Tip 231 (good-first-issue)</a>  <code>#35989</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35908">[good first issue, hacktoberfest] 🎌 Add new Dialect Entry 295 (good-first-issue)</a>  <code>#35908</code> · updated: 2026-12-21 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35650">[good first issue, hacktoberfest] 🎑 Add new Grammar Point 253 (good-first-issue)</a>  <code>#35650</code> · updated: 2026-12-21 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35883">[good first issue, hacktoberfest] 🍤 Add new Theme: Tokyo Metro (good-first-issue)</a>  <code>#35883</code> · updated: 2026-12-21 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35817">[good first issue, hacktoberfest] 🍥 Add new Trivia Question 1279 (good-first-issue)</a>  <code>#35817</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35976">[good first issue, hacktoberfest] 🍵 Add new Video Game Quote 680 (good-first-issue)</a>  <code>#35976</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35926">[good first issue, hacktoberfest] 🍁 Add new Learner Mistake 625 (good-first-issue)</a>  <code>#35926</code> · updated: 2026-12-21 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35928">[good first issue, hacktoberfest] 🀄 Add new Theme: Kimono Silk (good-first-issue)</a>  <code>#35928</code> · updated: 2026-12-21 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35804">[good first issue, hacktoberfest] 🌊 Add new Etiquette Tip 1201 (good-first-issue)</a>  <code>#35804</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35857">[good first issue, hacktoberfest] 🍥 Add new Trivia Question 484 (good-first-issue)</a>  <code>#35857</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35861">[good first issue, hacktoberfest] 🍜 Add new Video Game Quote 334 (good-first-issue)</a>  <code>#35861</code> · updated: 2026-12-21 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35970">[good first issue, hacktoberfest] 🧧 Add new Grammar Point 393 (good-first-issue)</a>  <code>#35970</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35797">[good first issue, hacktoberfest] 🦑 Add new Japanese Idiom 295 (good-first-issue)</a>  <code>#35797</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35947">[good first issue, hacktoberfest] 🍥 Add new Dialect Entry 953 (good-first-issue)</a>  <code>#35947</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35905">[good first issue, hacktoberfest] 🍱 Add new Japanese Idiom 1003 (good-first-issue)</a>  <code>#35905</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35835">[good first issue, hacktoberfest] 🥢 Add new Dialect Entry 391 (good-first-issue)</a>  <code>#35835</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35837">[good first issue, hacktoberfest] 🗻 Add new False Friend Pair 343 (good-first-issue)</a>  <code>#35837</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35839">[good first issue, hacktoberfest] 🎋 Add new Etiquette Tip 1179 (good-first-issue)</a>  <code>#35839</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35843">[good first issue, hacktoberfest] 🌸 Add new Example Sentence 496 (good-first-issue)</a>  <code>#35843</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35863">[good first issue, hacktoberfest] 🎎 Add new Japanese Idiom 981 (good-first-issue)</a>  <code>#35863</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35589">[good first issue, hacktoberfest] 🍥 Add new Anime Quote 1007 (good-first-issue)</a>  <code>#35589</code> · updated: 2026-12-20 · created: 2026-12-15  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35759">[good first issue, hacktoberfest] 🍱 Add new Trivia Question 166 (good-first-issue)</a>  <code>#35759</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35728">[good first issue, hacktoberfest] ⛩️ Add new Anime Quote 434 (good-first-issue)</a>  <code>#35728</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35730">[good first issue, hacktoberfest] 🎋 Add new Video Game Quote 133 (good-first-issue)</a>  <code>#35730</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35734">[good first issue, hacktoberfest] 🎍 Add new Japanese Idiom 361 (good-first-issue)</a>  <code>#35734</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35736">[good first issue, hacktoberfest] 🌊 Add new Dialect Entry 283 (good-first-issue)</a>  <code>#35736</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35738">[good first issue, hacktoberfest] 🪭 Add new False Friend Pair 114 (good-first-issue)</a>  <code>#35738</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35740">[good first issue, hacktoberfest] 🌺 Add new Etiquette Tip 1161 (good-first-issue)</a>  <code>#35740</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35746">[good first issue, hacktoberfest] 🧧 Add new Learner Mistake 294 (good-first-issue)</a>  <code>#35746</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35754">[good first issue, hacktoberfest] 🍁 Add new Japan Fact 3191 (good-first-issue)</a>  <code>#35754</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35756">[good first issue, hacktoberfest] 🦑 Add new Japanese Proverb 1596 (good-first-issue)</a>  <code>#35756</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35808">[good first issue, hacktoberfest] 🎴 Add new Learner Mistake 980 (good-first-issue)</a>  <code>#35808</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35897">[good first issue, hacktoberfest] 🍣 Add new Grammar Point 1104 (good-first-issue)</a>  <code>#35897</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35845">[good first issue, hacktoberfest] 🍥 Add new Learner Mistake 797 (good-first-issue)</a>  <code>#35845</code> · updated: 2026-12-20 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35890">[good first issue, hacktoberfest] 🍡 Add new Japanese Proverb 974 (good-first-issue)</a>  <code>#35890</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35899">[good first issue, hacktoberfest] 🌋 Add new Anime Quote 274 (good-first-issue)</a>  <code>#35899</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35724">[good first issue, hacktoberfest] 🍢 Add new Trivia Question 302 (good-first-issue)</a>  <code>#35724</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35576">[good first issue, hacktoberfest] 🎏 Add new False Friend Pair 397 (good-first-issue)</a>  <code>#35576</code> · updated: 2026-12-20 · created: 2026-12-15  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35717">[good first issue, hacktoberfest] 🏯 Add new Japanese Proverb 1710 (good-first-issue)</a>  <code>#35717</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35720">[good first issue, hacktoberfest] 🍱 Add new Japanese Haiku 84 (good-first-issue)</a>  <code>#35720</code> · updated: 2026-12-20 · created: 2026-12-18  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35674">[good first issue, hacktoberfest] 🍶 Add new Grammar Point 104 (good-first-issue)</a>  <code>#35674</code> · updated: 2026-12-20 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35859">[good first issue, hacktoberfest] 🌊 Add new Grammar Point 640 (good-first-issue)</a>  <code>#35859</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35855">[good first issue, hacktoberfest] 🌊 Add new Japanese Proverb 176 (good-first-issue)</a>  <code>#35855</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35848">[good first issue, hacktoberfest] 🍶 Add new Wallpaper URL #42 (good-first-issue)</a>  <code>#35848</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35683">[good first issue, hacktoberfest] 🍛 Add new Theme: Taisho Cafe (good-first-issue)</a>  <code>#35683</code> · updated: 2026-12-19 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35678">[good first issue, hacktoberfest] 🍶 Add new Dialect Entry 1137 (good-first-issue)</a>  <code>#35678</code> · updated: 2026-12-19 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35680">[good first issue, hacktoberfest] 🗾 Add new Etiquette Tip 972 (good-first-issue)</a>  <code>#35680</code> · updated: 2026-12-19 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35676">[good first issue, hacktoberfest] 🍜 Add new Japanese Idiom 813 (good-first-issue)</a>  <code>#35676</code> · updated: 2026-12-19 · created: 2026-12-17  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- <a href="https://github.com/lingdojo/kana-dojo/issues/35819">[good first issue, hacktoberfest] 🎍 Add new Grammar Point 1207 (good-first-issue)</a>  <code>#35819</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 
-## Smaug6739/Alexandrie  ⭐ 4033
+## Smaug6739/Alexandrie  ⭐ 4039
 [Repository](https://github.com/Smaug6739/Alexandrie)
 
 - <a href="https://github.com/Smaug6739/Alexandrie/issues/795">Instance-level custom CSS (or permalink-disable flag) for published documents</a>  <code>#795</code> · updated: 2026-10-31 · created: 2026-10-21  
@@ -3846,13 +4016,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Smaug6739/Alexandrie/issues/811">More options for document &amp; workspace sort</a>  <code>#811</code> · updated: 2026-10-30 · created: 2026-10-28  
   labels: enhancement, good first issue, frontend
 
-## leaperone/MultiPost-Extension  ⭐ 4005
+## leaperone/MultiPost-Extension  ⭐ 4020
 [Repository](https://github.com/leaperone/MultiPost-Extension)
 
 - <a href="https://github.com/leaperone/MultiPost-Extension/issues/249">feat: 快手视频未支持？</a>  <code>#249</code> · updated: 2026-10-26 · created: 2026-10-26  
   labels: enhancement, good first issue, help wanted
 
-## NVIDIA/k8s-device-plugin  ⭐ 3948
+## NVIDIA/k8s-device-plugin  ⭐ 3950
 [Repository](https://github.com/NVIDIA/k8s-device-plugin)
 
 - <a href="https://github.com/NVIDIA/k8s-device-plugin/issues/2069">Update README to refer to latest release</a>  <code>#2069</code> · updated: 2026-12-08 · created: 2026-09-30  
@@ -3880,7 +4050,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/swiftlang/sourcekit-lsp/issues/2807">Migrate ConvertToTernaryExpr to a swift-syntax based refactoring actio</a>  <code>#2807</code> · updated: 2026-11-19 · created: 2026-10-17  
   labels: good first issue, code action
 
-## Revolutionary-Games/Thrive  ⭐ 3926
+## Revolutionary-Games/Thrive  ⭐ 3929
 [Repository](https://github.com/Revolutionary-Games/Thrive)
 
 - <a href="https://github.com/Revolutionary-Games/Thrive/issues/7480">Make editor growth order label font size grow based on camera distance</a>  <code>#7480</code> · updated: 2026-11-15 · created: 2026-11-09  
@@ -3894,27 +4064,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/django-guardian/django-guardian/issues/1051">Outdated deprecation messages for `assign`</a>  <code>#1051</code> · updated: 2026-10-27 · created: 2026-10-19  
   labels: good first issue, tech debt, user experience
 
-## canonical/cloud-init  ⭐ 3907
+## canonical/cloud-init  ⭐ 3909
 [Repository](https://github.com/canonical/cloud-init)
 
 - <a href="https://github.com/canonical/cloud-init/issues/7249">[enhancement]: ca_cert support for multiple distributions</a>  <code>#7249</code> · updated: 2026-12-06 · created: 2026-11-18  
   labels: enhancement, good first issue, hacktoberfest
 
-## aws/agent-toolkit-for-aws  ⭐ 3857
-[Repository](https://github.com/aws/agent-toolkit-for-aws)
-
-- <a href="https://github.com/aws/agent-toolkit-for-aws/issues/539">AgentCore Python starter toolkit deprecation is unclear before installation</a>  <code>#539</code> · updated: 2026-12-19 · created: 2026-11-03  
-  labels: documentation, good first issue
-- <a href="https://github.com/aws/agent-toolkit-for-aws/issues/546">AgentCore CLI `dev` non-interactive error omits the `--logs` workaround</a>  <code>#546</code> · updated: 2026-11-17 · created: 2026-11-04  
-  labels: bug, documentation, good first issue
-- <a href="https://github.com/aws/agent-toolkit-for-aws/issues/548">AgentCore CLI misses combined Harness name length validation</a>  <code>#548</code> · updated: 2026-11-16 · created: 2026-11-04  
-  labels: bug, good first issue
-- <a href="https://github.com/aws/agent-toolkit-for-aws/issues/543">AgentCore CLI scaffold README uses unsupported `invoke --dev`</a>  <code>#543</code> · updated: 2026-11-05 · created: 2026-11-04  
-  labels: bug, documentation, good first issue
-- <a href="https://github.com/aws/agent-toolkit-for-aws/issues/541">AgentCore CLI requires iterative discovery of valid non-interactive create flags</a>  <code>#541</code> · updated: 2026-11-05 · created: 2026-11-04  
-  labels: documentation, enhancement, good first issue
-
-## SciSharp/LLamaSharp  ⭐ 3836
+## SciSharp/LLamaSharp  ⭐ 3837
 [Repository](https://github.com/SciSharp/LLamaSharp)
 
 - <a href="https://github.com/SciSharp/LLamaSharp/issues/1456">[BUG]: Android inference is 15-35x slower than a Release build of the same llama.cpp commit on the same phone</a>  <code>#1456</code> · updated: 2026-12-21 · created: 2026-10-12  
@@ -3922,21 +4078,25 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/SciSharp/LLamaSharp/issues/1495">Are there no arm64 Vulkan libs in Linux or Windows runtimes?</a>  <code>#1495</code> · updated: 2026-11-29 · created: 2026-11-29  
   labels: good first issue, question, feature request
 
-## e-m-b-a/emba  ⭐ 3814
+## metasequoiaime/msime-windows  ⭐ 3824
+[Repository](https://github.com/metasequoiaime/msime-windows)
+
+- <a href="https://github.com/metasequoiaime/msime-windows/issues/1668">[Feat] 我感觉 U 模式不一定非要大写 U 才触发</a>  <code>#1668</code> · updated: 2026-12-20 · created: 2026-12-02  
+  labels: enhancement, help wanted, good first issue, champion
+
+## e-m-b-a/emba  ⭐ 3817
 [Repository](https://github.com/e-m-b-a/emba)
 
 - <a href="https://github.com/e-m-b-a/emba/issues/2157">Missing tests for binary detection rules</a>  <code>#2157</code> · updated: 2026-11-17 · created: 2026-10-09  
   labels: enhancement, help wanted, good first issue, cve-search, stale, ci/cd, EMBA, SBOM
 
-## metasequoiaime/msime-windows  ⭐ 3813
-[Repository](https://github.com/metasequoiaime/msime-windows)
+## etchdroid/etchdroid  ⭐ 3740
+[Repository](https://github.com/etchdroid/etchdroid)
 
-- <a href="https://github.com/metasequoiaime/msime-windows/issues/1668">[Feat] 我感觉 U 模式不一定非要大写 U 才触发</a>  <code>#1668</code> · updated: 2026-12-20 · created: 2026-12-02  
-  labels: enhancement, help wanted, good first issue, champion
-- <a href="https://github.com/metasequoiaime/msime-windows/issues/1025">[Feature]: 移除 Shift+K 快捷输入模式键，直接参与候选</a>  <code>#1025</code> · updated: 2026-10-17 · created: 2026-10-17  
-  labels: good first issue, remake, champion, source/qq
+- <a href="https://github.com/etchdroid/etchdroid/issues/468">[Feature]: raw image read / backup support</a>  <code>#468</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: enhancement, good first issue
 
-## truera/trulens  ⭐ 3731
+## truera/trulens  ⭐ 3734
 [Repository](https://github.com/truera/trulens)
 
 - <a href="https://github.com/truera/trulens/issues/2891">Conversation metric: user frustration</a>  <code>#2891</code> · updated: 2026-12-13 · created: 2026-10-01  
@@ -3944,13 +4104,15 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/truera/trulens/issues/2880">Record cache-read tokens for every provider</a>  <code>#2880</code> · updated: 2026-11-28 · created: 2026-10-01  
   labels: enhancement, good first issue, help wanted
 
-## etchdroid/etchdroid  ⭐ 3711
-[Repository](https://github.com/etchdroid/etchdroid)
+## joernio/joern  ⭐ 3729
+[Repository](https://github.com/joernio/joern)
 
-- <a href="https://github.com/etchdroid/etchdroid/issues/468">[Feature]: raw image read / backup support</a>  <code>#468</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: enhancement, good first issue
+- <a href="https://github.com/joernio/joern/issues/6696">[Bug] querydb java CertificateChecks misses void returns, flags return false, and drops Socket overloads</a>  <code>#6696</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue
+- <a href="https://github.com/joernio/joern/issues/6695">[Bug] querydb java DangerousFunctions.execUsed never matches Runtime.exec calls</a>  <code>#6695</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue
 
-## tarantool/tarantool  ⭐ 3691
+## tarantool/tarantool  ⭐ 3692
 [Repository](https://github.com/tarantool/tarantool)
 
 - <a href="https://github.com/tarantool/tarantool/issues/13997">`box.broadcast()` allows applications to corrupt `internal.ballot` and break applier connections</a>  <code>#13997</code> · updated: 2026-12-11 · created: 2026-12-11  
@@ -3968,19 +4130,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/tarantool/tarantool/issues/13284">Long unknown keys are truncated to known keys in some request decoders</a>  <code>#13284</code> · updated: 2026-10-02 · created: 2026-09-29  
   labels: bug, good first issue, 2.11
 
-## OpenXRay/xray-16  ⭐ 3640
-[Repository](https://github.com/OpenXRay/xray-16)
-
-- <a href="https://github.com/OpenXRay/xray-16/issues/2159">CoC - Incorrect UI of the PDA tabs</a>  <code>#2159</code> · updated: 2026-10-06 · created: 2026-09-27  
-  labels: Bug, Help wanted, UI, good first issue, Call of Chernobyl
-
-## mierak/rmpc  ⭐ 3618
-[Repository](https://github.com/mierak/rmpc)
-
-- <a href="https://github.com/mierak/rmpc/issues/1161">Add option to stop loading playlist if there&#x27;s any missing songs</a>  <code>#1161</code> · updated: 2026-12-14 · created: 2026-12-13  
-  labels: enhancement, good first issue
-
-## UKGovernmentBEIS/inspect_ai  ⭐ 3606
+## UKGovernmentBEIS/inspect_ai  ⭐ 3646
 [Repository](https://github.com/UKGovernmentBEIS/inspect_ai)
 
 - <a href="https://github.com/UKGovernmentBEIS/inspect_ai/issues/6578">test_common_mime_types asserts a host-dependent MIME type: .xml is text/xml on Fedora</a>  <code>#6578</code> · updated: 2026-12-17 · created: 2026-11-16  
@@ -3996,13 +4146,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/UKGovernmentBEIS/inspect_ai/issues/5815">Chat Completions agent bridge drops reasoning_tokens from usage</a>  <code>#5815</code> · updated: 2026-10-17 · created: 2026-10-11  
   labels: bug, good first issue, accepted
 
-## arpanghosh8453/garmin-grafana  ⭐ 3586
-[Repository](https://github.com/arpanghosh8453/garmin-grafana)
+## OpenXRay/xray-16  ⭐ 3642
+[Repository](https://github.com/OpenXRay/xray-16)
 
-- <a href="https://github.com/arpanghosh8453/garmin-grafana/issues/285">[BUG] Lactate threshold: the biometric-service range route now returns [] for every date</a>  <code>#285</code> · updated: 2026-11-30 · created: 2026-09-25  
-  labels: good first issue
+- <a href="https://github.com/OpenXRay/xray-16/issues/2159">CoC - Incorrect UI of the PDA tabs</a>  <code>#2159</code> · updated: 2026-10-06 · created: 2026-09-27  
+  labels: Bug, Help wanted, UI, good first issue, Call of Chernobyl
 
-## frappe/helpdesk  ⭐ 3559
+## mierak/rmpc  ⭐ 3621
+[Repository](https://github.com/mierak/rmpc)
+
+- <a href="https://github.com/mierak/rmpc/issues/1161">Add option to stop loading playlist if there&#x27;s any missing songs</a>  <code>#1161</code> · updated: 2026-12-14 · created: 2026-12-13  
+  labels: enhancement, good first issue
+
+## frappe/helpdesk  ⭐ 3563
 [Repository](https://github.com/frappe/helpdesk)
 
 - <a href="https://github.com/frappe/helpdesk/issues/3915">Knowledge base: SEO settings for articles</a>  <code>#3915</code> · updated: 2026-10-30 · created: 2026-10-26  
@@ -4011,9 +4167,9 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## stoatchat/stoatchat  ⭐ 3526
 [Repository](https://github.com/stoatchat/stoatchat)
 
-- <a href="https://github.com/stoatchat/stoatchat/issues/1197">Allow moderation bots to declare the user that performed the action</a>  <code>#1197</code> · updated: 2026-12-20 · created: 2026-12-20  
+- <a href="https://github.com/stoatchat/stoatchat/issues/1196">Feature Request: Allow embeds to carry multiple images/video in its field.</a>  <code>#1196</code> · updated: 2026-12-24 · created: 2026-12-19  
   labels: good first issue, help wanted
-- <a href="https://github.com/stoatchat/stoatchat/issues/1196">Feature Request: Allow embeds to carry multiple images/video in its field.</a>  <code>#1196</code> · updated: 2026-12-20 · created: 2026-12-19  
+- <a href="https://github.com/stoatchat/stoatchat/issues/1197">Allow moderation bots to declare the user that performed the action</a>  <code>#1197</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: good first issue, help wanted
 
 ## gardener/gardener  ⭐ 3495
@@ -4031,10 +4187,10 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## grain-lang/grain  ⭐ 3471
 [Repository](https://github.com/grain-lang/grain)
 
-- <a href="https://github.com/grain-lang/grain/issues/2419">Use npm trusted publishing.</a>  <code>#2419</code> · updated: 2026-11-16 · created: 2026-11-16  
+- <a href="https://github.com/grain-lang/grain/issues/2419">Use npm trusted publishing.</a>  <code>#2419</code> · updated: 2026-12-23 · created: 2026-11-16  
   labels: enhancement, good first issue, admin
 
-## NVIDIA/cuda-python  ⭐ 3441
+## NVIDIA/cuda-python  ⭐ 3444
 [Repository](https://github.com/NVIDIA/cuda-python)
 
 - <a href="https://github.com/NVIDIA/cuda-python/issues/3798">[BUG]: find_static_lib and find_bitcode_lib ignore a system CTK unless CUDA_PATH is set</a>  <code>#3798</code> · updated: 2026-12-14 · created: 2026-12-13  
@@ -4046,18 +4202,18 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/NVIDIA/cuda-python/issues/3379">[DOC]: instructions to compile PTX compatible with system version of cuda-toolkit</a>  <code>#3379</code> · updated: 2026-12-07 · created: 2026-11-05  
   labels: documentation, good first issue, P2, cuda.core
 
-## vortex-data/vortex  ⭐ 3423
+## vortex-data/vortex  ⭐ 3430
 [Repository](https://github.com/vortex-data/vortex)
 
 - <a href="https://github.com/vortex-data/vortex/issues/10811">duckdb: Support lambda pushdown</a>  <code>#10811</code> · updated: 2026-12-08 · created: 2026-10-26  
   labels: good first issue, ext/duckdb, feature
 
-## pgmpy/pgmpy  ⭐ 3414
+## pgmpy/pgmpy  ⭐ 3417
 [Repository](https://github.com/pgmpy/pgmpy)
 
-- <a href="https://github.com/pgmpy/pgmpy/issues/3730">[ENH] Planned datasets: Tracker for all dataset additions</a>  <code>#3730</code> · updated: 2026-12-20 · created: 2026-11-19  
+- <a href="https://github.com/pgmpy/pgmpy/issues/3730">[ENH] Planned datasets: Tracker for all dataset additions</a>  <code>#3730</code> · updated: 2026-12-25 · created: 2026-11-19  
   labels: Good First Issue, Datasets
-- <a href="https://github.com/pgmpy/pgmpy/issues/3661">[BUG] PDAG&#x27;s edges attribute can be inaccurate</a>  <code>#3661</code> · updated: 2026-12-10 · created: 2026-10-31  
+- <a href="https://github.com/pgmpy/pgmpy/issues/3661">[BUG] PDAG&#x27;s edges attribute can be inaccurate</a>  <code>#3661</code> · updated: 2026-12-24 · created: 2026-10-31  
   labels: Good First Issue, Base Models
 - <a href="https://github.com/pgmpy/pgmpy/issues/3710">[ENH] Add a `check_model` method to `DAG`</a>  <code>#3710</code> · updated: 2026-12-06 · created: 2026-11-16  
   labels: Good First Issue, Base Models
@@ -4078,17 +4234,15 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pgmpy/pgmpy/issues/3626">[ENH] Add `return_type` argument to `ChowLiu` and `TAN`</a>  <code>#3626</code> · updated: 2026-11-02 · created: 2026-10-13  
   labels: Good First Issue, Causal Discovery
 
-## software-mansion/TypeGPU  ⭐ 3400
+## software-mansion/TypeGPU  ⭐ 3405
 [Repository](https://github.com/software-mansion/TypeGPU)
 
 - <a href="https://github.com/software-mansion/TypeGPU/issues/3501">docs(example): SPH water sim with simple collision and buoyancy</a>  <code>#3501</code> · updated: 2026-12-04 · created: 2026-12-04  
   labels: documentation, good first issue, exploration, good first human issue
 - <a href="https://github.com/software-mansion/TypeGPU/issues/3251">fix: Array to array conversion</a>  <code>#3251</code> · updated: 2026-11-05 · created: 2026-10-21  
   labels: bug, good first issue
-- <a href="https://github.com/software-mansion/TypeGPU/issues/3063">feat: Implement remaining SDFs</a>  <code>#3063</code> · updated: 2026-10-14 · created: 2026-09-24  
-  labels: enhancement, good first issue
 
-## SQLMesh/sqlmesh  ⭐ 3394
+## SQLMesh/sqlmesh  ⭐ 3398
 [Repository](https://github.com/SQLMesh/sqlmesh)
 
 - <a href="https://github.com/SQLMesh/sqlmesh/issues/6368">Docs: odbc_properties silently ignores Encrypt and TrustServerCertificate on MSSQL engines</a>  <code>#6368</code> · updated: 2026-12-15 · created: 2026-12-15  
@@ -4098,10 +4252,16 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/SQLMesh/sqlmesh/issues/6240">Remove Tobiko Cloud references from the official docs</a>  <code>#6240</code> · updated: 2026-11-25 · created: 2026-11-23  
   labels: Documentation, Good First Issue
 
-## physicsdolphin/nv-uefi-unlocker  ⭐ 3362
+## poco-ai/Agentero  ⭐ 3394
+[Repository](https://github.com/poco-ai/Agentero)
+
+- <a href="https://github.com/poco-ai/Agentero/issues/848">机构代理：跟踪 C9 高校现有 WebVPN / EZProxy 适配无法直接覆盖的接入方案</a>  <code>#848</code> · updated: 2026-11-21 · created: 2026-10-27  
+  labels: enhancement, good first issue, help wanted
+
+## physicsdolphin/nv-uefi-unlocker  ⭐ 3393
 [Repository](https://github.com/physicsdolphin/nv-uefi-unlocker)
 
-- <a href="https://github.com/physicsdolphin/nv-uefi-unlocker/issues/331">[报告] RTX 3080 Ti Laptop (10de:2460, GA104S) / 联想拯救者 Y9000K 2022 82TD：EFI 事务全绿，但 Windows 启动 10 秒内被复位回锁（混合模式）</a>  <code>#331</code> · updated: 2026-12-18 · created: 2026-12-09  
+- <a href="https://github.com/physicsdolphin/nv-uefi-unlocker/issues/331">[报告] RTX 3080 Ti Laptop (10de:2460, GA104S) / 联想拯救者 Y9000K 2022 82TD：EFI 事务全绿，但 Windows 启动 10 秒内被复位回锁（混合模式）</a>  <code>#331</code> · updated: 2026-12-25 · created: 2026-12-09  
   labels: documentation, good first issue, report, request, fixed, ampere, mobile, platform restrict, OS/Platform
 - <a href="https://github.com/physicsdolphin/nv-uefi-unlocker/issues/198">[2757] Lenovo Legion Y9000P IRX8H: logo 硬挂死当且仅当同 boot 跑过 FLR/scrub（dGPU-only 与 hybrid 皆然）；ESC 中止 / readonly 总能启动 —— 九格矩阵 + replay 无罪 + ACPI dump</a>  <code>#198</code> · updated: 2026-12-07 · created: 2026-11-06  
   labels: bug, good first issue, ada, mobile, UEFI, OS/Platform
@@ -4109,112 +4269,82 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## neomjs/neo  ⭐ 3358
 [Repository](https://github.com/neomjs/neo)
 
-- <a href="https://github.com/neomjs/neo/issues/24549">A Mermaid diagram stays empty when its bundle was never built</a>  <code>#24549</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, help wanted, good first issue, ai
-- <a href="https://github.com/neomjs/neo/issues/24545">Calendar editor: the time list is empty for an event outside the visible hours</a>  <code>#24545</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, help wanted, good first issue, ai
+- <a href="https://github.com/neomjs/neo/issues/24775">table.plugin.CellEditing inverts disabled guard and leaks listeners</a>  <code>#24775</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24781">selection.Model#deselectAll ignores custom collection and toggleSelection misses records</a>  <code>#24781</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24780">collection.Base#beforeSetSorters drops config changes and Sorter instances</a>  <code>#24780</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24778">util.KeyNavigation#unregister leaks keydown listener and throws</a>  <code>#24778</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24777">tab.Container equates lazy tabs by undefined id and crashes in moveTo</a>  <code>#24777</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24776">calendar.view.YearComponent marks day 1 selected and skips changeYear</a>  <code>#24776</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24772">tree.List crashes on missing VDOM and custom store keyProperty</a>  <code>#24772</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24760">form.field.Time#beforeSetMaxValue corrupts :24 times and ignores stepSize updates</a>  <code>#24760</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24761">calendar.view.MainContainer accepts invalid views and drops card container on useSettingsContainer=false</a>  <code>#24761</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24755">form.field.Number#afterSetStepSize corrupts decimals and skips bounds</a>  <code>#24755</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24757">collection.Filter drops filterBy updates and skips unary operators</a>  <code>#24757</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24758">Record#isModifiedField crashes on absent nested scopes</a>  <code>#24758</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/24756">manager.Task skips onError and loops on runOnStart with repeat: 1</a>  <code>#24756</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue, ai, core
+- <a href="https://github.com/neomjs/neo/issues/22384">A prepared child added outside its container&#x27;s landed tree is mounted without DOM</a>  <code>#22384</code> · updated: 2026-12-23 · created: 2026-11-27  
+  labels: enhancement, help wanted, good first issue, ai, core
 - <a href="https://github.com/neomjs/neo/issues/24436">Docs search for &quot;grid&quot; ranks a Portal view above Neo.grid.Container</a>  <code>#24436</code> · updated: 2026-12-22 · created: 2026-12-21  
   labels: bug, documentation, help wanted, good first issue, ai
-- <a href="https://github.com/neomjs/neo/issues/24154">Localize Neo.board.CardEditor and add bundled French (fr) catalog</a>  <code>#24154</code> · updated: 2026-12-22 · created: 2026-12-12  
-  labels: enhancement, help wanted, good first issue, ai, testing
-- <a href="https://github.com/neomjs/neo/issues/22384">A prepared child added outside its container&#x27;s landed tree is mounted without DOM</a>  <code>#22384</code> · updated: 2026-12-19 · created: 2026-11-27  
-  labels: enhancement, help wanted, good first issue, ai, core
 
-## LeelaChessZero/lc0  ⭐ 3337
+## rpamis/comet  ⭐ 3347
+[Repository](https://github.com/rpamis/comet)
+
+- <a href="https://github.com/rpamis/comet/issues/663">feat: 支持仅使用 AGENTS.md 管理 Claude Code 的项目规则</a>  <code>#663</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: enhancement, good first issue, help wanted, area:cli
+
+## LeelaChessZero/lc0  ⭐ 3343
 [Repository](https://github.com/LeelaChessZero/lc0)
 
 - <a href="https://github.com/LeelaChessZero/lc0/issues/2469">Repetition detection distinguishes positions that differ only by an unusable en-passant marker</a>  <code>#2469</code> · updated: 2026-10-20 · created: 2026-09-29  
   labels: good first issue
 
-## zalando/skipper  ⭐ 3335
+## zalando/skipper  ⭐ 3336
 [Repository](https://github.com/zalando/skipper)
 
 - <a href="https://github.com/zalando/skipper/issues/4331">Mirror backend</a>  <code>#4331</code> · updated: 2026-11-09 · created: 2026-10-11  
   labels: help wanted, good first issue
 
-## poco-ai/Agentero  ⭐ 3334
-[Repository](https://github.com/poco-ai/Agentero)
-
-- <a href="https://github.com/poco-ai/Agentero/issues/848">机构代理：跟踪 C9 高校现有 WebVPN / EZProxy 适配无法直接覆盖的接入方案</a>  <code>#848</code> · updated: 2026-11-21 · created: 2026-10-27  
-  labels: enhancement, good first issue, help wanted
-
-## aws-powertools/powertools-lambda-python  ⭐ 3307
+## aws-powertools/powertools-lambda-python  ⭐ 3308
 [Repository](https://github.com/aws-powertools/powertools-lambda-python)
 
-- <a href="https://github.com/aws-powertools/powertools-lambda-python/issues/8825">Bug: setLevel() is undone on every warm invocation when sampling_rate is set</a>  <code>#8825</code> · updated: 2026-12-21 · created: 2026-11-15  
+- <a href="https://github.com/aws-powertools/powertools-lambda-python/issues/8831">Bug: appending a reserved attribute with a non-string value breaks every later log line</a>  <code>#8831</code> · updated: 2026-12-23 · created: 2026-11-15  
   labels: bug, good first issue, help wanted, logger
-- <a href="https://github.com/aws-powertools/powertools-lambda-python/issues/8831">Bug: appending a reserved attribute with a non-string value breaks every later log line</a>  <code>#8831</code> · updated: 2026-12-16 · created: 2026-11-15  
+- <a href="https://github.com/aws-powertools/powertools-lambda-python/issues/8825">Bug: setLevel() is undone on every warm invocation when sampling_rate is set</a>  <code>#8825</code> · updated: 2026-12-23 · created: 2026-11-15  
   labels: bug, good first issue, help wanted, logger
-- <a href="https://github.com/aws-powertools/powertools-lambda-python/issues/8964">Debug mode prints Authorization, Cookie and API key headers of every request</a>  <code>#8964</code> · updated: 2026-12-16 · created: 2026-12-08  
-  labels: documentation, good first issue, event_handlers
 
-## oceanbase/seekdb  ⭐ 3287
+## oceanbase/seekdb  ⭐ 3288
 [Repository](https://github.com/oceanbase/seekdb)
 
 - <a href="https://github.com/oceanbase/seekdb/issues/1492">[Enhancement]: Remove per-transaction TraceLog state and obsolete tracing plumbing</a>  <code>#1492</code> · updated: 2026-10-23 · created: 2026-10-13  
   labels: good first issue, help wanted, 2026-competition
 
-## simonoppowa/OpenNutriTracker  ⭐ 3281
-[Repository](https://github.com/simonoppowa/OpenNutriTracker)
-
-- <a href="https://github.com/simonoppowa/OpenNutriTracker/issues/1368">Settings polish: seven small fixes from the settings test run</a>  <code>#1368</code> · updated: 2026-10-14 · created: 2026-10-14  
-  labels: bug, good first issue, backlog:low
-
-## shadcn-labs/pdfcn  ⭐ 3264
-[Repository](https://github.com/shadcn-labs/pdfcn)
-
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/75">component: Timeline</a>  <code>#75</code> · updated: 2026-11-16 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/71">component: Addresses</a>  <code>#71</code> · updated: 2026-10-14 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/65">block: Quarterly Report</a>  <code>#65</code> · updated: 2026-10-14 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/63">block: Project Proposal</a>  <code>#63</code> · updated: 2026-10-14 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/62">block: Cover Letter</a>  <code>#62</code> · updated: 2026-10-13 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/61">block: Resume</a>  <code>#61</code> · updated: 2026-10-13 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/60">block: Business Letter</a>  <code>#60</code> · updated: 2026-10-13 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/58">block: Quote</a>  <code>#58</code> · updated: 2026-10-13 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/70">component: Columns</a>  <code>#70</code> · updated: 2026-10-09 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/68">component: Code</a>  <code>#68</code> · updated: 2026-10-09 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/69">component: Spacer</a>  <code>#69</code> · updated: 2026-10-09 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/74">component: Progress</a>  <code>#74</code> · updated: 2026-10-08 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/64">block: Certificate</a>  <code>#64</code> · updated: 2026-10-05 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/59">block: Receipt</a>  <code>#59</code> · updated: 2026-10-05 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/76">component: Barcode</a>  <code>#76</code> · updated: 2026-09-30 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/72">component: Totals</a>  <code>#72</code> · updated: 2026-09-30 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/73">component: Stats</a>  <code>#73</code> · updated: 2026-09-24 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/67">component: Quote</a>  <code>#67</code> · updated: 2026-09-24 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/shadcn-labs/pdfcn/issues/66">component: Title</a>  <code>#66</code> · updated: 2026-09-24 · created: 2026-09-24  
-  labels: enhancement, good first issue, help wanted
-
-## jcubic/jquery.terminal  ⭐ 3242
+## jcubic/jquery.terminal  ⭐ 3243
 [Repository](https://github.com/jcubic/jquery.terminal)
 
 - <a href="https://github.com/jcubic/jquery.terminal/issues/1077">Remove bind/unbind</a>  <code>#1077</code> · updated: 2026-11-29 · created: 2026-11-03  
   labels: good first issue, resolved
 
-## seladb/PcapPlusPlus  ⭐ 3192
+## seladb/PcapPlusPlus  ⭐ 3194
 [Repository](https://github.com/seladb/PcapPlusPlus)
 
-- <a href="https://github.com/seladb/PcapPlusPlus/issues/2437">Refactor short getters to contain `brief` instead of `returns` for better docgen.</a>  <code>#2437</code> · updated: 2026-12-21 · created: 2026-12-13  
+- <a href="https://github.com/seladb/PcapPlusPlus/issues/2437">Refactor short getters to contain `brief` instead of `returns` for better docgen.</a>  <code>#2437</code> · updated: 2026-12-25 · created: 2026-12-13  
   labels: documentation, good first issue
 
-## kubeflow/spark-operator  ⭐ 3164
+## kubeflow/spark-operator  ⭐ 3166
 [Repository](https://github.com/kubeflow/spark-operator)
 
 - <a href="https://github.com/kubeflow/spark-operator/issues/3234">Upgrade the bundled kubectl and automate updates</a>  <code>#3234</code> · updated: 2026-11-28 · created: 2026-10-13  
@@ -4224,7 +4354,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kubeflow/spark-operator/issues/3235">Add a make verify-release target for published release artifacts</a>  <code>#3235</code> · updated: 2026-10-13 · created: 2026-10-13  
   labels: help wanted, good first issue, kind/feature
 
-## widelands/widelands  ⭐ 3160
+## widelands/widelands  ⭐ 3162
 [Repository](https://github.com/widelands/widelands)
 
 - <a href="https://github.com/widelands/widelands/issues/7084">Starting delay for plugin timers</a>  <code>#7084</code> · updated: 2026-12-19 · created: 2026-11-23  
@@ -4232,7 +4362,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/widelands/widelands/issues/7083">Infinite production cannot be set from lua</a>  <code>#7083</code> · updated: 2026-12-19 · created: 2026-11-23  
   labels: enhancement, good first issue, lua, economy
 
-## kubernetes-sigs/gateway-api  ⭐ 3094
+## Sandflow-ai/sand3d  ⭐ 3132
+[Repository](https://github.com/Sandflow-ai/sand3d)
+
+- <a href="https://github.com/Sandflow-ai/sand3d/issues/17">Docs: say that export writes only the meshes of the root&#x27;s tree</a>  <code>#17</code> · updated: 2026-11-06 · created: 2026-11-06  
+  labels: documentation, good first issue
+
+## kubernetes-sigs/gateway-api  ⭐ 3096
 [Repository](https://github.com/kubernetes-sigs/gateway-api)
 
 - <a href="https://github.com/kubernetes-sigs/gateway-api/issues/5567">test: add CEL validation tests for remaining shared types</a>  <code>#5567</code> · updated: 2026-12-21 · created: 2026-12-21  
@@ -4246,7 +4382,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/silexlabs/Silex/issues/1968">Page settings: after Cancel, the CMS fields still show the canceled text</a>  <code>#1968</code> · updated: 2026-12-01 · created: 2026-11-26  
   labels: bug, help wanted, good first issue
 
-## webinstall/webi-installers  ⭐ 3042
+## Dpro-at/Girru  ⭐ 3066
+[Repository](https://github.com/Dpro-at/Girru)
+
+- <a href="https://github.com/Dpro-at/Girru/issues/531">Help us test Girru — run the desktop app locally and report bugs</a>  <code>#531</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue, help wanted
+
+## webinstall/webi-installers  ⭐ 3044
 [Repository](https://github.com/webinstall/webi-installers)
 
 - <a href="https://github.com/webinstall/webi-installers/issues/1166">[Installer] Add CHANGE-ME</a>  <code>#1166</code> · updated: 2026-12-14 · created: 2026-12-14  
@@ -4254,7 +4396,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/webinstall/webi-installers/issues/1165">[Installer] Add CHANGE-ME</a>  <code>#1165</code> · updated: 2026-12-14 · created: 2026-12-14  
   labels: good first issue, first-timers-only, up-for-grabs
 
-## NVIDIA/gpu-operator  ⭐ 3020
+## NVIDIA/gpu-operator  ⭐ 3023
 [Repository](https://github.com/NVIDIA/gpu-operator)
 
 - <a href="https://github.com/NVIDIA/gpu-operator/issues/3212">[gpu-op] Remove the duplicated `getRuntimeString` helper</a>  <code>#3212</code> · updated: 2026-12-21 · created: 2026-11-09  
@@ -4274,23 +4416,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/NVIDIA/gpu-operator/issues/2977">Populate observedGeneration field in CR conditions</a>  <code>#2977</code> · updated: 2026-10-27 · created: 2026-09-30  
   labels: good-first-issue, dsx-ws-0930
 
-## Pycord-Development/pycord  ⭐ 2958
+## ShayanAbbas1/dbdelve  ⭐ 2969
+[Repository](https://github.com/ShayanAbbas1/dbdelve)
+
+- <a href="https://github.com/ShayanAbbas1/dbdelve/issues/176">dbdelve is listed on The Terminal Index</a>  <code>#176</code> · updated: 2026-12-19 · created: 2026-10-29  
+  labels: documentation, good first issue
+
+## Pycord-Development/pycord  ⭐ 2957
 [Repository](https://github.com/Pycord-Development/pycord)
 
 - <a href="https://github.com/Pycord-Development/pycord/issues/3496">Some `Embed` attributes have data loss during serialisation</a>  <code>#3496</code> · updated: 2026-12-14 · created: 2026-12-03  
   labels: bug, good first issue
 
-## ShayanAbbas1/dbdelve  ⭐ 2906
-[Repository](https://github.com/ShayanAbbas1/dbdelve)
-
-- <a href="https://github.com/ShayanAbbas1/dbdelve/issues/176">dbdelve is listed on The Terminal Index</a>  <code>#176</code> · updated: 2026-12-19 · created: 2026-10-29  
-  labels: documentation, good first issue
-- <a href="https://github.com/ShayanAbbas1/dbdelve/issues/365">Linux window frame is see-through on opaque themes</a>  <code>#365</code> · updated: 2026-12-19 · created: 2026-12-07  
-  labels: good first issue, improvement, area: ui, area: platform
-- <a href="https://github.com/ShayanAbbas1/dbdelve/issues/388">Homebrew cask install fails on Homebrew &lt; 6.0.13: undefined method &#x27;run&#x27; for Homebrew::InstallSteps::DSL</a>  <code>#388</code> · updated: 2026-12-19 · created: 2026-12-13  
-  labels: bug, good first issue, area: platform
-
-## medplum/medplum  ⭐ 2883
+## medplum/medplum  ⭐ 2887
 [Repository](https://github.com/medplum/medplum)
 
 - <a href="https://github.com/medplum/medplum/issues/11468">Inviting a user with a password skips the breached password check</a>  <code>#11468</code> · updated: 2026-11-21 · created: 2026-11-18  
@@ -4302,14 +4440,12 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/medplum/medplum/issues/11110">Setup guide lists the wrong Node.js versions (says 22+, needs 22.22+ or 24.2+)</a>  <code>#11110</code> · updated: 2026-10-26 · created: 2026-10-26  
   labels: good first issue, open-to-community
 
-## cisagov/ScubaGear  ⭐ 2875
+## cisagov/ScubaGear  ⭐ 2876
 [Repository](https://github.com/cisagov/ScubaGear)
 
 - <a href="https://github.com/cisagov/ScubaGear/issues/2449">Power Platform provider has its own copy of the OpenID environment-detection logic</a>  <code>#2449</code> · updated: 2026-12-18 · created: 2026-10-02  
   labels: bug, good first issue
 - <a href="https://github.com/cisagov/ScubaGear/issues/2539">Scuba Apps: Support Dynamic Parameters - Part 11</a>  <code>#2539</code> · updated: 2026-12-16 · created: 2026-10-26  
-  labels: good first issue, enhancement
-- <a href="https://github.com/cisagov/ScubaGear/issues/2533">Microsoft Teams Provider: Support Dynamic Parameters - Part 5</a>  <code>#2533</code> · updated: 2026-12-15 · created: 2026-10-26  
   labels: good first issue, enhancement
 - <a href="https://github.com/cisagov/ScubaGear/issues/2532">SharePoint Online Provider: Support Dynamic Parameters - Part 4</a>  <code>#2532</code> · updated: 2026-12-15 · created: 2026-10-26  
   labels: good first issue, enhancement
@@ -4324,25 +4460,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/cisagov/ScubaGear/issues/2536">Power Platform Provider: Support Dynamic Parameters - Part 8</a>  <code>#2536</code> · updated: 2026-11-03 · created: 2026-10-26  
   labels: good first issue, enhancement
 
-## kcp-dev/kcp  ⭐ 2865
+## kcp-dev/kcp  ⭐ 2866
 [Repository](https://github.com/kcp-dev/kcp)
 
 - <a href="https://github.com/kcp-dev/kcp/issues/4502">TODOs</a>  <code>#4502</code> · updated: 2026-12-18 · created: 2026-10-27  
   labels: good first issue, kind/chore
 
-## Sandflow-ai/sand3d  ⭐ 2831
-[Repository](https://github.com/Sandflow-ai/sand3d)
-
-- <a href="https://github.com/Sandflow-ai/sand3d/issues/17">Docs: say that export writes only the meshes of the root&#x27;s tree</a>  <code>#17</code> · updated: 2026-11-06 · created: 2026-11-06  
-  labels: documentation, good first issue
-
-## SabakiHQ/Sabaki  ⭐ 2811
+## SabakiHQ/Sabaki  ⭐ 2812
 [Repository](https://github.com/SabakiHQ/Sabaki)
 
 - <a href="https://github.com/SabakiHQ/Sabaki/issues/1147">easier Katago integration</a>  <code>#1147</code> · updated: 2026-12-13 · created: 2026-12-12  
   labels: enhancement, good first issue
 
-## kuberay-project/kuberay  ⭐ 2803
+## kuberay-project/kuberay  ⭐ 2807
 [Repository](https://github.com/kuberay-project/kuberay)
 
 - <a href="https://github.com/kuberay-project/kuberay/issues/5614">[Bug][Test] RayClusterStatusConditions envtest asserts on unit-test global `testRayCluster`</a>  <code>#5614</code> · updated: 2026-12-10 · created: 2026-12-08  
@@ -4352,13 +4482,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kuberay-project/kuberay/issues/5356">[History Server] Set the ray version to 2.58 in history server example yaml</a>  <code>#5356</code> · updated: 2026-10-01 · created: 2026-09-30  
   labels: good-first-issue
 
-## boxlite-ai/boxlite  ⭐ 2784
+## boxlite-ai/boxlite  ⭐ 2793
 [Repository](https://github.com/boxlite-ai/boxlite)
 
 - <a href="https://github.com/boxlite-ai/boxlite/issues/2510">test(runner): synchronize memory observation assertions under race detector</a>  <code>#2510</code> · updated: 2026-12-07 · created: 2026-11-10  
   labels: Good First Issue
 
-## eclipse-iceoryx/iceoryx2  ⭐ 2775
+## eclipse-iceoryx/iceoryx2  ⭐ 2780
 [Repository](https://github.com/eclipse-iceoryx/iceoryx2)
 
 - <a href="https://github.com/eclipse-iceoryx/iceoryx2/issues/2163">Explore `posix_madvise` to preload pages into the MMU on the very first use of a sample</a>  <code>#2163</code> · updated: 2026-12-02 · created: 2026-10-29  
@@ -4368,45 +4498,93 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/eclipse-iceoryx/iceoryx2/issues/2088">&#x27;redundant explicit link target&#x27; warning in &#x27;cargo doc&#x27;</a>  <code>#2088</code> · updated: 2026-10-06 · created: 2026-10-06  
   labels: good first issue
 
-## lichess-org/mobile  ⭐ 2742
+## lichess-org/mobile  ⭐ 2748
 [Repository](https://github.com/lichess-org/mobile)
 
 - <a href="https://github.com/lichess-org/mobile/issues/3838">Puzzle streak &quot;skip this move&quot; frustrating behavior</a>  <code>#3838</code> · updated: 2026-10-30 · created: 2026-10-10  
   labels: good first issue, cat: puzzle
 
-## alefragnani/vscode-project-manager  ⭐ 2725
+## datazip-inc/olake-go  ⭐ 2742
+[Repository](https://github.com/datazip-inc/olake-go)
+
+- <a href="https://github.com/datazip-inc/olake-go/issues/1439">feat: throw error when --config and --destination both passed in check</a>  <code>#1439</code> · updated: 2026-12-25 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1436">bug: make source config validation consistent</a>  <code>#1436</code> · updated: 2026-12-01 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1432">Mask secret values in source and destination configs</a>  <code>#1432</code> · updated: 2026-12-01 · created: 2026-11-23  
+  labels: good first issue
+- <a href="https://github.com/datazip-inc/olake-go/issues/1437">bug: enhance destination side validations</a>  <code>#1437</code> · updated: 2026-12-01 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1434">feat: restrict available write modes for S3 source and destination</a>  <code>#1434</code> · updated: 2026-11-29 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1387">S3 source: Normalization defaults to off for CSV and Parquet streams</a>  <code>#1387</code> · updated: 2026-11-27 · created: 2026-11-11  
+  labels: bug, good first issue
+- <a href="https://github.com/datazip-inc/olake-go/issues/1438">feat: change sync mode passing to lowercase in cli</a>  <code>#1438</code> · updated: 2026-11-27 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1435">bug: unclear missing --config error message </a>  <code>#1435</code> · updated: 2026-11-27 · created: 2026-11-23  
+  labels: good first issue, beginner
+- <a href="https://github.com/datazip-inc/olake-go/issues/1440">bug: Failed Iceberg check leaves the Java writer running</a>  <code>#1440</code> · updated: 2026-11-24 · created: 2026-11-23  
+  labels: good first issue, beginner
+
+## alefragnani/vscode-project-manager  ⭐ 2726
 [Repository](https://github.com/alefragnani/vscode-project-manager)
 
 - <a href="https://github.com/alefragnani/vscode-project-manager/issues/1010">Add Arabic (ar) localization</a>  <code>#1010</code> · updated: 2026-12-03 · created: 2026-12-03  
   labels: enhancement, good first issue, translation
 
-## Agent-Field/agentfield  ⭐ 2723
+## Agent-Field/agentfield  ⭐ 2725
 [Repository](https://github.com/Agent-Field/agentfield)
 
+- <a href="https://github.com/Agent-Field/agentfield/issues/1228">[Python SDK] Add direct unit tests for decorator_metadata.py</a>  <code>#1228</code> · updated: 2026-12-22 · created: 2026-11-22  
+  labels: good first issue, help wanted
 - <a href="https://github.com/Agent-Field/agentfield/issues/1226">[Docs] CONTRIBUTING and DEVELOPMENT point contributors at the end-user installer instead of the dev setup script</a>  <code>#1226</code> · updated: 2026-12-17 · created: 2026-11-22  
   labels: good first issue, help wanted, autopilot
-- <a href="https://github.com/Agent-Field/agentfield/issues/1228">[Python SDK] Add direct unit tests for decorator_metadata.py</a>  <code>#1228</code> · updated: 2026-12-07 · created: 2026-11-22  
-  labels: good first issue, help wanted
 - <a href="https://github.com/Agent-Field/agentfield/issues/1229">[Docs] Make the Go, TypeScript and Python SDK READMEs share one section order</a>  <code>#1229</code> · updated: 2026-11-30 · created: 2026-11-22  
   labels: good first issue, help wanted
 
-## nvaccess/nvda  ⭐ 2716
+## erkamyaman/sleepytoken  ⭐ 2719
+[Repository](https://github.com/erkamyaman/sleepytoken)
+
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/9">Check the Droid, Amp, Goose and Crush commands</a>  <code>#9</code> · updated: 2026-12-19 · created: 2026-12-08  
+  labels: help wanted, good first issue, agent support
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/8">Check the OpenCode, Qwen Code and Aider commands</a>  <code>#8</code> · updated: 2026-12-19 · created: 2026-12-08  
+  labels: help wanted, good first issue, agent support
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/5">Check the Grok CLI headless command</a>  <code>#5</code> · updated: 2026-12-19 · created: 2026-12-08  
+  labels: help wanted, good first issue, agent support
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/16">Re-record the README gif for 1.0.0</a>  <code>#16</code> · updated: 2026-12-08 · created: 2026-12-08  
+  labels: documentation, help wanted, good first issue
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/6">Check the Cursor Agent headless command</a>  <code>#6</code> · updated: 2026-12-08 · created: 2026-12-08  
+  labels: help wanted, good first issue, agent support
+- <a href="https://github.com/erkamyaman/sleepytoken/issues/10">Collect the real usage-limit message of every agent</a>  <code>#10</code> · updated: 2026-12-08 · created: 2026-12-08  
+  labels: help wanted, good first issue, agent support
+
+## nvaccess/nvda  ⭐ 2718
 [Repository](https://github.com/nvaccess/nvda)
 
 - <a href="https://github.com/nvaccess/nvda/issues/21022">Braille Viewer draws two braille patterns wrongly (U+28CC, U+2873) because of glyph errors in FreeMono-FixedBraille.ttf</a>  <code>#21022</code> · updated: 2026-10-20 · created: 2026-10-17  
   labels: p4, audience/a11y-tester, good first issue, triaged
 
-## ueberdosis/hocuspocus  ⭐ 2703
+## ueberdosis/hocuspocus  ⭐ 2708
 [Repository](https://github.com/ueberdosis/hocuspocus)
 
-- <a href="https://github.com/ueberdosis/hocuspocus/issues/1267">Local awareness is lost after bfcache restore</a>  <code>#1267</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue, complexity: easy, impact: low
 - <a href="https://github.com/ueberdosis/hocuspocus/issues/1181">A load that fails runs no unload hooks, and a failed afterLoadDocument leaves its Document undestroyed</a>  <code>#1181</code> · updated: 2026-12-04 · created: 2026-10-08  
   labels: good first issue, complexity: easy, impact: low
 - <a href="https://github.com/ueberdosis/hocuspocus/issues/1234">Provider ignores a refused update on a read-only connection</a>  <code>#1234</code> · updated: 2026-12-02 · created: 2026-12-02  
   labels: bug, good first issue, complexity: medium, impact: medium
 
-## kubearmor/KubeArmor  ⭐ 2662
+## morluto/awesome-reverse-engineering  ⭐ 2694
+[Repository](https://github.com/morluto/awesome-reverse-engineering)
+
+- <a href="https://github.com/morluto/awesome-reverse-engineering/issues/6">Research: reverse-engineering resource candidates and phased curation plan</a>  <code>#6</code> · updated: 2026-12-12 · created: 2026-10-13  
+  labels: documentation, enhancement, help wanted, good first issue
+
+## jo-duchan/tapflow  ⭐ 2665
+[Repository](https://github.com/jo-duchan/tapflow)
+
+- <a href="https://github.com/jo-duchan/tapflow/issues/979">Accessibility gaps found while writing component specs</a>  <code>#979</code> · updated: 2026-12-24 · created: 2026-10-17  
+  labels: good first issue, phase-4
+
+## kubearmor/KubeArmor  ⭐ 2664
 [Repository](https://github.com/kubearmor/KubeArmor)
 
 - <a href="https://github.com/kubearmor/KubeArmor/issues/2983">Document the Elasticsearch Adapter Configuration</a>  <code>#2983</code> · updated: 2026-11-21 · created: 2026-10-29  
@@ -4432,41 +4610,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/kubearmor/KubeArmor/issues/2961">Document DNS Query Matching</a>  <code>#2961</code> · updated: 2026-10-28 · created: 2026-10-28  
   labels: documentation, good first issue
 
-## morluto/awesome-reverse-engineering  ⭐ 2654
-[Repository](https://github.com/morluto/awesome-reverse-engineering)
-
-- <a href="https://github.com/morluto/awesome-reverse-engineering/issues/6">Research: reverse-engineering resource candidates and phased curation plan</a>  <code>#6</code> · updated: 2026-12-12 · created: 2026-10-13  
-  labels: documentation, enhancement, help wanted, good first issue
-
-## datazip-inc/olake-go  ⭐ 2646
-[Repository](https://github.com/datazip-inc/olake-go)
-
-- <a href="https://github.com/datazip-inc/olake-go/issues/1436">bug: make source config validation consistent</a>  <code>#1436</code> · updated: 2026-12-01 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1432">Mask secret values in source and destination configs</a>  <code>#1432</code> · updated: 2026-12-01 · created: 2026-11-23  
-  labels: good first issue
-- <a href="https://github.com/datazip-inc/olake-go/issues/1437">bug: enhance destination side validations</a>  <code>#1437</code> · updated: 2026-12-01 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1434">feat: restrict available write modes for S3 source and destination</a>  <code>#1434</code> · updated: 2026-11-29 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1387">S3 source: Normalization defaults to off for CSV and Parquet streams</a>  <code>#1387</code> · updated: 2026-11-27 · created: 2026-11-11  
-  labels: bug, good first issue
-- <a href="https://github.com/datazip-inc/olake-go/issues/1438">feat: change sync mode passing to lowercase in cli</a>  <code>#1438</code> · updated: 2026-11-27 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1435">bug: unclear missing --config error message </a>  <code>#1435</code> · updated: 2026-11-27 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1440">bug: Failed Iceberg check leaves the Java writer running</a>  <code>#1440</code> · updated: 2026-11-24 · created: 2026-11-23  
-  labels: good first issue, beginner
-- <a href="https://github.com/datazip-inc/olake-go/issues/1439">feat: throw error when --config and --destination both passed in check</a>  <code>#1439</code> · updated: 2026-11-24 · created: 2026-11-23  
-  labels: good first issue, beginner
-
-## nunit/nunit  ⭐ 2634
-[Repository](https://github.com/nunit/nunit)
-
-- <a href="https://github.com/nunit/nunit/issues/5435">Expose partition number to tests</a>  <code>#5435</code> · updated: 2026-12-20 · created: 2026-09-26  
-  labels: is:enhancement, good first issue, help wanted, hacktoberfest
-
-## redhat-et/ripwire  ⭐ 2633
+## redhat-et/ripwire  ⭐ 2641
 [Repository](https://github.com/redhat-et/ripwire)
 
 - <a href="https://github.com/redhat-et/ripwire/issues/873">Good first issue (one language per PR): teach the `tangle` steering-locals walk one more language — Kotlin, Swift, Dart, Lua, GDScript, PHP, Ruby, Bash</a>  <code>#873</code> · updated: 2026-12-22 · created: 2026-11-29  
@@ -4498,39 +4642,27 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/redhat-et/ripwire/issues/763">Good first issue: run ripwire on your own repository and report what it gets wrong for your language</a>  <code>#763</code> · updated: 2026-11-26 · created: 2026-11-26  
   labels: good first issue, help wanted
 
-## study8677/awesome-architecture  ⭐ 2633
+## study8677/awesome-architecture  ⭐ 2641
 [Repository](https://github.com/study8677/awesome-architecture)
 
-- <a href="https://github.com/study8677/awesome-architecture/issues/113">Move keyboard focus to the selected heading after a reader TOC jump</a>  <code>#113</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/study8677/awesome-architecture/issues/155">Exclude fenced component examples from bilingual parity counts</a>  <code>#155</code> · updated: 2026-12-22 · created: 2026-12-22  
   labels: good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/112">Keep mobile reader navigation usable when article loading fails</a>  <code>#112</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/111">Prevent stale diagram-copy failures from overriding newer results</a>  <code>#111</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/109">Resynchronize Chapter 10 diagram bindings after the timeout exercise</a>  <code>#109</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/105">Announce changing catalog search result counts</a>  <code>#105</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/98">Check template catalog registration alongside bilingual file parity</a>  <code>#98</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/96">Detect out-of-range quiz answer indexes during documentation checks</a>  <code>#96</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
-- <a href="https://github.com/study8677/awesome-architecture/issues/91">Keep search results open when a result is opened in another tab</a>  <code>#91</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue
 
-## CrossGL/crosstl  ⭐ 2628
-[Repository](https://github.com/CrossGL/crosstl)
-
-- <a href="https://github.com/CrossGL/crosstl/issues/2444">Untyped shader-scope let prints None or void as its type on Metal, HLSL and WGSL</a>  <code>#2444</code> · updated: 2026-12-02 · created: 2026-10-20  
-  labels: bug, good first issue, backend:hlsl, backend:spirv, area:codegen, backend:wgsl, direction:output
-- <a href="https://github.com/CrossGL/crosstl/issues/4730">SPIR-V import drops the result of OpSubgroupAllKHR, OpSubgroupAnyKHR and OpSubgroupAllEqualKHR</a>  <code>#4730</code> · updated: 2026-11-20 · created: 2026-11-20  
-  labels: bug, good first issue, backend:spirv, direction:input
-- <a href="https://github.com/CrossGL/crosstl/issues/4598">CUDA and HIP output convert vec2 to f16vec2 with __float2half2_rn, which takes a scalar</a>  <code>#4598</code> · updated: 2026-11-14 · created: 2026-11-14  
-  labels: bug, good first issue, area:codegen, backend:cuda, backend:hip, direction:output
-
-## Nano-Collective/nanocoder  ⭐ 2615
+## Nano-Collective/nanocoder  ⭐ 2620
 [Repository](https://github.com/Nano-Collective/nanocoder)
 
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2430">[Bug] /export ignores --json after the filename and writes markdown</a>  <code>#2430</code> · updated: 2026-12-24 · created: 2026-11-26  
+  labels: bug, good first issue, area:cli
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2498">[Bug] The directory trust prompt says the folder was added even when the preferences file could not be saved</a>  <code>#2498</code> · updated: 2026-12-24 · created: 2026-12-01  
+  labels: bug, good first issue, area:cli
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2497">[Bug] Built-in subagents (explore, verify-*) disappear when the install path contains the text &quot;source&quot;</a>  <code>#2497</code> · updated: 2026-12-24 · created: 2026-12-01  
+  labels: bug, good first issue, area:agent
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2515">[Bug] LSP client stop() can wait 30 seconds for a server that does not answer shutdown, but the app only waits 5 seconds</a>  <code>#2515</code> · updated: 2026-12-24 · created: 2026-12-01  
+  labels: bug, good first issue, area:lsp
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2200">[Bug] A slash command handler that throws rejects out of the dispatcher and ends the app</a>  <code>#2200</code> · updated: 2026-12-24 · created: 2026-11-14  
+  labels: bug, good first issue, area:tui, area:cli
+- <a href="https://github.com/Nano-Collective/nanocoder/issues/2766">[Feature] Make the status bar context display configurable: percentage, token count, or both</a>  <code>#2766</code> · updated: 2026-12-22 · created: 2026-12-11  
+  labels: enhancement, good first issue, area:tui
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2700">[Bug] redactSecrets masks ordinary text because an environment variable NAME contains &quot;KEY&quot;</a>  <code>#2700</code> · updated: 2026-12-21 · created: 2026-12-09  
   labels: bug, good first issue, area:ci, area:cli
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2819">[Bug] Swarm says &quot;Run swarm from the repository root&quot; on Windows when the folder is spelled in another case or with an 8.3 short name</a>  <code>#2819</code> · updated: 2026-12-21 · created: 2026-12-16  
@@ -4553,8 +4685,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, area:tui
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/1775">[Bug] `clipboardy` (and its `execa`/`semver` chain) is loaded at startup only for a copy button in the model database view</a>  <code>#1775</code> · updated: 2026-12-12 · created: 2026-10-15  
   labels: bug, good first issue, performance, area:tui
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2766">[Feature] Make the status bar context display configurable: percentage, token count, or both</a>  <code>#2766</code> · updated: 2026-12-11 · created: 2026-12-11  
-  labels: enhancement, good first issue, area:tui
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2684">[Bug] validateRestorePath creates directories as a side effect, including outside the workspace</a>  <code>#2684</code> · updated: 2026-12-10 · created: 2026-12-09  
   labels: bug, good first issue, help wanted, security, area:agent
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2712">[Enhancement] Register Nanocoder in the ACP Registry and document JetBrains, Neovim and Emacs setup</a>  <code>#2712</code> · updated: 2026-12-10 · created: 2026-12-09  
@@ -4589,26 +4719,16 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: bug, good first issue, security, area:tools
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2189">[Bug] diff_edit splits the SEARCH block inside a long line of &quot;=&quot; characters</a>  <code>#2189</code> · updated: 2026-12-04 · created: 2026-11-14  
   labels: bug, good first issue, area:tools
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2515">[Bug] LSP client stop() can wait 30 seconds for a server that does not answer shutdown, but the app only waits 5 seconds</a>  <code>#2515</code> · updated: 2026-12-02 · created: 2026-12-01  
-  labels: bug, good first issue, area:lsp
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2495">[Bug] A bundle subscription to `command:&lt;name&gt;` runs a same-named flat command before the bundle&#x27;s own command</a>  <code>#2495</code> · updated: 2026-12-01 · created: 2026-12-01  
-  labels: bug, good first issue, area:agent
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2498">[Bug] The directory trust prompt says the folder was added even when the preferences file could not be saved</a>  <code>#2498</code> · updated: 2026-12-01 · created: 2026-12-01  
-  labels: bug, good first issue, area:cli
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2497">[Bug] Built-in subagents (explore, verify-*) disappear when the install path contains the text &quot;source&quot;</a>  <code>#2497</code> · updated: 2026-12-01 · created: 2026-12-01  
   labels: bug, good first issue, area:agent
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2503">[Bug] /clear leaves the session name and the cumulative cost history in place</a>  <code>#2503</code> · updated: 2026-12-01 · created: 2026-12-01  
   labels: bug, good first issue, area:tui
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2448">[Bug] git_status and git_add lose line counts for file names with spaces or non-ASCII characters</a>  <code>#2448</code> · updated: 2026-11-29 · created: 2026-11-27  
   labels: bug, good first issue, area:tools
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2430">[Bug] /export ignores --json after the filename and writes markdown</a>  <code>#2430</code> · updated: 2026-11-26 · created: 2026-11-26  
-  labels: bug, good first issue, area:cli
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2198">[Bug] A preferences file that fails to parse is wiped on the next setting change, including trustedDirectories</a>  <code>#2198</code> · updated: 2026-11-19 · created: 2026-11-14  
   labels: bug, good first issue, area:cli
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/2193">[Bug] File watcher swallows the first chokidar error and the second one crashes the daemon</a>  <code>#2193</code> · updated: 2026-11-19 · created: 2026-11-14  
   labels: bug, good first issue, area:cli
-- <a href="https://github.com/Nano-Collective/nanocoder/issues/2200">[Bug] A slash command handler that throws rejects out of the dispatcher and ends the app</a>  <code>#2200</code> · updated: 2026-11-14 · created: 2026-11-14  
-  labels: bug, good first issue, area:tui, area:cli
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/1936">[Bug] Files whose names start with &quot;..&quot; (for example &quot;..env&quot;) are treated as outside the workspace</a>  <code>#1936</code> · updated: 2026-11-03 · created: 2026-11-02  
   labels: bug, good first issue
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/1828">[Feature] Stop publishing .d.ts and .d.ts.map files for the CLI package (1,166 files, 1.2 MB)</a>  <code>#1828</code> · updated: 2026-10-18 · created: 2026-10-18  
@@ -4624,75 +4744,65 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Nano-Collective/nanocoder/issues/1594">[Feature] Show the saved memory&#x27;s short ID in /remember confirmation</a>  <code>#1594</code> · updated: 2026-10-07 · created: 2026-10-06  
   labels: enhancement, good first issue, area:cli, area:agent
 
+## CrossGL/crosstl  ⭐ 2617
+[Repository](https://github.com/CrossGL/crosstl)
+
+- <a href="https://github.com/CrossGL/crosstl/issues/4200">HIP output keeps `Box&lt;float&gt;` as a buffer element type</a>  <code>#4200</code> · updated: 2026-12-24 · created: 2026-11-08  
+  labels: bug, good first issue, area:codegen, backend:hip, direction:output, priority:medium, effort:small
+- <a href="https://github.com/CrossGL/crosstl/issues/4270">WGSL output keeps T in a vecN&lt;T&gt; member of a specialized generic struct</a>  <code>#4270</code> · updated: 2026-12-24 · created: 2026-11-10  
+  labels: bug, good first issue, area:codegen, backend:wgsl, direction:output, priority:medium, effort:small
+- <a href="https://github.com/CrossGL/crosstl/issues/4598">CUDA and HIP output convert vec2 to f16vec2 with __float2half2_rn, which takes a scalar</a>  <code>#4598</code> · updated: 2026-12-22 · created: 2026-11-14  
+  labels: bug, good first issue, area:codegen, backend:cuda, backend:hip, direction:output, priority:medium, effort:small
+
+## perses/perses  ⭐ 2608
+[Repository](https://github.com/perses/perses)
+
+- <a href="https://github.com/perses/perses/issues/4847">Table: Hovering a single-column cell collapses the row and blocks adjacent interactions</a>  <code>#4847</code> · updated: 2026-12-10 · created: 2026-12-10  
+  labels: good first issue, ui
+
 ## git-cola/git-cola  ⭐ 2598
 [Repository](https://github.com/git-cola/git-cola)
 
 - <a href="https://github.com/git-cola/git-cola/issues/1661">staged file list highlights diff header using word-diff feature</a>  <code>#1661</code> · updated: 2026-12-05 · created: 2026-11-30  
   labels: help wanted, usability, good first issue
 
-## perses/perses  ⭐ 2598
-[Repository](https://github.com/perses/perses)
-
-- <a href="https://github.com/perses/perses/issues/4847">Table: Hovering a single-column cell collapses the row and blocks adjacent interactions</a>  <code>#4847</code> · updated: 2026-12-10 · created: 2026-12-10  
-  labels: good first issue, ui
-
-## jo-duchan/tapflow  ⭐ 2597
-[Repository](https://github.com/jo-duchan/tapflow)
-
-- <a href="https://github.com/jo-duchan/tapflow/issues/979">Accessibility gaps found while writing component specs</a>  <code>#979</code> · updated: 2026-12-19 · created: 2026-10-17  
-  labels: good first issue, phase-4
-
-## graphistry/pygraphistry  ⭐ 2590
+## graphistry/pygraphistry  ⭐ 2593
 [Repository](https://github.com/graphistry/pygraphistry)
 
-- <a href="https://github.com/graphistry/pygraphistry/issues/2534">Migrate legacy print() calls in graphistry/ to logging and retire T201 ignores</a>  <code>#2534</code> · updated: 2026-12-15 · created: 2026-12-06  
-  labels: help wanted, good-first-issue, ai-friendly
-- <a href="https://github.com/graphistry/pygraphistry/issues/2468">GFQL Cypher: integer-valued function over OPTIONAL MATCH returns float on pandas (size(keys(e)) -&gt; 3.0)</a>  <code>#2468</code> · updated: 2026-12-07 · created: 2026-11-30  
-  labels: bug, help wanted, p3, good-first-issue, gfql, ai-friendly
-- <a href="https://github.com/graphistry/pygraphistry/issues/2528">CI/lint: guard against broken logger format args and new bare print() in library code</a>  <code>#2528</code> · updated: 2026-12-06 · created: 2026-12-05  
-  labels: help wanted, good-first-issue, ai-friendly
-- <a href="https://github.com/graphistry/pygraphistry/issues/2524">Deprecate and drop Python 3.8 support</a>  <code>#2524</code> · updated: 2026-12-06 · created: 2026-12-05  
-  labels: help wanted, good-first-issue, ai-friendly
-- <a href="https://github.com/graphistry/pygraphistry/issues/2527">GFQL: audit and replace runtime assert statements in compute paths (stripped under python -O)</a>  <code>#2527</code> · updated: 2026-12-05 · created: 2026-12-05  
-  labels: help wanted, good-first-issue, ai-friendly
-- <a href="https://github.com/graphistry/pygraphistry/issues/2473">GFQL Polars: cross-numeric literal IN (float_col IN [1], int_col IN [1.0]) is not lowered natively</a>  <code>#2473</code> · updated: 2026-12-01 · created: 2026-11-30  
-  labels: help wanted, p3, good-first-issue, gfql, ai-friendly
+- <a href="https://github.com/graphistry/pygraphistry/issues/2468">GFQL Cypher: integer-valued function over OPTIONAL MATCH returns float on pandas (size(keys(e)) -&gt; 3.0)</a>  <code>#2468</code> · updated: 2026-12-25 · created: 2026-11-30  
+  labels: bug, help wanted, p3, gfql, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2473">GFQL Polars: cross-numeric literal IN (float_col IN [1], int_col IN [1.0]) is not lowered natively</a>  <code>#2473</code> · updated: 2026-12-25 · created: 2026-11-30  
+  labels: help wanted, p3, gfql, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2524">Deprecate and drop Python 3.8 support</a>  <code>#2524</code> · updated: 2026-12-25 · created: 2026-12-05  
+  labels: help wanted, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2527">GFQL: audit and replace runtime assert statements in compute paths (stripped under python -O)</a>  <code>#2527</code> · updated: 2026-12-25 · created: 2026-12-05  
+  labels: help wanted, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2528">CI/lint: guard against broken logger format args and new bare print() in library code</a>  <code>#2528</code> · updated: 2026-12-25 · created: 2026-12-05  
+  labels: help wanted, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2989">bug(gfql): engine=&quot;polars&quot; point lookups return NaN where the general path returns null</a>  <code>#2989</code> · updated: 2026-12-25 · created: 2026-12-24  
+  labels: bug, help wanted, ai-friendly, good first issue
+- <a href="https://github.com/graphistry/pygraphistry/issues/2990">test(gfql): routes_off([&quot;cypher-fast&quot;]) leaves the lazy two-hop and converging routes on</a>  <code>#2990</code> · updated: 2026-12-25 · created: 2026-12-24  
+  labels: bug, help wanted, ai-friendly, good first issue
 
-## wasmCloud/wasmCloud  ⭐ 2522
+## oras-project/oras  ⭐ 2541
+[Repository](https://github.com/oras-project/oras)
+
+- <a href="https://github.com/oras-project/oras/issues/2711">Stale comment in oras restore says rules targets are on one registry</a>  <code>#2711</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue
+
+## wasmCloud/wasmCloud  ⭐ 2523
 [Repository](https://github.com/wasmCloud/wasmCloud)
 
 - <a href="https://github.com/wasmCloud/wasmCloud/issues/5870">test(operator): cover workload placement request construction</a>  <code>#5870</code> · updated: 2026-12-08 · created: 2026-11-03  
   labels: good first issue, help wanted, go
 
-## Overload-Technologies/Overload  ⭐ 2518
-[Repository](https://github.com/Overload-Technologies/Overload)
-
-- <a href="https://github.com/Overload-Technologies/Overload/issues/858">Default editor layout broken when launching OvEditor with a project path argument</a>  <code>#858</code> · updated: 2026-10-06 · created: 2026-09-24  
-  labels: Good First Issue
-
-## duobaseio/forui  ⭐ 2494
+## duobaseio/forui  ⭐ 2499
 [Repository](https://github.com/duobaseio/forui)
 
 - <a href="https://github.com/duobaseio/forui/issues/1247">FFocusedOutline always paints a RoundedSuperellipseBorder; allow the shape to be configured</a>  <code>#1247</code> · updated: 2026-11-25 · created: 2026-11-19  
   labels: duration: small, type: ehancement, Good First Issue
 
-## erkamyaman/sleepytoken  ⭐ 2493
-[Repository](https://github.com/erkamyaman/sleepytoken)
-
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/9">Check the Droid, Amp, Goose and Crush commands</a>  <code>#9</code> · updated: 2026-12-19 · created: 2026-12-08  
-  labels: help wanted, good first issue, agent support
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/8">Check the OpenCode, Qwen Code and Aider commands</a>  <code>#8</code> · updated: 2026-12-19 · created: 2026-12-08  
-  labels: help wanted, good first issue, agent support
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/5">Check the Grok CLI headless command</a>  <code>#5</code> · updated: 2026-12-19 · created: 2026-12-08  
-  labels: help wanted, good first issue, agent support
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/16">Re-record the README gif for 1.0.0</a>  <code>#16</code> · updated: 2026-12-08 · created: 2026-12-08  
-  labels: documentation, help wanted, good first issue
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/6">Check the Cursor Agent headless command</a>  <code>#6</code> · updated: 2026-12-08 · created: 2026-12-08  
-  labels: help wanted, good first issue, agent support
-- <a href="https://github.com/erkamyaman/sleepytoken/issues/10">Collect the real usage-limit message of every agent</a>  <code>#10</code> · updated: 2026-12-08 · created: 2026-12-08  
-  labels: help wanted, good first issue, agent support
-
-## converge-ai-labs/agent-foundation  ⭐ 2489
+## converge-ai-labs/agent-foundation  ⭐ 2497
 [Repository](https://github.com/converge-ai-labs/agent-foundation)
 
 - <a href="https://github.com/converge-ai-labs/agent-foundation/issues/2031">[Proposal]: Expand UI localization — additional languages and RTL support</a>  <code>#2031</code> · updated: 2026-12-01 · created: 2026-12-01  
@@ -4700,7 +4810,35 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/converge-ai-labs/agent-foundation/issues/1646">[Proposal]: Help improve the App plugin starter and examples</a>  <code>#1646</code> · updated: 2026-11-17 · created: 2026-11-17  
   labels: enhancement, good first issue
 
-## UZDoom/UZDoom  ⭐ 2475
+## Django-CRM/Django-CRM  ⭐ 2492
+[Repository](https://github.com/Django-CRM/Django-CRM)
+
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1074">Add tests for the task board API helpers</a>  <code>#1074</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1070">Use one spelling of &quot;organization&quot; in the web app</a>  <code>#1070</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1075">Add tests for the profile page&#x27;s data</a>  <code>#1075</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1069">Say &quot;1 person&quot;, not &quot;1 people&quot;, in web page headings</a>  <code>#1069</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1068">Give each web page its own browser tab title</a>  <code>#1068</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1079">Write a user guide page for Team</a>  <code>#1079</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1078">Write a user guide page for Estimates and recurring invoices</a>  <code>#1078</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1077">Remove the unused User model from the mobile app</a>  <code>#1077</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, area: mobile, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1076">Add mobile tests for the personal data removal message</a>  <code>#1076</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, area: mobile, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1073">Log an incoming or past call in the mobile app</a>  <code>#1073</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: M, area: mobile, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1072">Show a custom field&#x27;s error beside the field in the mobile app</a>  <code>#1072</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: M, area: mobile, good first issue
+- <a href="https://github.com/Django-CRM/Django-CRM/issues/1071">Make the &quot;See All&quot; links on the mobile home screen easier to tap</a>  <code>#1071</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: size: S, area: mobile, good first issue
+
+## UZDoom/UZDoom  ⭐ 2482
 [Repository](https://github.com/UZDoom/UZDoom)
 
 - <a href="https://github.com/UZDoom/UZDoom/issues/2089">add GAPSQUEEZE compflag to maps that need it</a>  <code>#2089</code> · updated: 2026-12-05 · created: 2026-12-05  
@@ -4714,17 +4852,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/aws/amazon-vpc-cni-k8s/issues/3914">Add upgrade and rollback traffic tests for pods on primary and secondary ENIs</a>  <code>#3914</code> · updated: 2026-11-04 · created: 2026-10-07  
   labels: good first issue, testing
 
-## jfecher/ante  ⭐ 2393
-[Repository](https://github.com/jfecher/ante)
+## spin311/epic-free-games-claim  ⭐ 2451
+[Repository](https://github.com/spin311/epic-free-games-claim)
 
-- <a href="https://github.com/jfecher/ante/issues/299">`Std.Stream` functions should not return functions</a>  <code>#299</code> · updated: 2026-12-18 · created: 2026-12-05  
-  labels: good first issue, library feature
-- <a href="https://github.com/jfecher/ante/issues/310">Make return type errors more precise</a>  <code>#310</code> · updated: 2026-12-07 · created: 2026-12-05  
-  labels: good first issue, error reporting
-- <a href="https://github.com/jfecher/ante/issues/274">Help document the stdlib</a>  <code>#274</code> · updated: 2026-10-18 · created: 2026-10-18  
-  labels: good first issue, library feature
+- <a href="https://github.com/spin311/epic-free-games-claim/issues/142">Help translate Free Game Claimer: Russian, German, Japanese, Turkish and more</a>  <code>#142</code> · updated: 2026-12-24 · created: 2026-12-13  
+  labels: help wanted, good first issue
+- <a href="https://github.com/spin311/epic-free-games-claim/issues/150">Native speakers wanted: check the Spanish, French, Portuguese, Vietnamese, Chinese, Polish and Italian text</a>  <code>#150</code> · updated: 2026-12-24 · created: 2026-12-13  
+  labels: help wanted, good first issue
 
-## Get-Concord-AI/concord-mcp  ⭐ 2346
+## sgl-project/sglang-omni  ⭐ 2445
+[Repository](https://github.com/sgl-project/sglang-omni)
+
+- <a href="https://github.com/sgl-project/sglang-omni/issues/2839">[Roadmap] Cookbook Refactor Roadmap</a>  <code>#2839</code> · updated: 2026-12-22 · created: 2026-10-15  
+  labels: good first issue
+- <a href="https://github.com/sgl-project/sglang-omni/issues/3644">[Voxt] Voxt Feedback</a>  <code>#3644</code> · updated: 2026-11-13 · created: 2026-11-07  
+  labels: enhancement, good first issue
+
+## Get-Concord-AI/concord-mcp  ⭐ 2411
 [Repository](https://github.com/Get-Concord-AI/concord-mcp)
 
 - <a href="https://github.com/Get-Concord-AI/concord-mcp/issues/349">Add Warp Agent support</a>  <code>#349</code> · updated: 2026-12-16 · created: 2026-11-11  
@@ -4736,30 +4880,34 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Get-Concord-AI/concord-mcp/issues/351">Add OpenHands support</a>  <code>#351</code> · updated: 2026-11-21 · created: 2026-11-11  
   labels: enhancement, good first issue
 
-## sgl-project/sglang-omni  ⭐ 2339
-[Repository](https://github.com/sgl-project/sglang-omni)
+## stacklok/toolhive  ⭐ 2410
+[Repository](https://github.com/stacklok/toolhive)
 
-- <a href="https://github.com/sgl-project/sglang-omni/issues/2839">[Roadmap] Cookbook Refactor Roadmap</a>  <code>#2839</code> · updated: 2026-12-22 · created: 2026-10-15  
-  labels: good first issue
-- <a href="https://github.com/sgl-project/sglang-omni/issues/3644">[Voxt] Voxt Feedback</a>  <code>#3644</code> · updated: 2026-11-13 · created: 2026-11-07  
-  labels: enhancement, good first issue
+- <a href="https://github.com/stacklok/toolhive/issues/7507">thv search and registry list can emit invalid UTF-8 in descriptions</a>  <code>#7507</code> · updated: 2026-12-23 · created: 2026-12-04  
+  labels: bug, good-first-issue, p2, registry, cli, size/XS
 
-## spin311/epic-free-games-claim  ⭐ 2337
-[Repository](https://github.com/spin311/epic-free-games-claim)
+## jfecher/ante  ⭐ 2397
+[Repository](https://github.com/jfecher/ante)
 
-- <a href="https://github.com/spin311/epic-free-games-claim/issues/150">Native speakers wanted: check the Spanish, French, Portuguese, Vietnamese, Chinese, Polish and Italian text</a>  <code>#150</code> · updated: 2026-12-21 · created: 2026-12-13  
-  labels: help wanted, good first issue
+- <a href="https://github.com/jfecher/ante/issues/299">`Std.Stream` functions should not return functions</a>  <code>#299</code> · updated: 2026-12-18 · created: 2026-12-05  
+  labels: good first issue, library feature
+- <a href="https://github.com/jfecher/ante/issues/310">Make return type errors more precise</a>  <code>#310</code> · updated: 2026-12-07 · created: 2026-12-05  
+  labels: good first issue, error reporting
+- <a href="https://github.com/jfecher/ante/issues/274">Help document the stdlib</a>  <code>#274</code> · updated: 2026-10-18 · created: 2026-10-18  
+  labels: good first issue, library feature
 
-## LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator  ⭐ 2323
-[Repository](https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator)
+## kubeflow/trainer  ⭐ 2316
+[Repository](https://github.com/kubeflow/trainer)
 
-- <a href="https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator/issues/607">Document custom animation frames more clearly</a>  <code>#607</code> · updated: 2026-11-11 · created: 2026-11-10  
-  labels: help wanted, documentation, Good First Issue
+- <a href="https://github.com/kubeflow/trainer/issues/4579">Remove configurable controller health probe endpoint names</a>  <code>#4579</code> · updated: 2026-12-24 · created: 2026-12-03  
+  labels: good first issue, kind/cleanup, area/controller, area/deployment, priority/backlog
+- <a href="https://github.com/kubeflow/trainer/issues/4347">Auto-merge Dependabot PRs when CI passes</a>  <code>#4347</code> · updated: 2026-12-03 · created: 2026-10-28  
+  labels: help wanted, good first issue, kind/feature, area/ci
 
 ## apache/mahout  ⭐ 2312
 [Repository](https://github.com/apache/mahout)
 
-- <a href="https://github.com/apache/mahout/issues/1511">[Feature][Qumat] Add S, S-dagger, T-dagger, CZ, Phase Gates to QuMat</a>  <code>#1511</code> · updated: 2026-12-06 · created: 2026-10-13  
+- <a href="https://github.com/apache/mahout/issues/1511">[Feature][Qumat] Add S, S-dagger, T-dagger, CZ, Phase Gates to QuMat</a>  <code>#1511</code> · updated: 2026-12-24 · created: 2026-10-13  
   labels: enhancement, docs, qumat, good-first-issue
 - <a href="https://github.com/apache/mahout/issues/1506">[Bug] Unknown backend_name leaks ModuleNotFoundError instead of a clear ValueError</a>  <code>#1506</code> · updated: 2026-10-27 · created: 2026-10-13  
   labels: bug, enhancement, qumat, good-first-issue
@@ -4768,61 +4916,47 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/apache/mahout/issues/1510">[Bug] create_empty_circuit() without num_qubits behaves differently per backend</a>  <code>#1510</code> · updated: 2026-10-15 · created: 2026-10-13  
   labels: bug, enhancement, docs, qumat, good-first-issue
 
-## kubeflow/trainer  ⭐ 2312
-[Repository](https://github.com/kubeflow/trainer)
-
-- <a href="https://github.com/kubeflow/trainer/issues/4579">Remove configurable controller health probe endpoint names</a>  <code>#4579</code> · updated: 2026-12-07 · created: 2026-12-03  
-  labels: good first issue, kind/cleanup, area/controller, area/deployment, priority/backlog
-- <a href="https://github.com/kubeflow/trainer/issues/4347">Auto-merge Dependabot PRs when CI passes</a>  <code>#4347</code> · updated: 2026-12-03 · created: 2026-10-28  
-  labels: help wanted, good first issue, kind/feature, area/ci
-
-## claimed-framework/claimed  ⭐ 2302
-[Repository](https://github.com/claimed-framework/claimed)
-
-- <a href="https://github.com/claimed-framework/claimed/issues/352">[good first issue] Add tests for operator_utils.explode_connection_string</a>  <code>#352</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/claimed-framework/claimed/issues/351">[good first issue] Add --help text to c3_create_containerless_operator</a>  <code>#351</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/claimed-framework/claimed/issues/335">[good first issue] Add type hints to mlx/s3_kv_store.py and mlx/cos_backend.py</a>  <code>#335</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/claimed-framework/claimed/issues/334">[good first issue] Add unit tests for jobcoordinator database operations</a>  <code>#334</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/claimed-framework/claimed/issues/333">[good first issue] Improve regex patterns in parser.py for environment variable detection</a>  <code>#333</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
-- <a href="https://github.com/claimed-framework/claimed/issues/332">[good first issue] Add type hints to parser.py</a>  <code>#332</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
-
-## llvm/circt  ⭐ 2297
+## llvm/circt  ⭐ 2300
 [Repository](https://github.com/llvm/circt)
 
 - <a href="https://github.com/llvm/circt/issues/11568">[FIRRTL] SpecializeOption drops instance layers: &quot;&#x27;firrtl.instance&#x27; op layers must be [@A], but got []&quot;</a>  <code>#11568</code> · updated: 2026-12-12 · created: 2026-11-13  
   labels: bug, good first issue, FIRRTL
 
-## tramhao/termusic  ⭐ 2272
+## tramhao/termusic  ⭐ 2276
 [Repository](https://github.com/tramhao/termusic)
 
-- <a href="https://github.com/tramhao/termusic/issues/827">Replace TUI cover handling with `ratatui-image`</a>  <code>#827</code> · updated: 2026-12-13 · created: 2026-12-13  
+- <a href="https://github.com/tramhao/termusic/issues/827">Replace TUI cover handling with `ratatui-image`</a>  <code>#827</code> · updated: 2026-12-23 · created: 2026-12-13  
   labels: enhancement, good first issue, component: cover-display
-- <a href="https://github.com/tramhao/termusic/issues/788">Use more of the XDG spec on linux</a>  <code>#788</code> · updated: 2026-10-01 · created: 2026-10-01  
-  labels: enhancement, good first issue
 
-## mainsail-crew/mainsail  ⭐ 2269
+## mainsail-crew/mainsail  ⭐ 2271
 [Repository](https://github.com/mainsail-crew/mainsail)
 
 - <a href="https://github.com/mainsail-crew/mainsail/issues/2755">Show humidity (and other extra values) for temperature sensors whose type isn&#x27;t in additionalSensors</a>  <code>#2755</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: good first issue
 
-## mozilla/neqo  ⭐ 2266
+## mozilla/neqo  ⭐ 2267
 [Repository](https://github.com/mozilla/neqo)
 
 - <a href="https://github.com/mozilla/neqo/issues/4363">transport: Undecryptable packet seeds client RTT estimate via 0-RTT resend</a>  <code>#4363</code> · updated: 2026-12-01 · created: 2026-11-12  
   labels: good first issue, client-side, p3, paths, recovery
+
+## everyinfra/seo-skills  ⭐ 2265
+[Repository](https://github.com/everyinfra/seo-skills)
+
+- <a href="https://github.com/everyinfra/seo-skills/issues/6">New market portal: add a language market you know · 新市场门户：补上你熟悉的语言市场</a>  <code>#6</code> · updated: 2026-11-21 · created: 2026-10-29  
+  labels: good first issue, help wanted
 
 ## python-rope/rope  ⭐ 2257
 [Repository](https://github.com/python-rope/rope)
 
 - <a href="https://github.com/python-rope/rope/issues/975">Replace `read_str_coding` to use `tokenize.detect_encoding()`</a>  <code>#975</code> · updated: 2026-11-28 · created: 2026-11-27  
   labels: cleanup, good first issue
+
+## nextcloud/spreed  ⭐ 2250
+[Repository](https://github.com/nextcloud/spreed)
+
+- <a href="https://github.com/nextcloud/spreed/issues/20587">Conversation tag without assigned conversations cannot be deleted</a>  <code>#20587</code> · updated: 2026-12-10 · created: 2026-12-02  
+  labels: bug, good first issue, feature: api 🛠️, feature: conversations 👥
 
 ## pmxt-dev/pmxt  ⭐ 2248
 [Repository](https://github.com/pmxt-dev/pmxt)
@@ -4839,40 +4973,34 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: enhancement, good first issue, core, effort: small, type: inconsistency, P3: low, spec-drift
 - <a href="https://github.com/pmxt-dev/pmxt/issues/2446">Spec drift: kalshi — Ed25519 key type added to POST /api_keys/generate; not in spec</a>  <code>#2446</code> · updated: 2026-09-27 · created: 2026-09-27  
   labels: enhancement, good first issue, core, effort: small, type: inconsistency, P3: low, spec-drift
-- <a href="https://github.com/pmxt-dev/pmxt/issues/2433">docs/api-reference/ has no dedicated page for fetchTrades/fetch_trades despite being claimed as a supported, parity method</a>  <code>#2433</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: documentation, good first issue, core-sdk-gap, P2: medium, effort: small
-- <a href="https://github.com/pmxt-dev/pmxt/issues/2434">docs/router/prices.mdx&#x27;s &quot;Composing with venue exchanges&quot; example is Python-only, unlike every other example on the page</a>  <code>#2434</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: documentation, good first issue, core-sdk-gap, P2: medium, effort: small
-- <a href="https://github.com/pmxt-dev/pmxt/issues/2435">docs/router/search.mdx shows curl-only examples with no Python or TypeScript SDK code, unlike every other docs/router/ page</a>  <code>#2435</code> · updated: 2026-09-26 · created: 2026-09-26  
-  labels: bug, documentation, good first issue, core-sdk-gap, P2: medium, effort: small
 
-## nextcloud/spreed  ⭐ 2246
-[Repository](https://github.com/nextcloud/spreed)
+## warpstreamlabs/bento  ⭐ 2246
+[Repository](https://github.com/warpstreamlabs/bento)
 
-- <a href="https://github.com/nextcloud/spreed/issues/20587">Conversation tag without assigned conversations cannot be deleted</a>  <code>#20587</code> · updated: 2026-12-10 · created: 2026-12-02  
-  labels: bug, good first issue, feature: api 🛠️, feature: conversations 👥
+- <a href="https://github.com/warpstreamlabs/bento/issues/1238">bloblang method `ts_format` isn&#x27;t handling decimal points correctly</a>  <code>#1238</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: bug, good first issue
 
-## openremote/core  ⭐ 2239
-[Repository](https://github.com/openremote/core)
+## doobidoo/mcp-memory-service  ⭐ 2236
+[Repository](https://github.com/doobidoo/mcp-memory-service)
 
-- <a href="https://github.com/openremote/core/issues/3348">Line chart becomes invisible when hovering over it in the attribute history section</a>  <code>#3348</code> · updated: 2026-09-27 · created: 2026-09-25  
-  labels: Bug, Good First Issue
+- <a href="https://github.com/doobidoo/mcp-memory-service/issues/2397">[Bug]: Cloudflare tag filters miss stored tags with capital letters</a>  <code>#2397</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, good first issue
 
-## agittins/bermuda  ⭐ 2232
+## agittins/bermuda  ⭐ 2234
 [Repository](https://github.com/agittins/bermuda)
 
 - <a href="https://github.com/agittins/bermuda/issues/907">Accesses ChildDeviceEntry.connections on child devices (HA 2026.12 child devices, breaks in 2027.9)</a>  <code>#907</code> · updated: 2026-12-20 · created: 2026-11-30  
   labels: good first issue
 
-## Paca-AI/paca  ⭐ 2219
+## Paca-AI/paca  ⭐ 2230
 [Repository](https://github.com/Paca-AI/paca)
 
+- <a href="https://github.com/Paca-AI/paca/issues/876">[Feature] Folder tree inside a task&#x27;s own folder (subfolders under Task attachments / &lt;TASK-KEY&gt;)</a>  <code>#876</code> · updated: 2026-12-23 · created: 2026-12-04  
+  labels: enhancement, good first issue
 - <a href="https://github.com/Paca-AI/paca/issues/950">[Bug] Super admin cannot start an agent chat in a project (404 PROJECT_MEMBER_NOT_FOUND)</a>  <code>#950</code> · updated: 2026-12-21 · created: 2026-12-11  
   labels: bug, good first issue
-- <a href="https://github.com/Paca-AI/paca/issues/876">[Feature] Folder tree inside a task&#x27;s own folder (subfolders under Task attachments / &lt;TASK-KEY&gt;)</a>  <code>#876</code> · updated: 2026-12-04 · created: 2026-12-04  
-  labels: enhancement, good first issue
 
-## Zoo-Code-Org/Zoo-Code  ⭐ 2202
+## Zoo-Code-Org/Zoo-Code  ⭐ 2214
 [Repository](https://github.com/Zoo-Code-Org/Zoo-Code)
 
 - <a href="https://github.com/Zoo-Code-Org/Zoo-Code/issues/1998">OpenCode Go: add model metadata for LongCat 2.5 Preview Free, Step 5 Preview Free, and Space Bunny</a>  <code>#1998</code> · updated: 2026-11-05 · created: 2026-10-10  
@@ -4882,19 +5010,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/Zoo-Code-Org/Zoo-Code/issues/1995">[BUG] OpenCode Go routes Claude Haiku 5.5 through Chat Completions instead of Messages</a>  <code>#1995</code> · updated: 2026-10-10 · created: 2026-10-10  
   labels: good first issue
 
+## eugene1g/agent-safehouse  ⭐ 2204
+[Repository](https://github.com/eugene1g/agent-safehouse)
+
+- <a href="https://github.com/eugene1g/agent-safehouse/issues/219">Agent profile for the Antigravity CLI (agy)</a>  <code>#219</code> · updated: 2026-12-11 · created: 2026-11-22  
+  labels: feature, good first issue
+
 ## ramnes/notion-sdk-py  ⭐ 2196
 [Repository](https://github.com/ramnes/notion-sdk-py)
 
 - <a href="https://github.com/ramnes/notion-sdk-py/issues/427"> Custom httpx client: undocumented context-manager behavior, and headers are replaced</a>  <code>#427</code> · updated: 2026-10-27 · created: 2026-10-27  
   labels: good first issue, task
 
-## eugene1g/agent-safehouse  ⭐ 2194
-[Repository](https://github.com/eugene1g/agent-safehouse)
-
-- <a href="https://github.com/eugene1g/agent-safehouse/issues/219">Agent profile for the Antigravity CLI (agy)</a>  <code>#219</code> · updated: 2026-12-11 · created: 2026-11-22  
-  labels: feature, good first issue
-
-## GTNewHorizons/GT-New-Horizons-Modpack  ⭐ 2190
+## GTNewHorizons/GT-New-Horizons-Modpack  ⭐ 2194
 [Repository](https://github.com/GTNewHorizons/GT-New-Horizons-Modpack)
 
 - <a href="https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/issues/27729">ModernMarkings side connectiveness bug</a>  <code>#27729</code> · updated: 2026-11-27 · created: 2026-11-17  
@@ -4902,13 +5030,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/GTNewHorizons/GT-New-Horizons-Modpack/issues/27369">More Thaumonomicon typos (Energistics)</a>  <code>#27369</code> · updated: 2026-10-25 · created: 2026-10-22  
   labels: Bug: Minor, Mod: Thaumic Energistics, Status: Ready for Developer, Good First Issue, Quick Fix
 
-## Comfy-Org/ComfyUI_frontend  ⭐ 2169
-[Repository](https://github.com/Comfy-Org/ComfyUI_frontend)
-
-- <a href="https://github.com/Comfy-Org/ComfyUI_frontend/issues/18805">Replace the type assertions in agentFollowerHostSocket&#x27;s docFrameEnvelope with a checked record guard</a>  <code>#18805</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: good first issue, area:testing
-
-## apache/polaris  ⭐ 2150
+## apache/polaris  ⭐ 2156
 [Repository](https://github.com/apache/polaris)
 
 - <a href="https://github.com/apache/polaris/issues/6090">Polaris resolves its own AWS credentials again for each storage operation</a>  <code>#6090</code> · updated: 2026-12-19 · created: 2026-11-13  
@@ -4918,33 +5040,35 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/apache/polaris/issues/6352">Add the blog to the Community section of the website, so that it appears in the sidebar</a>  <code>#6352</code> · updated: 2026-12-06 · created: 2026-12-05  
   labels: good first issue
 
-## stefankueng/grepWin  ⭐ 2111
+## ossia/score  ⭐ 2130
+[Repository](https://github.com/ossia/score)
+
+- <a href="https://github.com/ossia/score/issues/2500">user library update: if it&#x27;s a git repo, use git instead of removing / recreating</a>  <code>#2500</code> · updated: 2026-12-14 · created: 2026-12-14  
+  labels: easy, good first issue
+
+## hanliang97/MatrixMedia  ⭐ 2117
+[Repository](https://github.com/hanliang97/MatrixMedia)
+
+- <a href="https://github.com/hanliang97/MatrixMedia/issues/35">🎯 全民找茬 · 长期悬赏贴：扫描代码库，发现问题，提交 PR（人类与 AI Agent 均欢迎）</a>  <code>#35</code> · updated: 2026-10-31 · created: 2026-10-11  
+  labels: help wanted, good first issue
+
+## stefankueng/grepWin  ⭐ 2112
 [Repository](https://github.com/stefankueng/grepWin)
 
 - <a href="https://github.com/stefankueng/grepWin/issues/628">[FEATURE]: Improvements to Text Search in Files</a>  <code>#628</code> · updated: 2026-11-27 · created: 2026-11-26  
   labels: enhancement, help wanted, good first issue
 
-## trickstercache/trickster  ⭐ 2097
-[Repository](https://github.com/trickstercache/trickster)
-
-- <a href="https://github.com/trickstercache/trickster/issues/1204">Chore: migrate remaining JSON marshaling/unmarshaling to v2 / jsontext</a>  <code>#1204</code> · updated: 2026-10-31 · created: 2026-10-20  
-  labels: good first issue, chore, 2.3 release
-
-## msoedov/agentic_security  ⭐ 2090
+## msoedov/agentic_security  ⭐ 2097
 [Repository](https://github.com/msoedov/agentic_security)
 
-- <a href="https://github.com/msoedov/agentic_security/issues/438">Dogfooding: developer experience (install, CLI, config, docs)</a>  <code>#438</code> · updated: 2026-12-22 · created: 2026-12-07  
+- <a href="https://github.com/msoedov/agentic_security/issues/438">Dogfooding: developer experience (install, CLI, config, docs)</a>  <code>#438</code> · updated: 2026-12-25 · created: 2026-12-07  
+  labels: documentation, help wanted, good first issue
+- <a href="https://github.com/msoedov/agentic_security/issues/442">Dogfood server --safe mode</a>  <code>#442</code> · updated: 2026-12-25 · created: 2026-12-07  
+  labels: enhancement, help wanted, good first issue, In Refinement
+- <a href="https://github.com/msoedov/agentic_security/issues/645">docs: the README quickstart shows a pass, but the command fails</a>  <code>#645</code> · updated: 2026-12-24 · created: 2026-12-24  
   labels: documentation, help wanted, good first issue
 - <a href="https://github.com/msoedov/agentic_security/issues/437">Dogfooding: performance problems on small local scans</a>  <code>#437</code> · updated: 2026-12-21 · created: 2026-12-07  
   labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/msoedov/agentic_security/issues/539">Add Homoglyph transform to stenography functions</a>  <code>#539</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/msoedov/agentic_security/issues/540">Add Morse code transform to stenography functions</a>  <code>#540</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/msoedov/agentic_security/issues/542">Add camelCase transform to stenography functions</a>  <code>#542</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/msoedov/agentic_security/issues/442">Dogfood server --safe mode</a>  <code>#442</code> · updated: 2026-12-12 · created: 2026-12-07  
-  labels: enhancement, help wanted, good first issue, In Refinement
 - <a href="https://github.com/msoedov/agentic_security/issues/436">Dogfooding: bugs in the scan flow (UI, CSV, stop, results)</a>  <code>#436</code> · updated: 2026-12-07 · created: 2026-12-07  
   labels: bug, help wanted, good first issue, webUI
 - <a href="https://github.com/msoedov/agentic_security/issues/439">Dogfooding: reduce test suite bloat and run time</a>  <code>#439</code> · updated: 2026-12-07 · created: 2026-12-07  
@@ -4952,13 +5076,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/msoedov/agentic_security/issues/435">Dogfooding call: run small local scans and report what breaks</a>  <code>#435</code> · updated: 2026-12-07 · created: 2026-12-07  
   labels: help wanted, good first issue
 
-## hanliang97/MatrixMedia  ⭐ 2086
-[Repository](https://github.com/hanliang97/MatrixMedia)
+## trickstercache/trickster  ⭐ 2097
+[Repository](https://github.com/trickstercache/trickster)
 
-- <a href="https://github.com/hanliang97/MatrixMedia/issues/35">🎯 全民找茬 · 长期悬赏贴：扫描代码库，发现问题，提交 PR（人类与 AI Agent 均欢迎）</a>  <code>#35</code> · updated: 2026-10-31 · created: 2026-10-11  
-  labels: help wanted, good first issue
+- <a href="https://github.com/trickstercache/trickster/issues/1204">Chore: migrate remaining JSON marshaling/unmarshaling to v2 / jsontext</a>  <code>#1204</code> · updated: 2026-10-31 · created: 2026-10-20  
+  labels: good first issue, chore, 2.3 release
 
-## data-engineering-community/data-engineering-wiki  ⭐ 2084
+## data-engineering-community/data-engineering-wiki  ⭐ 2088
 [Repository](https://github.com/data-engineering-community/data-engineering-wiki)
 
 - <a href="https://github.com/data-engineering-community/data-engineering-wiki/issues/185">Link Checker Report</a>  <code>#185</code> · updated: 2026-12-21 · created: 2026-12-21  
@@ -4966,15 +5090,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/data-engineering-community/data-engineering-wiki/issues/184">Link Checker Report</a>  <code>#184</code> · updated: 2026-11-30 · created: 2026-11-30  
   labels: good first issue, report, automated issue
 
-## expert-lsp/expert  ⭐ 2073
-[Repository](https://github.com/expert-lsp/expert)
-
-- <a href="https://github.com/expert-lsp/expert/issues/924">Reduce Engine size</a>  <code>#924</code> · updated: 2026-10-09 · created: 2026-10-07  
-  labels: enhancement, good first issue
-
-## openriti-platform/openriti  ⭐ 2071
+## openriti-platform/openriti  ⭐ 2077
 [Repository](https://github.com/openriti-platform/openriti)
 
+- <a href="https://github.com/openriti-platform/openriti/issues/5809">SRE agent: whole RCA report is dropped when one log line has an unrecognized level</a>  <code>#5809</code> · updated: 2026-12-24 · created: 2026-12-09  
+  labels: good first issue, Type/Improvement, reportedBy/community
+- <a href="https://github.com/openriti-platform/openriti/issues/5847">Show the node a Pod runs on in the release resource tree</a>  <code>#5847</code> · updated: 2026-12-24 · created: 2026-12-12  
+  labels: good first issue, area/ui, reportedBy/community
 - <a href="https://github.com/openriti-platform/openriti/issues/5931">tracing-opensearch: trace list drops every trace whose root span is another service&#x27;s (tracing proxy in front of the workload)</a>  <code>#5931</code> · updated: 2026-12-21 · created: 2026-12-16  
   labels: good first issue, reportedBy/community
 - <a href="https://github.com/openriti-platform/openriti/issues/5871">Upgrade agent-sandbox module to kubernetes-sigs/agent-sandbox from `v0.4.6` to `v1.0.14`</a>  <code>#5871</code> · updated: 2026-12-21 · created: 2026-12-14  
@@ -4985,8 +5107,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, Type/Bug, area/core
 - <a href="https://github.com/openriti-platform/openriti/issues/5736">Control plane chart: backstage.auth.redirectUrls and security.authServerBaseUrl are not used by any template</a>  <code>#5736</code> · updated: 2026-12-10 · created: 2026-12-02  
   labels: good first issue, Type/Bug, area/installation
-- <a href="https://github.com/openriti-platform/openriti/issues/5809">SRE agent: whole RCA report is dropped when one log line has an unrecognized level</a>  <code>#5809</code> · updated: 2026-12-10 · created: 2026-12-09  
-  labels: good first issue, Type/Improvement, reportedBy/community
 - <a href="https://github.com/openriti-platform/openriti/issues/5811">Allow extra listeners on the control-plane and data-plane Gateways</a>  <code>#5811</code> · updated: 2026-12-09 · created: 2026-12-09  
   labels: good first issue, Type/Improvement, reportedBy/community
 - <a href="https://github.com/openriti-platform/openriti/issues/5800">OpenObserve module: span identity columns don&#x27;t match logs and metrics</a>  <code>#5800</code> · updated: 2026-12-09 · created: 2026-12-08  
@@ -5004,7 +5124,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/openriti-platform/openriti/issues/5177">Change how the trace start time is displayed in the console</a>  <code>#5177</code> · updated: 2026-10-28 · created: 2026-10-26  
   labels: good first issue, Type/Improvement
 
-## mdn/translated-content  ⭐ 2059
+## expert-lsp/expert  ⭐ 2074
+[Repository](https://github.com/expert-lsp/expert)
+
+- <a href="https://github.com/expert-lsp/expert/issues/924">Reduce Engine size</a>  <code>#924</code> · updated: 2026-10-09 · created: 2026-10-07  
+  labels: enhancement, good first issue
+
+## mdn/translated-content  ⭐ 2061
 [Repository](https://github.com/mdn/translated-content)
 
 - <a href="https://github.com/mdn/translated-content/issues/41326">[es] Sincronizar Web/API/Element/transitionend_event</a>  <code>#41326</code> · updated: 2026-12-19 · created: 2026-12-17  
@@ -5016,7 +5142,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/mdn/translated-content/issues/40706">图片缺失</a>  <code>#40706</code> · updated: 2026-12-03 · created: 2026-12-01  
   labels: good first issue, l10n-zh, effort: medium
 
-## ace-trump-tech/DeltaForce-OBS-Locker  ⭐ 2030
+## ace-trump-tech/DeltaForce-OBS-Locker  ⭐ 2048
 [Repository](https://github.com/ace-trump-tech/DeltaForce-OBS-Locker)
 
 - <a href="https://github.com/ace-trump-tech/DeltaForce-OBS-Locker/issues/41">非常厉害作者开源牛牛牛!!!!!!</a>  <code>#41</code> · updated: 2026-11-20 · created: 2026-11-02  
@@ -5032,13 +5158,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ace-trump-tech/DeltaForce-OBS-Locker/issues/36">好用，这宝藏我咋才发现！！！</a>  <code>#36</code> · updated: 2026-10-15 · created: 2026-10-13  
   labels: good first issue
 
-## anza-xyz/agave  ⭐ 2024
-[Repository](https://github.com/anza-xyz/agave)
-
-- <a href="https://github.com/anza-xyz/agave/issues/15720">Check comments</a>  <code>#15720</code> · updated: 2026-10-12 · created: 2026-10-02  
-  labels: good first issue
-
-## awslabs/cli-agent-orchestrator  ⭐ 2011
+## awslabs/cli-agent-orchestrator  ⭐ 2038
 [Repository](https://github.com/awslabs/cli-agent-orchestrator)
 
 - <a href="https://github.com/awslabs/cli-agent-orchestrator/issues/1785">antigravity_cli: an unparseable mcp_config.json is rewritten as {} and loses the user&#x27;s MCP servers</a>  <code>#1785</code> · updated: 2026-12-17 · created: 2026-12-17  
@@ -5046,37 +5166,21 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/awslabs/cli-agent-orchestrator/issues/1305">Concurrent `POST /sessions` calls fail with &quot;Could not find object&quot; / &quot;list index out of range&quot;, and can leave a session behind</a>  <code>#1305</code> · updated: 2026-12-17 · created: 2026-11-11  
   labels: bug, good first issue, priority/p2, has-pr, area/terminal
 
-## aquamarine5/ChaoxingSignFaker  ⭐ 2004
+## aquamarine5/ChaoxingSignFaker  ⭐ 2033
 [Repository](https://github.com/aquamarine5/ChaoxingSignFaker)
 
 - <a href="https://github.com/aquamarine5/ChaoxingSignFaker/issues/224">向你设敬🫡🫡🫡</a>  <code>#224</code> · updated: 2026-10-11 · created: 2026-10-09  
   labels: good first issue, wontfix
 
-## compio-rs/compio  ⭐ 2002
-[Repository](https://github.com/compio-rs/compio)
+## anza-xyz/agave  ⭐ 2025
+[Repository](https://github.com/anza-xyz/agave)
 
-- <a href="https://github.com/compio-rs/compio/issues/1073">Windows byte-range locking in compio-fs?</a>  <code>#1073</code> · updated: 2026-12-22 · created: 2026-09-26  
-  labels: enhancement, good first issue, driver: iocp
+- <a href="https://github.com/anza-xyz/agave/issues/15720">Check comments</a>  <code>#15720</code> · updated: 2026-10-12 · created: 2026-10-02  
+  labels: good first issue
 
-## VoidenHQ/voiden  ⭐ 2001
-[Repository](https://github.com/VoidenHQ/voiden)
-
-- <a href="https://github.com/VoidenHQ/voiden/issues/674">[Feature] Headers block: collapse long descriptions, and Binary file block: allow multiple files</a>  <code>#674</code> · updated: 2026-12-15 · created: 2026-12-08  
-  labels: enhancement, good first issue, up-for-grabs
-- <a href="https://github.com/VoidenHQ/voiden/issues/649">Enhancement: Display Request Execution Progress and Success/Failure Counts</a>  <code>#649</code> · updated: 2026-12-15 · created: 2026-12-01  
-  labels: enhancement, good first issue, BETA only
-
-## OpenLoco/OpenLoco  ⭐ 1994
-[Repository](https://github.com/OpenLoco/OpenLoco)
-
-- <a href="https://github.com/OpenLoco/OpenLoco/issues/4114">Display Clear Area cost as a refund when it is negative</a>  <code>#4114</code> · updated: 2026-11-23 · created: 2026-11-22  
-  labels: enhancement-minor, good first issue, changelog
-
-## ShisatoYano/AutonomousVehicleControlBeginnersGuide  ⭐ 1994
+## ShisatoYano/AutonomousVehicleControlBeginnersGuide  ⭐ 2024
 [Repository](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide)
 
-- <a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/665">Let the VFH and rear wheel feedback simulations regenerate their GIF with --save-gif</a>  <code>#665</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue
 - <a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/231">Let every simulation with a committed GIF regenerate it with --save-gif</a>  <code>#231</code> · updated: 2026-12-22 · created: 2026-11-15  
   labels: help wanted, good first issue, multiple PRs
 - <a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/418">CubicSplineCourse: find the nearest course point with NumPy arrays, so the MPPI test runs faster</a>  <code>#418</code> · updated: 2026-12-07 · created: 2026-12-04  
@@ -5092,61 +5196,85 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/199">Book chapter 1: Getting started</a>  <code>#199</code> · updated: 2026-11-28 · created: 2026-11-08  
   labels: documentation, help wanted, good first issue, announce, multiple PRs
 
-## vshulcz/deja-vu  ⭐ 1970
+## VoidenHQ/voiden  ⭐ 2011
+[Repository](https://github.com/VoidenHQ/voiden)
+
+- <a href="https://github.com/VoidenHQ/voiden/issues/674">[Feature] Headers block: collapse long descriptions, and Binary file block: allow multiple files</a>  <code>#674</code> · updated: 2026-12-23 · created: 2026-12-08  
+  labels: enhancement, good first issue
+
+## OpenLoco/OpenLoco  ⭐ 1997
+[Repository](https://github.com/OpenLoco/OpenLoco)
+
+- <a href="https://github.com/OpenLoco/OpenLoco/issues/4114">Display Clear Area cost as a refund when it is negative</a>  <code>#4114</code> · updated: 2026-11-23 · created: 2026-11-22  
+  labels: enhancement-minor, good first issue, changelog
+
+## vshulcz/deja-vu  ⭐ 1992
 [Repository](https://github.com/vshulcz/deja-vu)
 
-- <a href="https://github.com/vshulcz/deja-vu/issues/6843">sources: adopt ingestio path and BOM helpers in CLI JSONL readers (codex, crush, goose, pi, aider)</a>  <code>#6843</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: good first issue, harness
-- <a href="https://github.com/vshulcz/deja-vu/issues/6844">sources: adopt ingestio URI and root guards in IDE chat readers (cursor, copilot_chat, windsurf, zcode, prime)</a>  <code>#6844</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: good first issue, harness
-- <a href="https://github.com/vshulcz/deja-vu/issues/6847">mcp: extract internal/mcpserver JSON-RPC transport and tool router from cmd/deja</a>  <code>#6847</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6941">doctor: use linear UTF-8 matching in serverPatternMatch and move off-switch matchers to internal/doctor</a>  <code>#6941</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6942">usage: skip future-dated rows in Totals, strip leading UTF-8 BOM, and add fuzz tests</a>  <code>#6942</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6940">sources: accept uppercase .JSONL and .JSON extensions in write-back targets</a>  <code>#6940</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6943">peers: strip UTF-8 BOM, reject malformed hosts on load, sanitize learned machine names, and add fuzz tests</a>  <code>#6943</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6945">extensions/hermes: honor DEJA_BIN and well-known install paths when PATH lacks deja</a>  <code>#6945</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6946">extensions/raycast: require executable permission, honor DEJA_BIN, and expand discovery in locateDeja</a>  <code>#6946</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6947">extensions/pi: expand tilde in DEJA_BIN, add Cargo and Linuxbrew paths, and strip BOM in prompt cache</a>  <code>#6947</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/vshulcz/deja-vu/issues/6944">extensions/zed: ignore blank binary setting and discover Windows, Cargo, and Linuxbrew binaries</a>  <code>#6944</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: bug, help wanted, good first issue
 - <a href="https://github.com/vshulcz/deja-vu/issues/6846">doctor: extract internal/doctor check runner and report types from cmd/deja</a>  <code>#6846</code> · updated: 2026-12-21 · created: 2026-12-21  
   labels: good first issue
-- <a href="https://github.com/vshulcz/deja-vu/issues/6845">sources: adopt ingestio helpers in agent-platform readers (hermes, doubao, kiro, qwen, trae)</a>  <code>#6845</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: good first issue, harness
 - <a href="https://github.com/vshulcz/deja-vu/issues/5021">Windsurf: which field a successful Cascade reply lands in has never been seen</a>  <code>#5021</code> · updated: 2026-11-19 · created: 2026-10-14  
   labels: good first issue, harness
 
-## everyinfra/seo-skills  ⭐ 1968
-[Repository](https://github.com/everyinfra/seo-skills)
-
-- <a href="https://github.com/everyinfra/seo-skills/issues/6">New market portal: add a language market you know · 新市场门户：补上你熟悉的语言市场</a>  <code>#6</code> · updated: 2026-11-21 · created: 2026-10-29  
-  labels: good first issue, help wanted
-
-## NihilDigit/piko  ⭐ 1949
+## NihilDigit/piko  ⭐ 1989
 [Repository](https://github.com/NihilDigit/piko)
 
 - <a href="https://github.com/NihilDigit/piko/issues/68">视频好像没有双指缩放功能？</a>  <code>#68</code> · updated: 2026-12-08 · created: 2026-11-29  
   labels: help wanted, good first issue
 
-## LargeModGames/spotatui  ⭐ 1942
+## microsoft/windows-drivers-rs  ⭐ 1961
+[Repository](https://github.com/microsoft/windows-drivers-rs)
+
+- <a href="https://github.com/microsoft/windows-drivers-rs/issues/791">`cargo wdk build` fails to package drivers with a custom lib name</a>  <code>#791</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue
+
+## LargeModGames/spotatui  ⭐ 1948
 [Repository](https://github.com/LargeModGames/spotatui)
 
 - <a href="https://github.com/LargeModGames/spotatui/issues/1046">docs: cli.md misses the -f short flag and the default --format per subcommand</a>  <code>#1046</code> · updated: 2026-11-23 · created: 2026-11-14  
   labels: documentation, good first issue
 
-## AgibotTech/genie_sim  ⭐ 1909
+## AgibotTech/genie_sim  ⭐ 1940
 [Repository](https://github.com/AgibotTech/genie_sim)
 
 - <a href="https://github.com/AgibotTech/genie_sim/issues/201">Public docker image ?</a>  <code>#201</code> · updated: 2026-11-23 · created: 2026-11-03  
   labels: good first issue
 
-## cpinitiative/usaco-guide  ⭐ 1908
+## cpinitiative/usaco-guide  ⭐ 1910
 [Repository](https://github.com/cpinitiative/usaco-guide)
 
 - <a href="https://github.com/cpinitiative/usaco-guide/issues/6711">Contact Form Submission - Unclear Explanation (Problem Solution - Circular Barn (ID: usaco-618))</a>  <code>#6711</code> · updated: 2026-10-30 · created: 2026-10-23  
   labels: good first issue, content
 
-## unicode-org/icu4x  ⭐ 1895
+## unicode-org/icu4x  ⭐ 1896
 [Repository](https://github.com/unicode-org/icu4x)
 
+- <a href="https://github.com/unicode-org/icu4x/issues/9041">Root-only BakedExporter markers leave DataResponseMetadata::locale as None on non-und requests</a>  <code>#9041</code> · updated: 2026-12-24 · created: 2026-12-22  
+  labels: T-bug, good first issue, C-data-infra, S-tiny
+- <a href="https://github.com/unicode-org/icu4x/issues/9042">BakedExporter&#x27;s DryDataProvider::dry_load should query TRIE directly without touching VALUES</a>  <code>#9042</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: T-enhancement, good first issue, C-data-infra, S-tiny
 - <a href="https://github.com/unicode-org/icu4x/issues/8829">litemap: optional smallvec::SmallVec store backend</a>  <code>#8829</code> · updated: 2026-12-03 · created: 2026-12-03  
   labels: good first issue, S-medium
 - <a href="https://github.com/unicode-org/icu4x/issues/8801">icu_provider_source: two tests fail on big-endian (s390x)</a>  <code>#8801</code> · updated: 2026-12-03 · created: 2026-11-30  
   labels: good first issue, C-test-infra, S-small
 
-## besu-eth/besu  ⭐ 1881
+## besu-eth/besu  ⭐ 1886
 [Repository](https://github.com/besu-eth/besu)
 
 - <a href="https://github.com/besu-eth/besu/issues/11831">`debug_accountRange` answers a non-canonical block hash from the canonical block</a>  <code>#11831</code> · updated: 2026-12-16 · created: 2026-11-01  
@@ -5168,25 +5296,55 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/besu-eth/besu/issues/11656">ModExp native/Java routing: --Xmodexp-native-enabled=false is not a complete off-switch; help text and startup log mislabel what executes</a>  <code>#11656</code> · updated: 2026-11-09 · created: 2026-10-20  
   labels: good first issue, P4, ux
 
-## generative-computing/mellea  ⭐ 1867
+## generative-computing/mellea  ⭐ 1868
 [Repository](https://github.com/generative-computing/mellea)
 
 - <a href="https://github.com/generative-computing/mellea/issues/1780">Silently mangled docstrings: lone backslash line-continuations in non-raw docstrings collapse command examples</a>  <code>#1780</code> · updated: 2026-11-05 · created: 2026-10-30  
   labels: good first issue, p2
 
-## pact-foundation/pact-js  ⭐ 1828
+## ossf/cve-bin-tool  ⭐ 1835
+[Repository](https://github.com/ossf/cve-bin-tool)
+
+- <a href="https://github.com/ossf/cve-bin-tool/issues/6545">fix(cvedb): `-u never` with a missing or empty database crashes with a raw sqlite traceback and leaves a 0-byte cve.db behind</a>  <code>#6545</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue, gsoc
+- <a href="https://github.com/ossf/cve-bin-tool/issues/6543">fix(cli): json2 report has an empty `metadata.parameter` block when json2 is combined with other output formats</a>  <code>#6543</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue, gsoc
+- <a href="https://github.com/ossf/cve-bin-tool/issues/6544">fix(cli): `-i` with a nonexistent non-CSV/JSON path scans nothing and exits 0</a>  <code>#6544</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue, gsoc
+
+## pact-foundation/pact-js  ⭐ 1829
 [Repository](https://github.com/pact-foundation/pact-js)
 
 - <a href="https://github.com/pact-foundation/pact-js/issues/2033">Replace a few legacy/overlapping dependencies with native node.js apis</a>  <code>#2033</code> · updated: 2026-11-27 · created: 2026-11-16  
   labels: help wanted, triage, good first issue, enhancement
 
-## mex-memory/mex  ⭐ 1818
+## mex-memory/mex  ⭐ 1820
 [Repository](https://github.com/mex-memory/mex)
 
 - <a href="https://github.com/mex-memory/mex/issues/318">A killed setup can leave its agent running, and a second setup then starts more agents</a>  <code>#318</code> · updated: 2026-10-27 · created: 2026-10-27  
   labels: bug, good first issue, scaffold, cli
 - <a href="https://github.com/mex-memory/mex/issues/269">Setup wizard shows an empty &#x27;Session ended&#x27; transcript when no population agent was launched</a>  <code>#269</code> · updated: 2026-10-08 · created: 2026-10-08  
   labels: bug, good first issue, scaffold
+
+## Lucas-blip-png/dkb-pc-recomp  ⭐ 1815
+[Repository](https://github.com/Lucas-blip-png/dkb-pc-recomp)
+
+- <a href="https://github.com/Lucas-blip-png/dkb-pc-recomp/issues/3">Test on AMD, Intel and other NVIDIA GPUs</a>  <code>#3</code> · updated: 2026-12-21 · created: 2026-11-02  
+  labels: help wanted, good first issue, needs gpu testing, platform: amd
+
+## wimpysworld/deb-get  ⭐ 1814
+[Repository](https://github.com/wimpysworld/deb-get)
+
+- <a href="https://github.com/wimpysworld/deb-get/issues/2306">App Request: Bytween</a>  <code>#2306</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue, new package
+- <a href="https://github.com/wimpysworld/deb-get/issues/2305">App Request: OpenSnitch: Confidential Informant Edition</a>  <code>#2305</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue, new package
+- <a href="https://github.com/wimpysworld/deb-get/issues/2289">App Request: Irori</a>  <code>#2289</code> · updated: 2026-12-21 · created: 2026-12-21  
+  labels: good first issue, new package
+- <a href="https://github.com/wimpysworld/deb-get/issues/2290">App Request: Vermouth</a>  <code>#2290</code> · updated: 2026-12-21 · created: 2026-12-21  
+  labels: good first issue, new package
+- <a href="https://github.com/wimpysworld/deb-get/issues/2280">App Request: Qenna Writer</a>  <code>#2280</code> · updated: 2026-12-17 · created: 2026-12-17  
+  labels: good first issue, new package
 
 ## Qiskit/rustworkx  ⭐ 1802
 [Repository](https://github.com/Qiskit/rustworkx)
@@ -5202,41 +5360,39 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/open-telemetry/opentelemetry-operator/issues/5843">Add missing metadata.labels to ClusterObservability CRD for consistency with other CRDs</a>  <code>#5843</code> · updated: 2026-10-30 · created: 2026-10-29  
   labels: bug, good first issue, help wanted
 
-## Lucas-blip-png/dkb-pc-recomp  ⭐ 1799
-[Repository](https://github.com/Lucas-blip-png/dkb-pc-recomp)
-
-- <a href="https://github.com/Lucas-blip-png/dkb-pc-recomp/issues/3">Test on AMD, Intel and other NVIDIA GPUs</a>  <code>#3</code> · updated: 2026-12-21 · created: 2026-11-02  
-  labels: help wanted, good first issue, needs gpu testing, platform: amd
-
-## open-kitty/spec-kitty  ⭐ 1794
-[Repository](https://github.com/open-kitty/spec-kitty)
-
-- <a href="https://github.com/open-kitty/spec-kitty/issues/5064">Dev environment: make one documented sync command yield every tool the test suite and WP gates invoke (test+lint extras, radon) and skip-with-reason when absent (Epic #5059 follow-up)</a>  <code>#5064</code> · updated: 2026-12-21 · created: 2026-09-26  
-  labels: good first issue, priority:P3, tech-debt, catfooding, from:squad
-
-## smallvec/smallvec  ⭐ 1784
-[Repository](https://github.com/smallvec/smallvec)
-
-- <a href="https://github.com/smallvec/smallvec/issues/978">Perf: reduce instruction count, check IR and faster crate</a>  <code>#978</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: help wanted, good first issue, experiment, tracking issue
-
-## TA-Lib/ta-lib  ⭐ 1779
+## TA-Lib/ta-lib  ⭐ 1790
 [Repository](https://github.com/TA-Lib/ta-lib)
 
 - <a href="https://github.com/TA-Lib/ta-lib/issues/743">(SINWMA) Sine Weighted Moving Average</a>  <code>#743</code> · updated: 2026-12-21 · created: 2026-12-19  
   labels: good first issue
 
-## EnzymeAD/Enzyme  ⭐ 1750
+## Zaneham/Booth  ⭐ 1762
+[Repository](https://github.com/Zaneham/Booth)
+
+- <a href="https://github.com/Zaneham/Booth/issues/257">Triton: % on floats uses C rounding</a>  <code>#257</code> · updated: 2026-12-23 · created: 2026-12-22  
+  labels: bug, good first issue, miscompile, Triton
+- <a href="https://github.com/Zaneham/Booth/issues/254">Triton: range() with a negative or run-time step</a>  <code>#254</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, good first issue, miscompile, Triton
+
+## EnzymeAD/Enzyme  ⭐ 1752
 [Repository](https://github.com/EnzymeAD/Enzyme)
 
 - <a href="https://github.com/EnzymeAD/Enzyme/issues/3503">Update CI workflows to use `ubuntu-latest`</a>  <code>#3503</code> · updated: 2026-12-14 · created: 2026-10-19  
   labels: good first issue, CI, iccs-hacktoberfest
 
-## pygame-community/pygame-ce  ⭐ 1729
+## pygame-community/pygame-ce  ⭐ 1732
 [Repository](https://github.com/pygame-community/pygame-ce)
 
 - <a href="https://github.com/pygame-community/pygame-ce/issues/4055">Change `ValueError` to `TypeError` in `Surface` constructor</a>  <code>#4055</code> · updated: 2026-12-05 · created: 2026-11-28  
   labels: good first issue, Surface
+
+## scikit-learn-contrib/MAPIE  ⭐ 1730
+[Repository](https://github.com/scikit-learn-contrib/MAPIE)
+
+- <a href="https://github.com/scikit-learn-contrib/MAPIE/issues/1050">Fix _n_features_in_ usage</a>  <code>#1050</code> · updated: 2026-12-08 · created: 2026-12-07  
+  labels: Good first issue, PR in progress, Bug, Medium priority
+- <a href="https://github.com/scikit-learn-contrib/MAPIE/issues/1018">train_conformalize_test_split gives wrong split sizes (or raises) for float sizes like 0.8/0.1/0.1</a>  <code>#1018</code> · updated: 2026-12-07 · created: 2026-11-02  
+  labels: Good first issue, Contributors welcome 👋🏻, PR in progress, Low priority
 
 ## processing/p5.js-web-editor  ⭐ 1728
 [Repository](https://github.com/processing/p5.js-web-editor)
@@ -5244,81 +5400,39 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/processing/p5.js-web-editor/issues/4422">Clicking the contact email on the About page opens a 404 page</a>  <code>#4422</code> · updated: 2026-12-15 · created: 2026-11-10  
   labels: Bug, Good First Issue
 
-## scikit-learn-contrib/MAPIE  ⭐ 1728
-[Repository](https://github.com/scikit-learn-contrib/MAPIE)
+## traceroot-ai/traceroot  ⭐ 1726
+[Repository](https://github.com/traceroot-ai/traceroot)
 
-- <a href="https://github.com/scikit-learn-contrib/MAPIE/issues/1055">Dead links in documentation</a>  <code>#1055</code> · updated: 2026-12-21 · created: 2026-12-09  
-  labels: Good first issue, Backlog, Documentation, Low priority
-- <a href="https://github.com/scikit-learn-contrib/MAPIE/issues/1050">Fix _n_features_in_ usage</a>  <code>#1050</code> · updated: 2026-12-08 · created: 2026-12-07  
-  labels: Good first issue, PR in progress, Bug, Medium priority
-- <a href="https://github.com/scikit-learn-contrib/MAPIE/issues/1018">train_conformalize_test_split gives wrong split sizes (or raises) for float sizes like 0.8/0.1/0.1</a>  <code>#1018</code> · updated: 2026-12-07 · created: 2026-11-02  
-  labels: Good first issue, Contributors welcome 👋🏻, PR in progress, Low priority
+- <a href="https://github.com/traceroot-ai/traceroot/issues/3356">[Docs/Integrations] Trace Gemini CLI sessions via its native OpenTelemetry export</a>  <code>#3356</code> · updated: 2026-12-24 · created: 2026-11-25  
+  labels: good first issue, help wanted
+- <a href="https://github.com/traceroot-ai/traceroot/issues/2550">Alert API accepts span_kind and status values that no span has</a>  <code>#2550</code> · updated: 2026-12-19 · created: 2026-10-13  
+  labels: bug, good first issue, help wanted
+- <a href="https://github.com/traceroot-ai/traceroot/issues/3025">Renaming a project to a name already in use returns 503 instead of 409</a>  <code>#3025</code> · updated: 2026-11-22 · created: 2026-11-12  
+  labels: bug, good first issue, help wanted
+- <a href="https://github.com/traceroot-ai/traceroot/issues/2657">The DeepSeek examples call model names that DeepSeek has retired</a>  <code>#2657</code> · updated: 2026-10-20 · created: 2026-10-19  
+  labels: bug, good first issue, help wanted
 
-## kai-scheduler/KAI-Scheduler  ⭐ 1708
+## SciML/ModelingToolkit.jl  ⭐ 1714
+[Repository](https://github.com/SciML/ModelingToolkit.jl)
+
+- <a href="https://github.com/SciML/ModelingToolkit.jl/issues/5386">remake(deepcopy(prob)) fails for alias-eliminated constant variables (var&quot;N#0&quot;(t) neither unknown nor parameter)</a>  <code>#5386</code> · updated: 2026-12-25 · created: 2026-11-12  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/SciML/ModelingToolkit.jl/issues/5371">Spell check on master flags anc in record_ancestor_value</a>  <code>#5371</code> · updated: 2026-12-25 · created: 2026-11-08  
+  labels: good first issue
+
+## kai-scheduler/KAI-Scheduler  ⭐ 1710
 [Repository](https://github.com/kai-scheduler/KAI-Scheduler)
 
-- <a href="https://github.com/kai-scheduler/KAI-Scheduler/issues/3071">Flaky env-test: PodGroupController fails to mark a pod Failed on update conflict</a>  <code>#3071</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: good first issue, help wanted, flaky-test/env-test
 - <a href="https://github.com/kai-scheduler/KAI-Scheduler/issues/2352">feat(metrics): add aggregate evicted-pod counters by scheduler action</a>  <code>#2352</code> · updated: 2026-10-28 · created: 2026-10-07  
   labels: enhancement, good first issue, theme/preemption-and-reclaim, theme/observability
 
-## traceroot-ai/traceroot  ⭐ 1706
-[Repository](https://github.com/traceroot-ai/traceroot)
-
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2358">[Integrations/py] Agno — check against latest release, update if stale</a>  <code>#2358</code> · updated: 2026-12-19 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2550">Alert API accepts span_kind and status values that no span has</a>  <code>#2550</code> · updated: 2026-12-19 · created: 2026-10-13  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2368">[Integrations/py+ts] OpenAI Agents SDK — check against latest release, update if stale</a>  <code>#2368</code> · updated: 2026-12-14 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/3356">[Docs/Integrations] Trace Gemini CLI sessions via its native OpenTelemetry export</a>  <code>#3356</code> · updated: 2026-11-26 · created: 2026-11-25  
-  labels: good first issue, help wanted
-- <a href="https://github.com/traceroot-ai/traceroot/issues/3025">Renaming a project to a name already in use returns 503 instead of 409</a>  <code>#3025</code> · updated: 2026-11-22 · created: 2026-11-12  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2361">[Integrations/py] CrewAI — check against latest release, update if stale</a>  <code>#2361</code> · updated: 2026-10-21 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2362">[Integrations/py] DSPy — check against latest release, update if stale</a>  <code>#2362</code> · updated: 2026-10-21 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2657">The DeepSeek examples call model names that DeepSeek has retired</a>  <code>#2657</code> · updated: 2026-10-20 · created: 2026-10-19  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2322">Update stale model ids and example SDK versions</a>  <code>#2322</code> · updated: 2026-10-19 · created: 2026-09-24  
-  labels: documentation, good first issue, P2
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2343">Renaming a project as a MEMBER silently does nothing</a>  <code>#2343</code> · updated: 2026-10-10 · created: 2026-09-24  
-  labels: bug, good first issue, ui, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2373">[Integrations/py+ts] OpenAI — check against latest release, update if stale</a>  <code>#2373</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2372">[Integrations/py] Mistral — check against latest release, update if stale</a>  <code>#2372</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2369">[Integrations/ts] pi SDK — check against latest release, update if stale</a>  <code>#2369</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2367">[Integrations/ts] Mastra — check against latest release, update if stale</a>  <code>#2367</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2366">[Integrations/py] Microsoft Agent Framework — check against latest release, update if stale</a>  <code>#2366</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2365">[Integrations/py] LlamaIndex — check against latest release, update if stale</a>  <code>#2365</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2364">[Integrations/py+ts] LangChain DeepAgents — check against latest release, update if stale</a>  <code>#2364</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2363">[Integrations/py+ts] LangChain &amp; LangGraph — check against latest release, update if stale</a>  <code>#2363</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2360">[Integrations/py+ts] Claude Agent SDK — check against latest release, update if stale</a>  <code>#2360</code> · updated: 2026-10-05 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2359">[Integrations/py] AutoGen — check against latest release, update if stale</a>  <code>#2359</code> · updated: 2026-09-30 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2371">[Integrations/py+ts] Anthropic — check against latest release, update if stale</a>  <code>#2371</code> · updated: 2026-09-30 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-- <a href="https://github.com/traceroot-ai/traceroot/issues/2374">[Integrations/py+ts] OpenRouter — check against latest release, update if stale</a>  <code>#2374</code> · updated: 2026-09-26 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, needs approval
-
-## ustaxes/UsTaxes  ⭐ 1697
+## ustaxes/UsTaxes  ⭐ 1696
 [Repository](https://github.com/ustaxes/UsTaxes)
 
 - <a href="https://github.com/ustaxes/UsTaxes/issues/2687">Form 6251 line 2b subtracts HSA distributions in Y2021–Y2024</a>  <code>#2687</code> · updated: 2026-12-18 · created: 2026-11-26  
   labels: bug, good first issue
-- <a href="https://github.com/ustaxes/UsTaxes/issues/2778">Y2024: EIC credit formulas and investment income limit still use 2023 values</a>  <code>#2778</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: bug, good first issue
 
-## open-telemetry/opentelemetry-go-contrib  ⭐ 1691
+## open-telemetry/opentelemetry-go-contrib  ⭐ 1690
 [Repository](https://github.com/open-telemetry/opentelemetry-go-contrib)
 
 - <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/issues/10158">Describe bridges/otelzap in its README</a>  <code>#10158</code> · updated: 2026-12-10 · created: 2026-11-04  
@@ -5332,13 +5446,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/open-telemetry/opentelemetry-go-contrib/issues/9957">[detectors/scaleway] Replace internal logic with vendor SDK</a>  <code>#9957</code> · updated: 2026-10-20 · created: 2026-10-20  
   labels: good first issue, area: detector, blocked, needs-triage
 
-## Rohithgilla12/data-peek  ⭐ 1685
-[Repository](https://github.com/Rohithgilla12/data-peek)
+## pixeltable/pixeltable  ⭐ 1677
+[Repository](https://github.com/pixeltable/pixeltable)
 
-- <a href="https://github.com/Rohithgilla12/data-peek/issues/409">Clean Ubuntu 22.04 desktop: install works; &quot;stored securely&quot; dialog while the log says unencrypted</a>  <code>#409</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: bug, good first issue
+- <a href="https://github.com/pixeltable/pixeltable/issues/2149">`string.pad()` pads on the opposite side from `side=`</a>  <code>#2149</code> · updated: 2026-12-23 · created: 2026-12-23  
+  labels: type:bug, good first issue
 
-## radius-project/radius  ⭐ 1675
+## radius-project/radius  ⭐ 1677
 [Repository](https://github.com/radius-project/radius)
 
 - <a href="https://github.com/radius-project/radius/issues/13847">Dynamic RP reports schema fetch and storage failures as InvalidRequestContent</a>  <code>#13847</code> · updated: 2026-11-23 · created: 2026-11-20  
@@ -5348,7 +5462,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/radius-project/radius/issues/13585">rad bicep generate-kubernetes-manifest help example uses a nonexistent --resource-group flag</a>  <code>#13585</code> · updated: 2026-11-20 · created: 2026-10-30  
   labels: good first issue, triaged, bug
 
-## Taiizor/Sucrose  ⭐ 1671
+## Taiizor/Sucrose  ⭐ 1676
 [Repository](https://github.com/Taiizor/Sucrose)
 
 - <a href="https://github.com/Taiizor/Sucrose/issues/220">Crash while wall paper is in pause</a>  <code>#220</code> · updated: 2026-12-16 · created: 2026-12-13  
@@ -5368,7 +5482,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/AltraMayor/gatekeeper/issues/738">Can we get rid of include/seqlock.h?</a>  <code>#738</code> · updated: 2026-10-14 · created: 2026-10-14  
   labels: enhancement, good first issue
 
-## gazebosim/gz-sim  ⭐ 1634
+## reacher-z/Awesome-CUA  ⭐ 1640
+[Repository](https://github.com/reacher-z/Awesome-CUA)
+
+- <a href="https://github.com/reacher-z/Awesome-CUA/issues/80">GitHub can&#x27;t detect the MIT license because LICENSE contains an extra paragraph</a>  <code>#80</code> · updated: 2026-10-17 · created: 2026-10-17  
+  labels: bug, good first issue, area:ci
+
+## gazebosim/gz-sim  ⭐ 1639
 [Repository](https://github.com/gazebosim/gz-sim)
 
 - <a href="https://github.com/gazebosim/gz-sim/issues/4178">Refactor tests to use EcmScope</a>  <code>#4178</code> · updated: 2026-12-21 · created: 2026-11-05  
@@ -5386,87 +5506,89 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/gazebosim/gz-sim/issues/4078">Exit early if gazebo plugin not found</a>  <code>#4078</code> · updated: 2026-10-14 · created: 2026-10-14  
   labels: enhancement, good first issue, help wanted
 
-## sustainable-computing-io/kepler  ⭐ 1630
+## kiwix/kiwix-desktop  ⭐ 1638
+[Repository](https://github.com/kiwix/kiwix-desktop)
+
+- <a href="https://github.com/kiwix/kiwix-desktop/issues/1674">Small renaming</a>  <code>#1674</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: good first issue, UI
+
+## sustainable-computing-io/kepler  ⭐ 1631
 [Repository](https://github.com/sustainable-computing-io/kepler)
 
 - <a href="https://github.com/sustainable-computing-io/kepler/issues/2634">Split `internal/device/hwmon_power_meter.go` into smaller files</a>  <code>#2634</code> · updated: 2026-11-17 · created: 2026-10-22  
   labels: good first issue, tech-debt, difficulty/easy
 
-## hydra-db/open-glean  ⭐ 1612
-[Repository](https://github.com/hydra-db/open-glean)
-
-- <a href="https://github.com/hydra-db/open-glean/issues/31">decodeEntities only decodes named entities, so numeric and hex references survive in ingested text</a>  <code>#31</code> · updated: 2026-12-11 · created: 2026-12-11  
-  labels: bug, good first issue
-
-## kiwix/kiwix-android  ⭐ 1611
+## kiwix/kiwix-android  ⭐ 1615
 [Repository](https://github.com/kiwix/kiwix-android)
 
 - <a href="https://github.com/kiwix/kiwix-android/issues/5231">Improve download book visualisation</a>  <code>#5231</code> · updated: 2026-12-19 · created: 2026-10-26  
   labels: enhancement, good first issue
-- <a href="https://github.com/kiwix/kiwix-android/issues/5423">Tab Switcher preview selects the wrong tab after closing another tab</a>  <code>#5423</code> · updated: 2026-12-19 · created: 2026-12-18  
-  labels: bug, good first issue
-- <a href="https://github.com/kiwix/kiwix-android/issues/5305">Settings: &quot;Download content only via WiFi&quot; repeats its title as the summary</a>  <code>#5305</code> · updated: 2026-12-16 · created: 2026-11-19  
-  labels: enhancement, good first issue
 
-## CodingWonders/DISMTools  ⭐ 1608
+## apache/opennlp  ⭐ 1612
+[Repository](https://github.com/apache/opennlp)
+
+- <a href="https://github.com/apache/opennlp/issues/1769">Use the right end-of-sentence characters for Japanese (ja), Hindi and Urdu in the sentence detector</a>  <code>#1769</code> · updated: 2026-12-19 · created: 2026-12-18  
+  labels: improvement, good first issue, component: sentence detector
+
+## CodingWonders/DISMTools  ⭐ 1610
 [Repository](https://github.com/CodingWonders/DISMTools)
 
 - <a href="https://github.com/CodingWonders/DISMTools/issues/410">[FEATURE PROPOSAL] Import Existing xml configuration from other tools like ntlite</a>  <code>#410</code> · updated: 2026-12-15 · created: 2026-11-14  
   labels: enhancement, good first issue
 
-## reacher-z/Awesome-CUA  ⭐ 1602
-[Repository](https://github.com/reacher-z/Awesome-CUA)
-
-- <a href="https://github.com/reacher-z/Awesome-CUA/issues/80">GitHub can&#x27;t detect the MIT license because LICENSE contains an extra paragraph</a>  <code>#80</code> · updated: 2026-10-17 · created: 2026-10-17  
-  labels: bug, good first issue, area:ci
-
-## ceph/ceph-csi  ⭐ 1593
-[Repository](https://github.com/ceph/ceph-csi)
-
-- <a href="https://github.com/ceph/ceph-csi/issues/6609">use snapshot getpath instead of constructing the snapshot path</a>  <code>#6609</code> · updated: 2026-12-11 · created: 2026-09-30  
-  labels: good first issue, cleanup, component/cephfs
-
-## mxsm/rocketmq-rust  ⭐ 1591
+## mxsm/rocketmq-rust  ⭐ 1600
 [Repository](https://github.com/mxsm/rocketmq-rust)
 
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15540">[Doc📝] Specify which failures PullMessageService::process_request returns</a>  <code>#15540</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/mxsm/rocketmq-rust/issues/15978">[Doc📝] Describe how PullMessageService::execute_task schedules background work</a>  <code>#15978</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy, rocketmq-client crate
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15539">[Doc📝] Pass the parent task group in the DefaultBrokerHeartbeatManager example</a>  <code>#15539</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15535">[Doc📝] Correct the request fields and candidate sets in Controller::elect_master Rustdoc</a>  <code>#15535</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15534">[Doc📝] Document how clone_offset_table handles an empty topic in each offset store</a>  <code>#15534</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/mxsm/rocketmq-rust/issues/15977">[Doc📝] Narrow the listener panic guarantee in RebalanceLitePullImpl::message_queue_changed</a>  <code>#15977</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy, rocketmq-client crate
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15528">[Doc📝] Clarify what HAClient::wakeup does during a reconnect delay</a>  <code>#15528</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy, rocketmq-store crate
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15527">[Doc📝] Correct the printing claim on DefaultMappedFile::metrics_summary</a>  <code>#15527</code> · updated: 2026-12-22 · created: 2026-12-22  
+- <a href="https://github.com/mxsm/rocketmq-rust/issues/15955">[Doc📝] Correct the failure conditions and cursor behavior in LocalIndex::append</a>  <code>#15955</code> · updated: 2026-12-25 · created: 2026-12-25  
   labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15522">[Enhancement✨] Update @radix-ui/react-tooltip from 1.4.4 to 1.5.1 (npm: rocketmq-ai/rocketmq-sre/ui)</a>  <code>#15522</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, dependencies, Difficulty level/Easy, enhancement✨, javascript
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15521">[Enhancement✨] Update tonic-prost-build from 0.14.9 to 0.14.11 (cargo: rocketmq-ai/rocketmq-sre)</a>  <code>#15521</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, dependencies, rust, Difficulty level/Easy, enhancement✨
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15520">[Enhancement✨] Update rustix from 1.1.6 to 1.1.7 (cargo: repository root)</a>  <code>#15520</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, dependencies, rust, Difficulty level/Easy, enhancement✨
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15508">[Refactor♻️] Name the segment and file region handoff results in rocketmq-transport</a>  <code>#15508</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, refactor♻️, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15509">[Refactor♻️] Rename the inline benchmark binding to embedded_dispatch_result in rocketmq-transport</a>  <code>#15509</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: help wanted, good first issue, refactor♻️, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15518">[Doc📝] Describe the RocketMQ selector syntax supported by SqlFilter</a>  <code>#15518</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy
-- <a href="https://github.com/mxsm/rocketmq-rust/issues/15519">[Doc📝] Document the client channel stored by TransportSession</a>  <code>#15519</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy
+- <a href="https://github.com/mxsm/rocketmq-rust/issues/15954">[Doc📝] Clarify what send_check_message success means for the default transaction listener</a>  <code>#15954</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: documentation📝, help wanted, good first issue, rust, Difficulty level/Easy, rocketmq-broker crate
+
+## ceph/ceph-csi  ⭐ 1594
+[Repository](https://github.com/ceph/ceph-csi)
+
+- <a href="https://github.com/ceph/ceph-csi/issues/6609">use snapshot getpath instead of constructing the snapshot path</a>  <code>#6609</code> · updated: 2026-12-24 · created: 2026-09-30  
+  labels: good first issue, cleanup, component/cephfs
+
+## mirabase/mirabase  ⭐ 1588
+[Repository](https://github.com/mirabase/mirabase)
+
+- <a href="https://github.com/mirabase/mirabase/issues/216">Docs: several agents in one Space, step by step</a>  <code>#216</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: good first issue, area/docs, type/docs
+- <a href="https://github.com/mirabase/mirabase/issues/132">Examples: the same for `quickstart.py`, and use the SDK&#x27;s defaults for the address</a>  <code>#132</code> · updated: 2026-12-24 · created: 2026-12-18  
+  labels: good first issue, area/examples, type/feature
+- <a href="https://github.com/mirabase/mirabase/issues/190">MCP: document how to connect OpenCode</a>  <code>#190</code> · updated: 2026-12-24 · created: 2026-12-19  
+  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
+- <a href="https://github.com/mirabase/mirabase/issues/131">Examples: `quickstart.mjs` should do what `quickstart.sh` does</a>  <code>#131</code> · updated: 2026-12-23 · created: 2026-12-18  
+  labels: good first issue, area/examples, claimed, type/feature
+- <a href="https://github.com/mirabase/mirabase/issues/151">Start here: good first issues</a>  <code>#151</code> · updated: 2026-12-22 · created: 2026-12-18  
+  labels: good first issue, help wanted
+- <a href="https://github.com/mirabase/mirabase/issues/204">Console: add unit tests for the sidebar&#x27;s width modes, ⌘\ shortcut and drawer focus order</a>  <code>#204</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: accessibility, good first issue, claimed, type/test
+- <a href="https://github.com/mirabase/mirabase/issues/120">CLI: list `MIRABASE_BRANCH` in the usage text</a>  <code>#120</code> · updated: 2026-12-19 · created: 2026-12-18  
+  labels: good first issue, area/cli, claimed, type/bug
 
 ## wemake-services/django-modern-rest  ⭐ 1588
 [Repository](https://github.com/wemake-services/django-modern-rest)
 
-- <a href="https://github.com/wemake-services/django-modern-rest/issues/1840">Validate `x_extension` definition</a>  <code>#1840</code> · updated: 2026-12-15 · created: 2026-11-16  
-  labels: feature, good first issue, help wanted, openapi
 - <a href="https://github.com/wemake-services/django-modern-rest/issues/1853">WPS 1.9</a>  <code>#1853</code> · updated: 2026-12-15 · created: 2026-11-19  
   labels: good first issue, help wanted
 
-## BrogueCE/BrogueCE  ⭐ 1556
+## intel/llvm  ⭐ 1567
+[Repository](https://github.com/intel/llvm)
+
+- <a href="https://github.com/intel/llvm/issues/24256">Remove the 32-bit `reqd_work_group_size` device requirement property</a>  <code>#24256</code> · updated: 2026-12-21 · created: 2026-12-21  
+  labels: good first issue
+
+## BrogueCE/BrogueCE  ⭐ 1559
 [Repository](https://github.com/BrogueCE/BrogueCE)
 
+- <a href="https://github.com/BrogueCE/BrogueCE/issues/1031">Kraken Ally casts slowing on player</a>  <code>#1031</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: bug, good first issue
 - <a href="https://github.com/BrogueCE/BrogueCE/issues/1011">Died to fire after stepping in water</a>  <code>#1011</code> · updated: 2026-12-08 · created: 2026-12-07  
   labels: bug, good first issue
 - <a href="https://github.com/BrogueCE/BrogueCE/issues/1012">Remove hit point range in some monster descriptions</a>  <code>#1012</code> · updated: 2026-12-07 · created: 2026-12-07  
@@ -5474,18 +5596,12 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/BrogueCE/BrogueCE/issues/957">Stone guardians can block entrance to sentinel sanctuaries</a>  <code>#957</code> · updated: 2026-12-02 · created: 2026-10-25  
   labels: bug, good first issue
 
-## jaegertracing/jaeger-ui  ⭐ 1555
-[Repository](https://github.com/jaegertracing/jaeger-ui)
-
-- <a href="https://github.com/jaegertracing/jaeger-ui/issues/4707">Recover from a failed Ask Jaeger chunk load without a page reload</a>  <code>#4707</code> · updated: 2026-12-09 · created: 2026-11-02  
-  labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/jaegertracing/jaeger-ui/issues/4706">Wrap the lazy-loaded Ask Jaeger dock in an error boundary</a>  <code>#4706</code> · updated: 2026-11-07 · created: 2026-11-02  
-  labels: enhancement, help wanted, good first issue
-
 ## acados/acados  ⭐ 1553
 [Repository](https://github.com/acados/acados)
 
 - <a href="https://github.com/acados/acados/issues/2084">Update acados templates to tera v2</a>  <code>#2084</code> · updated: 2026-12-16 · created: 2026-12-16  
+  labels: help wanted, good first issue
+- <a href="https://github.com/acados/acados/issues/2067">Python Docs: Improve formatting</a>  <code>#2067</code> · updated: 2026-12-14 · created: 2026-12-14  
   labels: help wanted, good first issue
 
 ## Kotlin/kotlinx-io  ⭐ 1552
@@ -5514,57 +5630,59 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/thinkswell/javascript-mini-projects/issues/1257">Age Calculator</a>  <code>#1257</code> · updated: 2026-11-19 · created: 2026-11-18  
   labels: good first issue
 
-## liquidmetal-dev/flintlock  ⭐ 1544
-[Repository](https://github.com/liquidmetal-dev/flintlock)
-
-- <a href="https://github.com/liquidmetal-dev/flintlock/issues/1259">Lint the e2e code in CI</a>  <code>#1259</code> · updated: 2026-12-19 · created: 2026-09-27  
-  labels: good first issue, help wanted, area/testing, area/build-and-release, kind/chore
-
-## JakeStanger/ironbar  ⭐ 1539
+## JakeStanger/ironbar  ⭐ 1544
 [Repository](https://github.com/JakeStanger/ironbar)
 
 - <a href="https://github.com/JakeStanger/ironbar/issues/1697">Feature Request: Add Mouse Side Button Support</a>  <code>#1697</code> · updated: 2026-11-14 · created: 2026-11-10  
   labels: good first issue, A:Config, A:UX/UI, T:Core Enhancement
 
-## gta-reversed/gta-reversed  ⭐ 1513
+## gta-reversed/gta-reversed  ⭐ 1520
 [Repository](https://github.com/gta-reversed/gta-reversed)
 
 - <a href="https://github.com/gta-reversed/gta-reversed/issues/1548">`m_surfaces` OOB array read access crash</a>  <code>#1548</code> · updated: 2026-10-19 · created: 2026-10-15  
   labels: good first issue, confirmed bug
 
-## mpusz/mp-units  ⭐ 1513
+## mpusz/mp-units  ⭐ 1515
 [Repository](https://github.com/mpusz/mp-units)
 
-- <a href="https://github.com/mpusz/mp-units/issues/1046">Good First Issue: Magnetons, spin, gyromagnetic ratios, and precession frequencies of ISO 80000-10</a>  <code>#1046</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: good first issue
 - <a href="https://github.com/mpusz/mp-units/issues/1040">Good First Issue: Nucleon numbers, atomic masses, and mass ratios of ISO 80000-10</a>  <code>#1040</code> · updated: 2026-12-21 · created: 2026-12-19  
-  labels: good first issue
-- <a href="https://github.com/mpusz/mp-units/issues/963">Good First Issue: `cartesian_vector` and `cartesian_tensor` format their elements with a format spec</a>  <code>#963</code> · updated: 2026-12-18 · created: 2026-12-07  
-  labels: good first issue
-- <a href="https://github.com/mpusz/mp-units/issues/987">Good First Issue: Neutron multiplication factors of ISO 80000-10</a>  <code>#987</code> · updated: 2026-12-16 · created: 2026-12-08  
   labels: good first issue
 - <a href="https://github.com/mpusz/mp-units/issues/938">Good First Issue: Base `usc::acre` on the international foot</a>  <code>#938</code> · updated: 2026-12-07 · created: 2026-12-05  
   labels: good first issue
 - <a href="https://github.com/mpusz/mp-units/issues/948">Good First Issue: Fix `usc` names and symbols: `troy_ounce`, `tn` for the short ton, and the dry units</a>  <code>#948</code> · updated: 2026-12-07 · created: 2026-12-05  
   labels: good first issue
 
-## objectionary/eo  ⭐ 1499
+## objectionary/eo  ⭐ 1502
 [Repository](https://github.com/objectionary/eo)
 
 - <a href="https://github.com/objectionary/eo/issues/10285">No integration test runs `eo:infer` or `eo:vet` in `eo-integration-tests`</a>  <code>#10285</code> · updated: 2026-12-20 · created: 2026-12-18  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/objectionary/eo/issues/10305">`eo:lower` replaces a returned formation with its payload after a loop cut</a>  <code>#10305</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: bug, help wanted, good first issue
+- <a href="https://github.com/objectionary/eo/issues/10301">eo-lowering embeds eo-runtime system-call classes and record layouts</a>  <code>#10301</code> · updated: 2026-12-19 · created: 2026-12-19  
   labels: bug, help wanted, good first issue
 - <a href="https://github.com/objectionary/eo/issues/10231">`ConsumedTest.countsBytesOfThreadThatNobodySampled` undercounts a dead thread when other tests allocate, in `Consumed.bytes()`</a>  <code>#10231</code> · updated: 2026-12-16 · created: 2026-12-15  
   labels: bug, help wanted, good first issue
 - <a href="https://github.com/objectionary/eo/issues/10178">Formatter drops a `&gt;&gt;` handle read from an argument of a nested-folded handle in `restore-local-names.xsl`</a>  <code>#10178</code> · updated: 2026-12-10 · created: 2026-12-10  
   labels: bug, help wanted, good first issue
 
-## pnp/cli-microsoft365  ⭐ 1498
+## pnp/cli-microsoft365  ⭐ 1499
 [Repository](https://github.com/pnp/cli-microsoft365)
 
 - <a href="https://github.com/pnp/cli-microsoft365/issues/7710">Add noCrawl and enableMinimalDownload options to spo web set</a>  <code>#7710</code> · updated: 2026-11-26 · created: 2026-11-24  
   labels: enhancement, good first issue, work in progress
 
-## pg-sharding/spqr  ⭐ 1491
+## chunkhound/chunkhound  ⭐ 1498
+[Repository](https://github.com/chunkhound/chunkhound)
+
+- <a href="https://github.com/chunkhound/chunkhound/issues/587">DatabaseProvider protocol does not declare lifecycle hooks used by services</a>  <code>#587</code> · updated: 2026-12-25 · created: 2026-11-26  
+  labels: good first issue
+- <a href="https://github.com/chunkhound/chunkhound/issues/589">hub: typed result for lost publication race, and recovery-candidate path in index-format diagnostic</a>  <code>#589</code> · updated: 2026-12-24 · created: 2026-11-26  
+  labels: good first issue
+- <a href="https://github.com/chunkhound/chunkhound/issues/454">Remove VOYAGE_API_KEY support; require CHUNKHOUND_EMBEDDING__API_KEY (breaking)</a>  <code>#454</code> · updated: 2026-10-25 · created: 2026-10-25  
+  labels: good first issue
+
+## pg-sharding/spqr  ⭐ 1494
 [Repository](https://github.com/pg-sharding/spqr)
 
 - <a href="https://github.com/pg-sharding/spqr/issues/3369">Hint when a console SHOW command is run on a regular router connection</a>  <code>#3369</code> · updated: 2026-12-09 · created: 2026-12-09  
@@ -5572,23 +5690,17 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/pg-sharding/spqr/issues/3134">Add created_at and updated_at to SHOW key_ranges_extended</a>  <code>#3134</code> · updated: 2026-10-29 · created: 2026-10-28  
   labels: enhancement, good first issue, go
 
-## chunkhound/chunkhound  ⭐ 1477
-[Repository](https://github.com/chunkhound/chunkhound)
-
-- <a href="https://github.com/chunkhound/chunkhound/issues/713">Rust embedding pipeline does not re-normalize vectors after client-side truncation</a>  <code>#713</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue
-- <a href="https://github.com/chunkhound/chunkhound/issues/589">hub: typed result for lost publication race, and recovery-candidate path in index-format diagnostic</a>  <code>#589</code> · updated: 2026-12-06 · created: 2026-11-26  
-  labels: good first issue
-- <a href="https://github.com/chunkhound/chunkhound/issues/587">DatabaseProvider protocol does not declare lifecycle hooks used by services</a>  <code>#587</code> · updated: 2026-12-06 · created: 2026-11-26  
-  labels: good first issue
-- <a href="https://github.com/chunkhound/chunkhound/issues/454">Remove VOYAGE_API_KEY support; require CHUNKHOUND_EMBEDDING__API_KEY (breaking)</a>  <code>#454</code> · updated: 2026-10-25 · created: 2026-10-25  
-  labels: good first issue
-
-## eugenioenko/ttt  ⭐ 1459
+## eugenioenko/ttt  ⭐ 1485
 [Repository](https://github.com/eugenioenko/ttt)
 
 - <a href="https://github.com/eugenioenko/ttt/issues/1910">Retry failed panel visibility state saves</a>  <code>#1910</code> · updated: 2026-12-02 · created: 2026-12-02  
   labels: good first issue
+
+## FoxxMD/multi-scrobbler  ⭐ 1457
+[Repository](https://github.com/FoxxMD/multi-scrobbler)
+
+- <a href="https://github.com/FoxxMD/multi-scrobbler/issues/796">feat: JRiver: read MusicBrainz IDs and ISRC from library fields</a>  <code>#796</code> · updated: 2026-12-17 · created: 2026-11-21  
+  labels: enhancement, good first issue
 
 ## hack-chat/main  ⭐ 1455
 [Repository](https://github.com/hack-chat/main)
@@ -5596,19 +5708,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/hack-chat/main/issues/278">Dependency `uwuify` was unpublished from npm, breaking `npm install`</a>  <code>#278</code> · updated: 2026-11-03 · created: 2026-10-29  
   labels: good first issue, low priority, dependencies, appreciated
 
-## FoxxMD/multi-scrobbler  ⭐ 1452
-[Repository](https://github.com/FoxxMD/multi-scrobbler)
-
-- <a href="https://github.com/FoxxMD/multi-scrobbler/issues/796">feat: JRiver: read MusicBrainz IDs and ISRC from library fields</a>  <code>#796</code> · updated: 2026-12-17 · created: 2026-11-21  
-  labels: enhancement, good first issue
-
-## open-gsd/gsd-pi  ⭐ 1449
+## open-gsd/gsd-pi  ⭐ 1455
 [Repository](https://github.com/open-gsd/gsd-pi)
 
 - <a href="https://github.com/open-gsd/gsd-pi/issues/3019">[Feature]: Add cmux Computer Use conformance tests and an opt-in macOS operator guide</a>  <code>#3019</code> · updated: 2026-11-15 · created: 2026-10-25  
   labels: documentation, enhancement, good first issue, ready-for-human
 
-## android/wear-os-samples  ⭐ 1424
+## android/wear-os-samples  ⭐ 1426
 [Repository](https://github.com/android/wear-os-samples)
 
 - <a href="https://github.com/android/wear-os-samples/issues/1395">Code cleanup: obsolete `-v26` folders, `Uri.parse`, stored contexts, redundant labels, default locale</a>  <code>#1395</code> · updated: 2026-10-08 · created: 2026-09-28  
@@ -5622,13 +5728,27 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/android/wear-os-samples/issues/1391">WearTilesKotlin: `tiles-tooling` ships in release builds</a>  <code>#1391</code> · updated: 2026-10-08 · created: 2026-09-28  
   labels: good first issue
 
+## ONEARMY/community-platform  ⭐ 1418
+[Repository](https://github.com/ONEARMY/community-platform)
+
+- <a href="https://github.com/ONEARMY/community-platform/issues/5201">[UI migration] ImageInputV2 and MultipleImageInput</a>  <code>#5201</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: Good first issue, Help wanted, Difficulty: Easy, UI Migration
+- <a href="https://github.com/ONEARMY/community-platform/issues/5203">[UI migration] Map page leftovers: ButtonIcon, MemberBadge and UserBadge</a>  <code>#5203</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: Good first issue, Help wanted, Difficulty: Easy, UI Migration
+- <a href="https://github.com/ONEARMY/community-platform/issues/5202">[UI migration] ContentStatistics</a>  <code>#5202</code> · updated: 2026-12-25 · created: 2026-12-25  
+  labels: Good first issue, Help wanted, Difficulty: Easy, UI Migration
+
 ## google/site-kit-wp  ⭐ 1415
 [Repository](https://github.com/google/site-kit-wp)
 
+- <a href="https://github.com/google/site-kit-wp/issues/14263">Update &quot;Your site traffic over time&quot; in the PDF Traffic section</a>  <code>#14263</code> · updated: 2026-12-23 · created: 2026-11-25  
+  labels: P1, Type: Enhancement, Good First Issue, Module: Analytics, Team S
+- <a href="https://github.com/google/site-kit-wp/issues/14238">Traffic Overview widget — hide it when Analytics is not connected</a>  <code>#14238</code> · updated: 2026-12-23 · created: 2026-11-20  
+  labels: Type: Bug, P1, Good First Issue, Module: Analytics, Team S
+- <a href="https://github.com/google/site-kit-wp/issues/14044">Add the AI insight step to the Site Goals feature tour</a>  <code>#14044</code> · updated: 2026-12-23 · created: 2026-11-02  
+  labels: P0, Type: Enhancement, Good First Issue, Team S
 - <a href="https://github.com/google/site-kit-wp/issues/14209">Site purpose question asked again when an admin connects to an already set up site</a>  <code>#14209</code> · updated: 2026-12-22 · created: 2026-11-19  
   labels: Type: Bug, P1, Good First Issue, Team S
-- <a href="https://github.com/google/site-kit-wp/issues/14238">Traffic Overview widget — hide it when Analytics is not connected</a>  <code>#14238</code> · updated: 2026-12-22 · created: 2026-11-20  
-  labels: Type: Bug, P1, Good First Issue, Module: Analytics, Team S
 - <a href="https://github.com/google/site-kit-wp/issues/14262">Add the shared PDF components for the new Traffic section</a>  <code>#14262</code> · updated: 2026-12-21 · created: 2026-11-25  
   labels: P1, Type: Enhancement, Good First Issue, Team S
 - <a href="https://github.com/google/site-kit-wp/issues/14113">&quot;Session Duration&quot; and &quot;Engaged Sessions&quot; should be in sentence case</a>  <code>#14113</code> · updated: 2026-12-21 · created: 2026-11-09  
@@ -5640,7 +5760,39 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/google/site-kit-wp/issues/13881">The visitor groups card shows no Retry and no Get help under an Analytics rate limit</a>  <code>#13881</code> · updated: 2026-10-28 · created: 2026-10-16  
   labels: Type: Bug, P2, Good First Issue, Module: Analytics, Team S
 
-## SeleniumHQ/seleniumhq.github.io  ⭐ 1404
+## gabehf/Koito  ⭐ 1414
+[Repository](https://github.com/gabehf/Koito)
+
+- <a href="https://github.com/gabehf/Koito/issues/403">Session cookie never gets refreshed, browser logs me out after 30 days</a>  <code>#403</code> · updated: 2026-12-14 · created: 2026-12-12  
+  labels: enhancement, good first issue, planned
+
+## HiveForensics-AI/knolo-core  ⭐ 1413
+[Repository](https://github.com/HiveForensics-AI/knolo-core)
+
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/311">LangGraph example on top of @knolo/langchain</a>  <code>#311</code> · updated: 2026-12-20 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/305">Roo Code MCP example and smoke test</a>  <code>#305</code> · updated: 2026-12-20 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/303">VS Code / GitHub Copilot MCP config example</a>  <code>#303</code> · updated: 2026-12-20 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/302">Cline MCP example and integration doc</a>  <code>#302</code> · updated: 2026-12-20 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/306">Flowise integration example</a>  <code>#306</code> · updated: 2026-12-15 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/304">AutoGen / AG2 Python example</a>  <code>#304</code> · updated: 2026-12-12 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/297">Run @knolo/core, @knolo/cli, @knolo/box, and @knolo/mcp unit tests on Windows and macOS</a>  <code>#297</code> · updated: 2026-12-07 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/307">Cite in the answer skill snippet for host plugins</a>  <code>#307</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/308">Richer compose-and-attest demo with two open packs</a>  <code>#308</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/310">Search-to-share receipt walkthrough with redaction</a>  <code>#310</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/296">Add portable receipt bundle verify and cite helpers to @knolo/tools</a>  <code>#296</code> · updated: 2026-12-03 · created: 2026-12-03  
+  labels: enhancement, good first issue, challenge
+
+## SeleniumHQ/seleniumhq.github.io  ⭐ 1406
 [Repository](https://github.com/SeleniumHQ/seleniumhq.github.io)
 
 - <a href="https://github.com/SeleniumHQ/seleniumhq.github.io/issues/2890">Ensure Documentation of all links mentioned in llm.txt file are complete across all binding, with example code</a>  <code>#2890</code> · updated: 2026-12-16 · created: 2026-10-12  
@@ -5649,10 +5801,10 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## brainboxdotcc/DPP  ⭐ 1400
 [Repository](https://github.com/brainboxdotcc/DPP)
 
-- <a href="https://github.com/brainboxdotcc/DPP/issues/1672">ci: issue with clang-cl when building examples in which `-Wall` is transcribed to `/Wall` which is translated to `-Weverything` in clang</a>  <code>#1672</code> · updated: 2026-12-15 · created: 2026-10-25  
+- <a href="https://github.com/brainboxdotcc/DPP/issues/1672">ci: issue with clang-cl when building examples in which `-Wall` is transcribed to `/Wall` which is translated to `-Weverything` in clang</a>  <code>#1672</code> · updated: 2026-12-24 · created: 2026-10-25  
   labels: good first issue, github_actions
 
-## meteroid-oss/meteroid  ⭐ 1394
+## meteroid-oss/meteroid  ⭐ 1398
 [Repository](https://github.com/meteroid-oss/meteroid)
 
 - <a href="https://github.com/meteroid-oss/meteroid/issues/1283">Add a new invoice and email locale (pl-PL or sv-SE)</a>  <code>#1283</code> · updated: 2026-12-06 · created: 2026-12-02  
@@ -5666,53 +5818,41 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/meteroid-oss/meteroid/issues/1284">Belgian e-invoicing rules</a>  <code>#1284</code> · updated: 2026-12-03 · created: 2026-12-02  
   labels: enhancement, good first issue, rust
 
-## hyperledger-solang/solang  ⭐ 1387
+## study8677/repobrain  ⭐ 1387
+[Repository](https://github.com/study8677/repobrain)
+
+- <a href="https://github.com/study8677/repobrain/issues/467">Preserve test-location suggestions for BOM-prefixed Python test files</a>  <code>#467</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: bug, good first issue
+- <a href="https://github.com/study8677/repobrain/issues/460">Retain Python gRPC client relationships through annotated assignments</a>  <code>#460</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: bug, good first issue
+- <a href="https://github.com/study8677/repobrain/issues/388">Avoid incorrect GET relations for computed fetch method keys</a>  <code>#388</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: good first issue
+- <a href="https://github.com/study8677/repobrain/issues/197">OpenAPI: build a small regression case for a removed response field</a>  <code>#197</code> · updated: 2026-12-21 · created: 2026-12-15  
+  labels: enhancement, help wanted, good first issue
+- <a href="https://github.com/study8677/repobrain/issues/234">Host runners: switch between Codex and AGY by name for one request without changing refresh defaults</a>  <code>#234</code> · updated: 2026-12-19 · created: 2026-12-18  
+  labels: enhancement, good first issue
+- <a href="https://github.com/study8677/repobrain/issues/233">Refresh: index test paths, test names and scenarios locally, then read source on demand</a>  <code>#233</code> · updated: 2026-12-18 · created: 2026-12-18  
+  labels: enhancement, good first issue
+
+## hyperledger-solang/solang  ⭐ 1386
 [Repository](https://github.com/hyperledger-solang/solang)
 
 - <a href="https://github.com/hyperledger-solang/solang/issues/2034">Compiler panics (ICE) on inline assembly</a>  <code>#2034</code> · updated: 2026-10-03 · created: 2026-09-30  
   labels: good first issue
 
-## study8677/repobrain  ⭐ 1380
-[Repository](https://github.com/study8677/repobrain)
+## Arize-ai/openinference  ⭐ 1380
+[Repository](https://github.com/Arize-ai/openinference)
 
-- <a href="https://github.com/study8677/repobrain/issues/316">Preserve literal flag-shaped questions passed to rb ask</a>  <code>#316</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/315">Reject existing regular-file targets before rb init copies templates</a>  <code>#315</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/314">Align the three Zero-Config guides with actual automatic context selection</a>  <code>#314</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/307">Distinguish unavailable benchmark timings from measured zero</a>  <code>#307</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/303">Explain partial project answers in all three shell scripting guides</a>  <code>#303</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/298">Explain evidence-selection options in rb context --help</a>  <code>#298</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/295">Clarify what the MCP sse transport currently supports</a>  <code>#295</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/282">Document the different default context schemas for positional questions and --task</a>  <code>#282</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: documentation, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/280">Make the rb init next-step command usable with spaces in directory names</a>  <code>#280</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: bug, good first issue
-- <a href="https://github.com/study8677/repobrain/issues/278">Resolve quoted home-relative workspace paths in rb ask</a>  <code>#278</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/263">Docs: distinguish model-free indexing from optional analysis in the roadmap</a>  <code>#263</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/255">Docs: distinguish the host setup slash commands from shell commands</a>  <code>#255</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/248">Docs: show the model-free get_context route in MCP usage</a>  <code>#248</code> · updated: 2026-12-21 · created: 2026-12-21  
-  labels: good first issue
-- <a href="https://github.com/study8677/repobrain/issues/197">OpenAPI: build a small regression case for a removed response field</a>  <code>#197</code> · updated: 2026-12-21 · created: 2026-12-15  
-  labels: enhancement, help wanted, good first issue
+- <a href="https://github.com/Arize-ai/openinference/issues/3925">[bug] JS openai-agents: tool spans are never made active, so spans created inside a tool start a new trace</a>  <code>#3925</code> · updated: 2026-12-15 · created: 2026-10-02  
+  labels: bug, good first issue, language: js, size:M, instrumentation, instrumentation: openai agents sdk, priority: medium
 
 ## reticlehq/reticle  ⭐ 1377
 [Repository](https://github.com/reticlehq/reticle)
 
+- <a href="https://github.com/reticlehq/reticle/issues/2628">Session health counts a cancelled navigation as pending forever</a>  <code>#2628</code> · updated: 2026-12-23 · created: 2026-12-03  
+  labels: bug, good first issue, area/server
 - <a href="https://github.com/reticlehq/reticle/issues/2630">A lease on a deployed site gives instrumentation advice that the agent cannot follow</a>  <code>#2630</code> · updated: 2026-12-22 · created: 2026-12-03  
   labels: enhancement, good first issue, area/server
-- <a href="https://github.com/reticlehq/reticle/issues/2628">Session health counts a cancelled navigation as pending forever</a>  <code>#2628</code> · updated: 2026-12-20 · created: 2026-12-03  
-  labels: bug, good first issue, area/server
-- <a href="https://github.com/reticlehq/reticle/issues/1243">`reticle stop` / `kill --force` on Windows say &quot;nothing to do&quot; while a daemon holds the port</a>  <code>#1243</code> · updated: 2026-12-20 · created: 2026-09-30  
-  labels: bug, good first issue, help wanted, agent-reported, area/server, platform/windows, P1, hacktoberfest
 - <a href="https://github.com/reticlehq/reticle/issues/2472">feat(browser): add element states `selected` and `current` for tabs, options and the current nav item</a>  <code>#2472</code> · updated: 2026-12-18 · created: 2026-11-25  
   labels: enhancement, good first issue, agent-reported, area/browser
 - <a href="https://github.com/reticlehq/reticle/issues/1272">Docs: agent in WSL, browser on Windows</a>  <code>#1272</code> · updated: 2026-12-05 · created: 2026-09-30  
@@ -5735,14 +5875,10 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: enhancement, good first issue, agent-reported, area/core
 - <a href="https://github.com/reticlehq/reticle/issues/2404">Step screenshot fails with a missing `render-page` module on an older page SDK</a>  <code>#2404</code> · updated: 2026-11-20 · created: 2026-11-20  
   labels: bug, good first issue, agent-reported, area/server
-- <a href="https://github.com/reticlehq/reticle/issues/2295">`reticle_look` does not return an image&#x27;s `src`, and it cuts a long attribute without a flag</a>  <code>#2295</code> · updated: 2026-11-17 · created: 2026-11-13  
-  labels: bug, good first issue
 - <a href="https://github.com/reticlehq/reticle/issues/2286">A `net` check matches only by substring, so a URL that is a prefix of another cannot be singled out</a>  <code>#2286</code> · updated: 2026-11-15 · created: 2026-11-13  
   labels: enhancement, good first issue
 - <a href="https://github.com/reticlehq/reticle/issues/2325">No documented way to check a text box value</a>  <code>#2325</code> · updated: 2026-11-14 · created: 2026-11-13  
   labels: enhancement, good first issue, agent-reported, area/core
-- <a href="https://github.com/reticlehq/reticle/issues/2129">A body clause on an expected 4xx is refused as &#x27;not recording bodies&#x27;, though failed responses keep their body</a>  <code>#2129</code> · updated: 2026-11-04 · created: 2026-11-02  
-  labels: bug, good first issue
 - <a href="https://github.com/reticlehq/reticle/issues/1853">The &quot;tools are missing&quot; guide written into projects names only a client restart</a>  <code>#1853</code> · updated: 2026-11-03 · created: 2026-10-24  
   labels: documentation, good first issue, agent-reported, P2, area/init
 - <a href="https://github.com/reticlehq/reticle/issues/1683">An auto-detected store whose `getState` throws is registered, and every state read shows `__error`</a>  <code>#1683</code> · updated: 2026-11-03 · created: 2026-10-16  
@@ -5760,13 +5896,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/reticlehq/reticle/issues/1424">Closing the HUD chat hides a panel that still holds focus</a>  <code>#1424</code> · updated: 2026-10-06 · created: 2026-10-06  
   labels: bug, good first issue, agent-reported, area/browser, P2, hacktoberfest
 
-## Arize-ai/openinference  ⭐ 1374
-[Repository](https://github.com/Arize-ai/openinference)
-
-- <a href="https://github.com/Arize-ai/openinference/issues/3925">[bug] JS openai-agents: tool spans are never made active, so spans created inside a tool start a new trace</a>  <code>#3925</code> · updated: 2026-12-15 · created: 2026-10-02  
-  labels: bug, good first issue, language: js, size:M, instrumentation, instrumentation: openai agents sdk, priority: medium
-
-## apache/incubator-xtable  ⭐ 1373
+## apache/incubator-xtable  ⭐ 1375
 [Repository](https://github.com/apache/incubator-xtable)
 
 - <a href="https://github.com/apache/incubator-xtable/issues/1034">Iceberg schema sync fails when a required record key becomes nullable (&quot;Cannot add field ... as an identifier field&quot;)</a>  <code>#1034</code> · updated: 2026-11-23 · created: 2026-11-23  
@@ -5775,48 +5905,46 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## infinispan/infinispan  ⭐ 1369
 [Repository](https://github.com/infinispan/infinispan)
 
+- <a href="https://github.com/infinispan/infinispan/issues/18627">Query: conversion functions for Ickle expressions</a>  <code>#18627</code> · updated: 2026-12-23 · created: 2026-11-24  
+  labels: area/query, good first issue
 - <a href="https://github.com/infinispan/infinispan/issues/18625">Query: date and time functions for Ickle expressions</a>  <code>#18625</code> · updated: 2026-12-21 · created: 2026-11-24  
   labels: area/query, good first issue
-- <a href="https://github.com/infinispan/infinispan/issues/18631">Query: built-in vector functions (vectorDim, vectorNorm, vectorDot) for Ickle expressions</a>  <code>#18631</code> · updated: 2026-12-21 · created: 2026-11-24  
-  labels: area/query, good first issue
 - <a href="https://github.com/infinispan/infinispan/issues/18629">Query: math functions for Ickle expressions</a>  <code>#18629</code> · updated: 2026-12-18 · created: 2026-11-24  
-  labels: area/query, good first issue
-- <a href="https://github.com/infinispan/infinispan/issues/18627">Query: conversion functions for Ickle expressions</a>  <code>#18627</code> · updated: 2026-12-18 · created: 2026-11-24  
   labels: area/query, good first issue
 - <a href="https://github.com/infinispan/infinispan/issues/18626">Query: string functions for Ickle expressions</a>  <code>#18626</code> · updated: 2026-12-18 · created: 2026-11-24  
   labels: area/query, good first issue
 
-## ix-infrastructure/Ix  ⭐ 1366
+## ix-infrastructure/Ix  ⭐ 1367
 [Repository](https://github.com/ix-infrastructure/Ix)
 
 - <a href="https://github.com/ix-infrastructure/Ix/issues/989">Remove dead files and fix the fused `.gitignore` rule</a>  <code>#989</code> · updated: 2026-11-10 · created: 2026-11-10  
   labels: good first issue
 
-## SkriptLang/Skript  ⭐ 1362
+## SkriptLang/Skript  ⭐ 1363
 [Repository](https://github.com/SkriptLang/Skript)
 
 - <a href="https://github.com/SkriptLang/Skript/issues/8919">Deprecatable Functions</a>  <code>#8919</code> · updated: 2026-10-26 · created: 2026-10-26  
   labels: priority: low, good first issue, suggestion
 
-## uxlfoundation/scikit-learn-intelex  ⭐ 1360
+## uxlfoundation/scikit-learn-intelex  ⭐ 1359
 [Repository](https://github.com/uxlfoundation/scikit-learn-intelex)
 
 - <a href="https://github.com/uxlfoundation/scikit-learn-intelex/issues/3542">Distributed &#x27;y&#x27; class encoding for SPMD classifiers</a>  <code>#3542</code> · updated: 2026-12-21 · created: 2026-11-06  
   labels: help wanted, good first issue, distributed
 
-## ulyssa/iamb  ⭐ 1346
+## ulyssa/iamb  ⭐ 1347
 [Repository](https://github.com/ulyssa/iamb)
 
 - <a href="https://github.com/ulyssa/iamb/issues/776">Support blocking users</a>  <code>#776</code> · updated: 2026-10-03 · created: 2026-10-03  
   labels: enhancement, good first issue
 
-## doukutsu-rs/doukutsu-rs  ⭐ 1339
+## doukutsu-rs/doukutsu-rs  ⭐ 1341
 [Repository](https://github.com/doukutsu-rs/doukutsu-rs)
 
 - <a href="https://github.com/doukutsu-rs/doukutsu-rs/issues/377">Seasonal textures bugs</a>  <code>#377</code> · updated: 2026-11-02 · created: 2026-11-02  
   labels: good first issue, invalid, rendering, CS+Switch, Cave Story+
 
-## wpilibsuite/allwpilib  ⭐ 1336
+## wpilibsuite/allwpilib  ⭐ 1337
 [Repository](https://github.com/wpilibsuite/allwpilib)
 
 - <a href="https://github.com/wpilibsuite/allwpilib/issues/9572">Add Rotation3d fromExtrinsic() and fromIntrinsic() factory methods</a>  <code>#9572</code> · updated: 2026-10-21 · created: 2026-10-21  
@@ -5830,39 +5958,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/apache/datafusion-comet/issues/7080">bench: add the shuffle benchmark cases that the #5905 review found missing</a>  <code>#7080</code> · updated: 2026-10-18 · created: 2026-10-16  
   labels: enhancement, good first issue, performance, area:shuffle
 
-## jamro/tiny-engineer  ⭐ 1328
+## jamro/tiny-engineer  ⭐ 1334
 [Repository](https://github.com/jamro/tiny-engineer)
 
 - <a href="https://github.com/jamro/tiny-engineer/issues/85">docs: Add a step-by-step video assembly guide</a>  <code>#85</code> · updated: 2026-11-17 · created: 2026-10-18  
   labels: help wanted, good first issue
 
-## HiveForensics-AI/knolo-core  ⭐ 1317
-[Repository](https://github.com/HiveForensics-AI/knolo-core)
-
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/311">LangGraph example on top of @knolo/langchain</a>  <code>#311</code> · updated: 2026-12-20 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/305">Roo Code MCP example and smoke test</a>  <code>#305</code> · updated: 2026-12-20 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/303">VS Code / GitHub Copilot MCP config example</a>  <code>#303</code> · updated: 2026-12-20 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/302">Cline MCP example and integration doc</a>  <code>#302</code> · updated: 2026-12-20 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/306">Flowise integration example</a>  <code>#306</code> · updated: 2026-12-15 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/304">AutoGen / AG2 Python example</a>  <code>#304</code> · updated: 2026-12-12 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/297">Run @knolo/core, @knolo/cli, @knolo/box, and @knolo/mcp unit tests on Windows and macOS</a>  <code>#297</code> · updated: 2026-12-07 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/307">Cite in the answer skill snippet for host plugins</a>  <code>#307</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/310">Search-to-share receipt walkthrough with redaction</a>  <code>#310</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/308">Richer compose-and-attest demo with two open packs</a>  <code>#308</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-- <a href="https://github.com/HiveForensics-AI/knolo-core/issues/296">Add portable receipt bundle verify and cite helpers to @knolo/tools</a>  <code>#296</code> · updated: 2026-12-03 · created: 2026-12-03  
-  labels: enhancement, good first issue, challenge
-
-## canonical/snapcraft  ⭐ 1307
+## canonical/snapcraft  ⭐ 1306
 [Repository](https://github.com/canonical/snapcraft)
 
 - <a href="https://github.com/canonical/snapcraft/issues/6569">Adopt CraftCommandError for subprocess command failures</a>  <code>#6569</code> · updated: 2026-12-04 · created: 2026-11-18  
@@ -5870,7 +5972,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/canonical/snapcraft/issues/6604">docs: powerpc not supported</a>  <code>#6604</code> · updated: 2026-11-30 · created: 2026-11-30  
   labels: good first issue, Status: Triaged, Type: Documentation
 
-## mkasberg/ghostty-ubuntu  ⭐ 1299
+## mkasberg/ghostty-ubuntu  ⭐ 1300
 [Repository](https://github.com/mkasberg/ghostty-ubuntu)
 
 - <a href="https://github.com/mkasberg/ghostty-ubuntu/issues/254">Support for devuan Linux</a>  <code>#254</code> · updated: 2026-11-30 · created: 2026-11-28  
@@ -5878,22 +5980,26 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/mkasberg/ghostty-ubuntu/issues/235">Issue ghostty on Parrot OS</a>  <code>#235</code> · updated: 2026-11-08 · created: 2026-10-20  
   labels: help wanted, good first issue
 
-## feimacode/open-design-agent-kit  ⭐ 1285
+## feimacode/open-design-agent-kit  ⭐ 1288
 [Repository](https://github.com/feimacode/open-design-agent-kit)
 
+- <a href="https://github.com/feimacode/open-design-agent-kit/issues/319">Docs: add a Logos and icons section to &quot;Prompts to try&quot;</a>  <code>#319</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: documentation, good first issue
+- <a href="https://github.com/feimacode/open-design-agent-kit/issues/56">Gallery: contribute a café menu design to awesome-open-design</a>  <code>#56</code> · updated: 2026-12-23 · created: 2026-10-25  
+  labels: good first issue, showcase
+- <a href="https://github.com/feimacode/open-design-agent-kit/issues/216">Photo book: add a layout for a three-photo strip spread</a>  <code>#216</code> · updated: 2026-12-23 · created: 2026-12-05  
+  labels: enhancement, good first issue
+- <a href="https://github.com/feimacode/open-design-agent-kit/issues/323">Add a business card printer as a print house</a>  <code>#323</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: enhancement, good first issue
+- <a href="https://github.com/feimacode/open-design-agent-kit/issues/324">Gallery: contribute a KPI dashboard design to awesome-open-design</a>  <code>#324</code> · updated: 2026-12-23 · created: 2026-12-20  
+  labels: good first issue, showcase
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/325">Gallery: contribute a LinkedIn document carousel to awesome-open-design</a>  <code>#325</code> · updated: 2026-12-21 · created: 2026-12-20  
   labels: good first issue, showcase
-- <a href="https://github.com/feimacode/open-design-agent-kit/issues/324">Gallery: contribute a KPI dashboard design to awesome-open-design</a>  <code>#324</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: good first issue, showcase
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/322">Add a YouTube channel banner format</a>  <code>#322</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: enhancement, good first issue
-- <a href="https://github.com/feimacode/open-design-agent-kit/issues/323">Add a business card printer as a print house</a>  <code>#323</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: enhancement, good first issue
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/320">Docs: show a worked album.json plan in the photo albums guide</a>  <code>#320</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: documentation, good first issue
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/321">Docs: add Troubleshooting entries for the website tools</a>  <code>#321</code> · updated: 2026-12-20 · created: 2026-12-20  
-  labels: documentation, good first issue
-- <a href="https://github.com/feimacode/open-design-agent-kit/issues/319">Docs: add a Logos and icons section to &quot;Prompts to try&quot;</a>  <code>#319</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: documentation, good first issue
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/317">VS Code walkthrough: add a step for auditing a website</a>  <code>#317</code> · updated: 2026-12-20 · created: 2026-12-20  
   labels: documentation, enhancement, good first issue
@@ -5905,13 +6011,31 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: enhancement, good first issue
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/219">Docs: add photo album prompts to &quot;Prompts to try&quot;</a>  <code>#219</code> · updated: 2026-12-05 · created: 2026-12-05  
   labels: documentation, good first issue
-- <a href="https://github.com/feimacode/open-design-agent-kit/issues/216">Photo book: add a layout for a three-photo strip spread</a>  <code>#216</code> · updated: 2026-12-05 · created: 2026-12-05  
-  labels: enhancement, good first issue
-- <a href="https://github.com/feimacode/open-design-agent-kit/issues/56">Gallery: contribute a café menu design to awesome-open-design</a>  <code>#56</code> · updated: 2026-10-25 · created: 2026-10-25  
-  labels: good first issue, showcase
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/53">VS Code walkthrough: add a step for a design system from a website</a>  <code>#53</code> · updated: 2026-10-25 · created: 2026-10-25  
   labels: enhancement, good first issue
 - <a href="https://github.com/feimacode/open-design-agent-kit/issues/51">Add a sticker printer as a print house</a>  <code>#51</code> · updated: 2026-10-25 · created: 2026-10-25  
+  labels: enhancement, good first issue
+
+## hoangsonww/Claude-Code-Agent-Monitor  ⭐ 1277
+[Repository](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)
+
+- <a href="https://github.com/hoangsonww/Claude-Code-Agent-Monitor/issues/376">[Feature]: Support Google Antigravity CLI (agy) and Hermes Agent sessions</a>  <code>#376</code> · updated: 2026-11-12 · created: 2026-10-17  
+  labels: documentation, enhancement, help wanted, good first issue, area/database, area/hooks, priority/medium
+
+## desplega-ai/agent-swarm  ⭐ 1275
+[Repository](https://github.com/desplega-ai/agent-swarm)
+
+- <a href="https://github.com/desplega-ai/agent-swarm/issues/1968">Grok harness: SuperGrok OAuth credential pool</a>  <code>#1968</code> · updated: 2026-12-20 · created: 2026-10-07  
+  labels: enhancement, good first issue, prio:high, size:L
+- <a href="https://github.com/desplega-ai/agent-swarm/issues/3977">GitHub mention helper matches hyphenated suffixes and leaves repeated mentions behind</a>  <code>#3977</code> · updated: 2026-12-14 · created: 2026-12-06  
+  labels: bug, good first issue, prio:low, size:S
+- <a href="https://github.com/desplega-ai/agent-swarm/issues/3828">VCS detection returns null for scheme-less github.com and gitlab.com repo URLs</a>  <code>#3828</code> · updated: 2026-12-07 · created: 2026-11-30  
+  labels: bug, good first issue, prio:low, size:S
+
+## BlackLabelHQ/SymphonyRecomp  ⭐ 1272
+[Repository](https://github.com/BlackLabelHQ/SymphonyRecomp)
+
+- <a href="https://github.com/BlackLabelHQ/SymphonyRecomp/issues/122">[Suggestions] Map overlay</a>  <code>#122</code> · updated: 2026-11-12 · created: 2026-10-23  
   labels: enhancement, good first issue
 
 ## dsx-ai-factory/nvke  ⭐ 1268
@@ -5924,64 +6048,28 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/dsx-ai-factory/nvke/issues/2265">[Bug]: A node-agent probe error that embeds the local address re-probes the node about once a second</a>  <code>#2265</code> · updated: 2026-11-16 · created: 2026-11-10  
   labels: bug, good first issue, area/controller, priority/P1
 
-## hoangsonww/Claude-Code-Agent-Monitor  ⭐ 1265
-[Repository](https://github.com/hoangsonww/Claude-Code-Agent-Monitor)
-
-- <a href="https://github.com/hoangsonww/Claude-Code-Agent-Monitor/issues/376">[Feature]: Support Google Antigravity CLI (agy) and Hermes Agent sessions</a>  <code>#376</code> · updated: 2026-11-12 · created: 2026-10-17  
-  labels: documentation, enhancement, help wanted, good first issue, area/database, area/hooks, priority/medium
-
-## BlackLabelHQ/SymphonyRecomp  ⭐ 1264
-[Repository](https://github.com/BlackLabelHQ/SymphonyRecomp)
-
-- <a href="https://github.com/BlackLabelHQ/SymphonyRecomp/issues/122">[Suggestions] Map overlay</a>  <code>#122</code> · updated: 2026-11-12 · created: 2026-10-23  
-  labels: enhancement, good first issue
-
-## taranis-ai/taranis-ai  ⭐ 1257
+## taranis-ai/taranis-ai  ⭐ 1259
 [Repository](https://github.com/taranis-ai/taranis-ai)
 
 - <a href="https://github.com/taranis-ai/taranis-ai/issues/1266">Connector API key clear button bug</a>  <code>#1266</code> · updated: 2026-12-22 · created: 2026-11-10  
   labels: bug, good first issue
 
-## UCSLabs/mailcraft  ⭐ 1253
-[Repository](https://github.com/UCSLabs/mailcraft)
+## JJordan0C/owlr-ai  ⭐ 1253
+[Repository](https://github.com/JJordan0C/owlr-ai)
 
-- <a href="https://github.com/UCSLabs/mailcraft/issues/2204">When Microsoft refuses anything but mail and folders, the log doesn&#x27;t say why</a>  <code>#2204</code> · updated: 2026-12-13 · created: 2026-12-01  
-  labels: enhancement, good first issue, claimed
+- <a href="https://github.com/JJordan0C/owlr-ai/issues/52">Show how to troubleshoot a CLI version mismatch in VS Code</a>  <code>#52</code> · updated: 2026-12-24 · created: 2026-12-18  
+  labels: documentation, good first issue, agent-setup
 
-## desplega-ai/agent-swarm  ⭐ 1246
-[Repository](https://github.com/desplega-ai/agent-swarm)
-
-- <a href="https://github.com/desplega-ai/agent-swarm/issues/1968">Grok harness: SuperGrok OAuth credential pool</a>  <code>#1968</code> · updated: 2026-12-20 · created: 2026-10-07  
-  labels: enhancement, good first issue, prio:high, size:L
-- <a href="https://github.com/desplega-ai/agent-swarm/issues/3977">GitHub mention helper matches hyphenated suffixes and leaves repeated mentions behind</a>  <code>#3977</code> · updated: 2026-12-14 · created: 2026-12-06  
-  labels: bug, good first issue, prio:low, size:S
-- <a href="https://github.com/desplega-ai/agent-swarm/issues/3828">VCS detection returns null for scheme-less github.com and gitlab.com repo URLs</a>  <code>#3828</code> · updated: 2026-12-07 · created: 2026-11-30  
-  labels: bug, good first issue, prio:low, size:S
-
-## SciML/NeuralPDE.jl  ⭐ 1243
-[Repository](https://github.com/SciML/NeuralPDE.jl)
-
-- <a href="https://github.com/SciML/NeuralPDE.jl/issues/1289">Bump version to 7.7.0 for the SciMLLogging migration release (minor per maintainer)</a>  <code>#1289</code> · updated: 2026-12-12 · created: 2026-12-12  
-  labels: help wanted, good first issue
-
-## orhun/rustypaste  ⭐ 1238
-[Repository](https://github.com/orhun/rustypaste)
-
-- <a href="https://github.com/orhun/rustypaste/issues/665">Add a `HEALTHCHECK` to the docker image</a>  <code>#665</code> · updated: 2026-10-31 · created: 2026-10-31  
-  labels: enhancement, good first issue
-
-## mosaico-labs/mosaico  ⭐ 1235
+## mosaico-labs/mosaico  ⭐ 1248
 [Repository](https://github.com/mosaico-labs/mosaico)
 
+- <a href="https://github.com/mosaico-labs/mosaico/issues/1035">Generating Python docs with Docusaurus</a>  <code>#1035</code> · updated: 2026-12-24 · created: 2026-11-11  
+  labels: documentation, mosaicod, sdk, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1506">`SyncTransformer` splits array values carried into the next chunk</a>  <code>#1506</code> · updated: 2026-12-22 · created: 2026-12-16  
   labels: triage, sdk, python, good first issue
-- <a href="https://github.com/mosaico-labs/mosaico/issues/1576">Fix Clippy pedantic warnings in `mosaicod-config`</a>  <code>#1576</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: mosaicod, rust, ci, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1507">`SyncTransformer` stops holding a topic after its last message when the input is chunked</a>  <code>#1507</code> · updated: 2026-12-22 · created: 2026-12-16  
   labels: triage, sdk, python, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1073">Enable Clippy `pedantic` lints in `mosaicod`</a>  <code>#1073</code> · updated: 2026-12-22 · created: 2026-11-12  
-  labels: mosaicod, rust, ci, good first issue
-- <a href="https://github.com/mosaico-labs/mosaico/issues/1575">Fix Clippy pedantic warnings in `mosaicod-grpc-common`</a>  <code>#1575</code> · updated: 2026-12-22 · created: 2026-12-22  
   labels: mosaicod, rust, ci, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1505">`CameraInfoAdapter` fails on `camera_info` with an empty distortion array</a>  <code>#1505</code> · updated: 2026-12-17 · created: 2026-12-16  
   labels: sdk, python, good first issue, bridges
@@ -5991,8 +6079,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: mosaicod, refactoring, dependencies, rust, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1434">LeRobot bridge drops extra meta/episodes columns</a>  <code>#1434</code> · updated: 2026-12-14 · created: 2026-12-10  
   labels: sdk, python, good first issue
-- <a href="https://github.com/mosaico-labs/mosaico/issues/1035">Generating Python docs with Docusaurus</a>  <code>#1035</code> · updated: 2026-11-30 · created: 2026-11-11  
-  labels: documentation, mosaicod, sdk, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1226">Add in documentation injection/query/extraction of a LerobotDataset dataset</a>  <code>#1226</code> · updated: 2026-11-28 · created: 2026-11-26  
   labels: documentation, good first issue
 - <a href="https://github.com/mosaico-labs/mosaico/issues/998">Show version in doc</a>  <code>#998</code> · updated: 2026-11-26 · created: 2026-10-30  
@@ -6006,17 +6092,35 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/mosaico-labs/mosaico/issues/1141">Replace README hero animation with a static image</a>  <code>#1141</code> · updated: 2026-11-26 · created: 2026-11-20  
   labels: chore, good first issue
 
-## open-flight/openflight  ⭐ 1235
+## SciML/NeuralPDE.jl  ⭐ 1244
+[Repository](https://github.com/SciML/NeuralPDE.jl)
+
+- <a href="https://github.com/SciML/NeuralPDE.jl/issues/1289">Bump version to 7.7.0 for the SciMLLogging migration release (minor per maintainer)</a>  <code>#1289</code> · updated: 2026-12-12 · created: 2026-12-12  
+  labels: help wanted, good first issue
+
+## open-flight/openflight  ⭐ 1244
 [Repository](https://github.com/open-flight/openflight)
 
-- <a href="https://github.com/open-flight/openflight/issues/338">Document how much storage recordings take, so builders can size the micro-SD card</a>  <code>#338</code> · updated: 2026-12-03 · created: 2026-11-01  
+- <a href="https://github.com/open-flight/openflight/issues/338">Document how much storage recordings take, so builders can size the micro-SD card</a>  <code>#338</code> · updated: 2026-12-23 · created: 2026-11-01  
   labels: documentation, good first issue, hardware
 - <a href="https://github.com/open-flight/openflight/issues/334">docs(power): estimate battery runtime when choosing X1202/X1206 cells</a>  <code>#334</code> · updated: 2026-12-03 · created: 2026-11-01  
   labels: documentation, good first issue, hardware
 - <a href="https://github.com/open-flight/openflight/issues/392">Distance benchmark: 1.7 / 1.8 / 2.0 / 2.3 m for IWR noise, launch angles and OPS saturation</a>  <code>#392</code> · updated: 2026-12-03 · created: 2026-12-03  
   labels: enhancement, help wanted, good first issue, radar, hardware
 
-## ClawBio/ClawBio  ⭐ 1233
+## caelestia-kde/caelestia  ⭐ 1242
+[Repository](https://github.com/caelestia-kde/caelestia)
+
+- <a href="https://github.com/caelestia-kde/caelestia/issues/1016">feat: PiP window auto-alignment</a>  <code>#1016</code> · updated: 2026-12-21 · created: 2026-10-05  
+  labels: good first issue, priority: low
+
+## orhun/rustypaste  ⭐ 1238
+[Repository](https://github.com/orhun/rustypaste)
+
+- <a href="https://github.com/orhun/rustypaste/issues/665">Add a `HEALTHCHECK` to the docker image</a>  <code>#665</code> · updated: 2026-10-31 · created: 2026-10-31  
+  labels: enhancement, good first issue
+
+## ClawBio/ClawBio  ⭐ 1236
 [Repository](https://github.com/ClawBio/ClawBio)
 
 - <a href="https://github.com/ClawBio/ClawBio/issues/1096">[Tests] Add demo snapshot tests to the 61 skills that lack one</a>  <code>#1096</code> · updated: 2026-12-20 · created: 2026-12-06  
@@ -6032,16 +6136,30 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ClawBio/ClawBio/issues/923">[Metadata] clinpgx: add tags to SKILL.md frontmatter</a>  <code>#923</code> · updated: 2026-11-26 · created: 2026-11-25  
   labels: documentation, good first issue
 
-## NVIDIA/cuda-quantum  ⭐ 1232
+## NVIDIA/cuda-quantum  ⭐ 1235
 [Repository](https://github.com/NVIDIA/cuda-quantum)
 
 - <a href="https://github.com/NVIDIA/cuda-quantum/issues/5911">[realtime] Should cuda sources be processed by clang-format too?</a>  <code>#5911</code> · updated: 2026-12-08 · created: 2026-11-16  
   labels: good first issue, stale-notified, realtime
 
-## commons-app/apps-android-commons  ⭐ 1228
+## ThinkFlowLab/OpenDirector  ⭐ 1230
+[Repository](https://github.com/ThinkFlowLab/OpenDirector)
+
+- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/107">[roadmap] Q4 2026: Next-generation video creation workflow</a>  <code>#107</code> · updated: 2026-12-21 · created: 2026-11-05  
+  labels: good first issue, help wanted, type:meta, area:canvas, area:timeline, area:install, area:i18n, area:ci
+- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/795">[feat] media: macOS FFmpeg VideoToolbox 硬件解码</a>  <code>#795</code> · updated: 2026-12-15 · created: 2026-12-11  
+  labels: good first issue, help wanted, type:feat, area:performance
+- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/797">[feat] media L1: Linux Intel / AMD VA-API 硬件解码</a>  <code>#797</code> · updated: 2026-12-11 · created: 2026-12-11  
+  labels: good first issue, help wanted, type:feat, area:performance
+- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/798">[feat] media L2: Linux NVIDIA NVDEC 硬件解码</a>  <code>#798</code> · updated: 2026-12-11 · created: 2026-12-11  
+  labels: good first issue, help wanted, type:feat
+- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/796">[feat] media W1: Windows D3D11VA 硬件解码</a>  <code>#796</code> · updated: 2026-12-11 · created: 2026-12-11  
+  labels: good first issue, help wanted, type:feat
+
+## commons-app/apps-android-commons  ⭐ 1230
 [Repository](https://github.com/commons-app/apps-android-commons)
 
-- <a href="https://github.com/commons-app/apps-android-commons/issues/7055">Fix Detekt MagicNumber findings (534 issues — chunk by package per PR)</a>  <code>#7055</code> · updated: 2026-12-08 · created: 2026-10-21  
+- <a href="https://github.com/commons-app/apps-android-commons/issues/7055">Fix Detekt MagicNumber findings (534 issues — chunk by package per PR)</a>  <code>#7055</code> · updated: 2026-12-25 · created: 2026-10-21  
   labels: good first issue, code-quality
 - <a href="https://github.com/commons-app/apps-android-commons/issues/7119">Detekt: split the zoom controller base types that exceed TooManyFunctions</a>  <code>#7119</code> · updated: 2026-11-04 · created: 2026-10-24  
   labels: good first issue
@@ -6054,19 +6172,13 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/commons-app/apps-android-commons/issues/7046">Format Kotlin code with ktlint in package &quot;description, fileusages, mwapi, widget, settings, ui, leaderboard, activity, crypto, language, theme, actions&quot; (21 files)</a>  <code>#7046</code> · updated: 2026-10-23 · created: 2026-10-21  
   labels: good first issue, code-quality
 
-## ErugoOSS/Erugo  ⭐ 1222
+## ErugoOSS/Erugo  ⭐ 1228
 [Repository](https://github.com/ErugoOSS/Erugo)
 
 - <a href="https://github.com/ErugoOSS/Erugo/issues/300">Feature Request: message field</a>  <code>#300</code> · updated: 2026-12-09 · created: 2026-10-30  
   labels: enhancement, good first issue, UI
 
-## caelestia-kde/caelestia  ⭐ 1222
-[Repository](https://github.com/caelestia-kde/caelestia)
-
-- <a href="https://github.com/caelestia-kde/caelestia/issues/1016">feat: PiP window auto-alignment</a>  <code>#1016</code> · updated: 2026-12-21 · created: 2026-10-05  
-  labels: good first issue, priority: low
-
-## cuga-project/cuga-agent  ⭐ 1221
+## cuga-project/cuga-agent  ⭐ 1222
 [Repository](https://github.com/cuga-project/cuga-agent)
 
 - <a href="https://github.com/cuga-project/cuga-agent/issues/820"># fix(deps): pin `mcp&lt;2` so the tool servers start on a fresh install</a>  <code>#820</code> · updated: 2026-11-05 · created: 2026-10-01  
@@ -6076,63 +6188,93 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/cuga-project/cuga-agent/issues/843">docs: the Quick Start says Chrome opens at https://; it&#x27;s your default browser at http://</a>  <code>#843</code> · updated: 2026-10-27 · created: 2026-10-01  
   labels: documentation, good first issue, hacktoberfest
 
-## nginx/nginx-gateway-fabric  ⭐ 1218
-[Repository](https://github.com/nginx/nginx-gateway-fabric)
-
-- <a href="https://github.com/nginx/nginx-gateway-fabric/issues/6419">Update helm charts to allow setting requests and limits for the cert-generator</a>  <code>#6419</code> · updated: 2026-12-18 · created: 2026-12-10  
-  labels: good first issue
-
-## learningequality/kolibri  ⭐ 1217
+## learningequality/kolibri  ⭐ 1220
 [Repository](https://github.com/learningequality/kolibri)
 
-- <a href="https://github.com/learningequality/kolibri/issues/15408">Make queue logging restartable in one process</a>  <code>#15408</code> · updated: 2026-12-20 · created: 2026-09-28  
+- <a href="https://github.com/learningequality/kolibri/issues/15408">Make queue logging restartable in one process</a>  <code>#15408</code> · updated: 2026-12-24 · created: 2026-09-28  
   labels: DEV: distributions, DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15868">Keep data unchanged through a bulk user export and re-import</a>  <code>#15868</code> · updated: 2026-12-20 · created: 2026-11-15  
+- <a href="https://github.com/learningequality/kolibri/issues/15850">Return 400 for malformed lesson, course session and attendance session writes</a>  <code>#15850</code> · updated: 2026-12-24 · created: 2026-11-15  
   labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15888">Send `nosniff` and a sandbox CSP with content storage and media files</a>  <code>#15888</code> · updated: 2026-12-18 · created: 2026-11-15  
+- <a href="https://github.com/learningequality/kolibri/issues/15840">Return 400 when a POST body isn&#x27;t a JSON object</a>  <code>#15840</code> · updated: 2026-12-24 · created: 2026-11-15  
+  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/15864">Validate --port, boolean environment variables and KOLIBRI_HOME</a>  <code>#15864</code> · updated: 2026-12-24 · created: 2026-11-15  
+  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/15888">Send `nosniff` and a sandbox CSP with content storage and media files</a>  <code>#15888</code> · updated: 2026-12-24 · created: 2026-11-15  
+  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/16141">Replace vue-resize in the PDF viewer with a shared useElementResize composable</a>  <code>#16141</code> · updated: 2026-12-24 · created: 2026-12-01  
+  labels: DEV: renderers, APP: Learn, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/16254">Add [OIDCClient] options for SSL verification, scopes, username claim and allowed domains</a>  <code>#16254</code> · updated: 2026-12-24 · created: 2026-12-10  
+  labels: DEV: backend, APP: User, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/16436">enqueue_job_if_not_active() enqueues a duplicate when the existing job is SELECTED</a>  <code>#16436</code> · updated: 2026-12-22 · created: 2026-12-22  
+  labels: bug, help wanted, good first issue, community-contribution-in-progress
+- <a href="https://github.com/learningequality/kolibri/issues/15868">Keep data unchanged through a bulk user export and re-import</a>  <code>#15868</code> · updated: 2026-12-20 · created: 2026-11-15  
   labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/15844">Return 404 for out-of-range integer ids in ValuesViewset</a>  <code>#15844</code> · updated: 2026-12-17 · created: 2026-11-15  
   labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15840">Return 400 when a POST body isn&#x27;t a JSON object</a>  <code>#15840</code> · updated: 2026-12-17 · created: 2026-11-15  
-  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/16254">Add [OIDCClient] options for SSL verification, scopes, username claim and allowed domains</a>  <code>#16254</code> · updated: 2026-12-17 · created: 2026-12-10  
-  labels: DEV: backend, APP: User, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/16191">Redirect unmatched coach URLs and restrict coach id params to 32-character hex</a>  <code>#16191</code> · updated: 2026-12-16 · created: 2026-12-08  
   labels: APP: Coach, DEV: frontend, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/15874">Number repeated exercise tries from the highest existing level</a>  <code>#15874</code> · updated: 2026-12-16 · created: 2026-11-15  
   labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15864">Validate --port, boolean environment variables and KOLIBRI_HOME</a>  <code>#15864</code> · updated: 2026-12-13 · created: 2026-11-15  
-  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/16062">Peers keep the old channel list for up to an hour after the unlisted-channels setting changes</a>  <code>#16062</code> · updated: 2026-12-11 · created: 2026-11-26  
   labels: bug, DEV: backend, APP: Device, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15850">Return 400 for malformed lesson, course session and attendance session writes</a>  <code>#15850</code> · updated: 2026-12-11 · created: 2026-11-15  
-  labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/16031">Learn Home class practice quiz cards read &quot;0 questions left&quot; until the lesson is opened</a>  <code>#16031</code> · updated: 2026-12-10 · created: 2026-11-25  
   labels: bug, DEV: backend, APP: Learn, DEV: frontend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/16141">Replace vue-resize in the PDF viewer with a shared useElementResize composable</a>  <code>#16141</code> · updated: 2026-12-09 · created: 2026-12-01  
-  labels: DEV: renderers, APP: Learn, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/15886">Run rules inside qti-response-processing-fragment</a>  <code>#15886</code> · updated: 2026-12-09 · created: 2026-11-15  
   labels: DEV: renderers, help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/15835">Content node tree endpoints return 500 for invalid depth and next__gt query parameters</a>  <code>#15835</code> · updated: 2026-11-17 · created: 2026-11-14  
   labels: help wanted, good first issue, community-contribution-in-progress
 - <a href="https://github.com/learningequality/kolibri/issues/15869">Import bulk user CSVs saved as Windows-1252 or UTF-16</a>  <code>#15869</code> · updated: 2026-11-16 · created: 2026-11-15  
   labels: DEV: backend, help wanted, good first issue, community-contribution-in-progress
-- <a href="https://github.com/learningequality/kolibri/issues/15390">Group lesson exercise learners report omits the status summary in print</a>  <code>#15390</code> · updated: 2026-10-16 · created: 2026-09-26  
-  labels: bug, APP: Coach, DEV: frontend, help wanted, good first issue, community-contribution-in-progress
 
-## RocketPy-Team/RocketPy  ⭐ 1203
-[Repository](https://github.com/RocketPy-Team/RocketPy)
+## nginx/nginx-gateway-fabric  ⭐ 1218
+[Repository](https://github.com/nginx/nginx-gateway-fabric)
 
-- <a href="https://github.com/RocketPy-Team/RocketPy/issues/1263">ENH: let users choose the colors of the multistage plots</a>  <code>#1263</code> · updated: 2026-12-09 · created: 2026-12-09  
-  labels: Enhancement, Good first issue, Outputs
+- <a href="https://github.com/nginx/nginx-gateway-fabric/issues/6419">Update helm charts to allow setting requests and limits for the cert-generator</a>  <code>#6419</code> · updated: 2026-12-18 · created: 2026-12-10  
+  labels: good first issue
 
-## Kentucky-ai/opentakeoff  ⭐ 1201
+## TIGER-AI-Lab/WebsiteBench  ⭐ 1217
+[Repository](https://github.com/TIGER-AI-Lab/WebsiteBench)
+
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/24">Sealed contract fields the verifier never reads disagree with its behavior</a>  <code>#24</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: documentation, good first issue, tasks
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/49">Case time budget looks up `check_id`, but T3 cases carry `cicd_check_id`</a>  <code>#49</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: bug, good first issue, verifier
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/23">Missing spaces fuse words and numbers in `scored-interfaces.json` of five tasks</a>  <code>#23</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: good first issue, tasks
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/18">The Paper badge has no link and the citation has no authors</a>  <code>#18</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: documentation, good first issue
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/12">CI and classifiers stop at Python 3.13 while `requires-python` admits 3.14</a>  <code>#12</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: good first issue, ci, packaging
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/6">`--output` pointing at a file fails only after every task is downloaded</a>  <code>#6</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: bug, good first issue, cli
+- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/5">Closing `harbor run` hint breaks when `--output` contains a space</a>  <code>#5</code> · updated: 2026-11-17 · created: 2026-11-17  
+  labels: bug, good first issue, cli
+
+## Xoshbin/asyar  ⭐ 1214
+[Repository](https://github.com/Xoshbin/asyar)
+
+- <a href="https://github.com/Xoshbin/asyar/issues/845">System Settings panes for Windows and Linux</a>  <code>#845</code> · updated: 2026-10-09 · created: 2026-10-09  
+  labels: enhancement, help wanted, good first issue, linux, windows
+
+## Kentucky-ai/opentakeoff  ⭐ 1213
 [Repository](https://github.com/Kentucky-ai/opentakeoff)
 
 - <a href="https://github.com/Kentucky-ai/opentakeoff/issues/630">Sheet type and discipline classifier: find the roof plan in a 400-sheet set</a>  <code>#630</code> · updated: 2026-12-19 · created: 2026-11-11  
   labels: good first issue, help wanted, research
 
-## PyCalendar/icalendar  ⭐ 1199
+## aixisstudio/Wiretap  ⭐ 1207
+[Repository](https://github.com/aixisstudio/Wiretap)
+
+- <a href="https://github.com/aixisstudio/Wiretap/issues/12">Good first issue: test Snitch on Windows / tester Snitch sous Windows</a>  <code>#12</code> · updated: 2026-10-17 · created: 2026-10-02  
+  labels: help wanted, good first issue
+
+## RocketPy-Team/RocketPy  ⭐ 1206
+[Repository](https://github.com/RocketPy-Team/RocketPy)
+
+- <a href="https://github.com/RocketPy-Team/RocketPy/issues/1263">ENH: let users choose the colors of the multistage plots</a>  <code>#1263</code> · updated: 2026-12-09 · created: 2026-12-09  
+  labels: Enhancement, Good first issue, Outputs
+
+## PyCalendar/icalendar  ⭐ 1200
 [Repository](https://github.com/PyCalendar/icalendar)
 
 - <a href="https://github.com/PyCalendar/icalendar/issues/2149">CI test changelog entry</a>  <code>#2149</code> · updated: 2026-11-23 · created: 2026-11-18  
@@ -6157,79 +6299,27 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## Questie/Questie  ⭐ 1194
 [Repository](https://github.com/Questie/Questie)
 
+- <a href="https://github.com/Questie/Questie/issues/8237">Full quest log is sent to players outside your group (no sender check in QuestieComms)</a>  <code>#8237</code> · updated: 2026-12-22 · created: 2026-11-09  
+  labels: Bug, Needs testing/reproduction, Module - Comms, Good First Issue
 - <a href="https://github.com/Questie/Questie/issues/8128">QuestLink hyperlinks need option to toggle on and off</a>  <code>#8128</code> · updated: 2026-11-22 · created: 2026-11-02  
   labels: Feature Request, Module - Options, Module - Link, Good First Issue
-- <a href="https://github.com/Questie/Questie/issues/8237">Full quest log is sent to players outside your group (no sender check in QuestieComms)</a>  <code>#8237</code> · updated: 2026-11-09 · created: 2026-11-09  
-  labels: Bug, Needs testing/reproduction, Module - Comms, Good First Issue
 
-## aixisstudio/Wiretap  ⭐ 1194
-[Repository](https://github.com/aixisstudio/Wiretap)
+## optiland/optiland  ⭐ 1190
+[Repository](https://github.com/optiland/optiland)
 
-- <a href="https://github.com/aixisstudio/Wiretap/issues/12">Good first issue: test Snitch on Windows / tester Snitch sous Windows</a>  <code>#12</code> · updated: 2026-10-17 · created: 2026-10-02  
-  labels: help wanted, good first issue
+- <a href="https://github.com/optiland/optiland/issues/1249">Zemax import drops surface comments (`COMM`)</a>  <code>#1249</code> · updated: 2026-12-19 · created: 2026-11-25  
+  labels: good first issue
+- <a href="https://github.com/optiland/optiland/issues/1058">Rich Jupyter display for Optic (HTML prescription summary)</a>  <code>#1058</code> · updated: 2026-12-19 · created: 2026-11-02  
+  labels: enhancement, good first issue
 
-## Xoshbin/asyar  ⭐ 1192
-[Repository](https://github.com/Xoshbin/asyar)
-
-- <a href="https://github.com/Xoshbin/asyar/issues/845">System Settings panes for Windows and Linux</a>  <code>#845</code> · updated: 2026-10-09 · created: 2026-10-09  
-  labels: enhancement, help wanted, good first issue, linux, windows
-
-## mirabase/mirabase  ⭐ 1179
-[Repository](https://github.com/mirabase/mirabase)
-
-- <a href="https://github.com/mirabase/mirabase/issues/151">Start here: good first issues</a>  <code>#151</code> · updated: 2026-12-22 · created: 2026-12-18  
-  labels: good first issue, help wanted
-- <a href="https://github.com/mirabase/mirabase/issues/416">Examples: an offline test that one user&#x27;s memory never reaches another</a>  <code>#416</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue, help wanted, area/examples, claimed, type/test
-- <a href="https://github.com/mirabase/mirabase/issues/415">MCP: a host guide for Paradev workspaces</a>  <code>#415</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/414">MCP: a host guide for OpenClaw</a>  <code>#414</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/412">MCP: a host guide for Cline</a>  <code>#412</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/411">MCP: a host guide for Zed</a>  <code>#411</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/199">Docs: step-by-step ChatGPT and Claude sections in the migrate README</a>  <code>#199</code> · updated: 2026-12-22 · created: 2026-12-19  
-  labels: good first issue, area/docs, type/docs, area/migrate
-- <a href="https://github.com/mirabase/mirabase/issues/193">Integrations: the five Mirabase tools for LlamaIndex agents</a>  <code>#193</code> · updated: 2026-12-22 · created: 2026-12-19  
-  labels: good first issue, help wanted, area/integrations, claimed, type/feature
-- <a href="https://github.com/mirabase/mirabase/issues/145">migrate: label MemOS general-backend memories correctly, with fixtures for the general and flat shapes</a>  <code>#145</code> · updated: 2026-12-21 · created: 2026-12-18  
-  labels: good first issue, help wanted, area/integrations, claimed, type/feature, area/migrate
-- <a href="https://github.com/mirabase/mirabase/issues/204">Console: add unit tests for the sidebar&#x27;s width modes, ⌘\ shortcut and drawer focus order</a>  <code>#204</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: accessibility, good first issue, claimed, type/test
-- <a href="https://github.com/mirabase/mirabase/issues/216">Docs: several agents in one Space, step by step</a>  <code>#216</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: good first issue, area/docs, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/213">MCP: a host guide for Multica agents</a>  <code>#213</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: good first issue, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/212">MCP: a host guide for Orca</a>  <code>#212</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: good first issue, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/200">Docs: bring the migrate table and the self-hosted MCP row to the German, Spanish, French, Japanese and Korean READMEs</a>  <code>#200</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: good first issue, help wanted, area/docs, type/docs, area/migrate
-- <a href="https://github.com/mirabase/mirabase/issues/190">MCP: document how to connect OpenCode</a>  <code>#190</code> · updated: 2026-12-19 · created: 2026-12-19  
-  labels: good first issue, help wanted, area/docs, area/mcp, type/docs
-- <a href="https://github.com/mirabase/mirabase/issues/120">CLI: list `MIRABASE_BRANCH` in the usage text</a>  <code>#120</code> · updated: 2026-12-19 · created: 2026-12-18  
-  labels: good first issue, area/cli, claimed, type/bug
-- <a href="https://github.com/mirabase/mirabase/issues/143">Examples: move from Mem0 to Mirabase in one command, then recall</a>  <code>#143</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: good first issue, area/examples, type/feature
-- <a href="https://github.com/mirabase/mirabase/issues/132">Examples: the same for `quickstart.py`, and use the SDK&#x27;s defaults for the address</a>  <code>#132</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: good first issue, area/examples, type/feature
-- <a href="https://github.com/mirabase/mirabase/issues/131">Examples: `quickstart.mjs` should do what `quickstart.sh` does</a>  <code>#131</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: good first issue, area/examples, type/feature
-
-## JJordan0C/owlr-ai  ⭐ 1175
-[Repository](https://github.com/JJordan0C/owlr-ai)
-
-- <a href="https://github.com/JJordan0C/owlr-ai/issues/55">Add a checklist for reporting terminal problems without sharing command output</a>  <code>#55</code> · updated: 2026-12-22 · created: 2026-12-18  
-  labels: documentation, good first issue, terminal
-- <a href="https://github.com/JJordan0C/owlr-ai/issues/52">Show how to troubleshoot a CLI version mismatch in VS Code</a>  <code>#52</code> · updated: 2026-12-18 · created: 2026-12-18  
-  labels: documentation, good first issue, agent-setup
-
-## NVIDIA-NeMo/Automodel  ⭐ 1173
+## NVIDIA-NeMo/Automodel  ⭐ 1180
 [Repository](https://github.com/NVIDIA-NeMo/Automodel)
 
-- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4610">Add sound type annotations: distributed execution and cuda graphs</a>  <code>#4610</code> · updated: 2026-12-22 · created: 2026-11-03  
+- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4614">Add sound type annotations: data, evaluation, and objectives</a>  <code>#4614</code> · updated: 2026-12-25 · created: 2026-11-03  
   labels: good first issue, help wanted, PoR
-- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4614">Add sound type annotations: data, evaluation, and objectives</a>  <code>#4614</code> · updated: 2026-12-21 · created: 2026-11-03  
+- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4612">Add sound type annotations: configuration, launchers, and utilities</a>  <code>#4612</code> · updated: 2026-12-22 · created: 2026-11-03  
+  labels: good first issue, help wanted, PoR
+- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4610">Add sound type annotations: distributed execution and cuda graphs</a>  <code>#4610</code> · updated: 2026-12-22 · created: 2026-11-03  
   labels: good first issue, help wanted, PoR
 - <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4622">Add sound type annotations: model execution and adapters</a>  <code>#4622</code> · updated: 2026-12-18 · created: 2026-11-03  
   labels: good first issue, help wanted, PoR
@@ -6237,26 +6327,52 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: enhancement, good first issue, help wanted
 - <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4608">Add sound type annotations: checkpointing and serialization</a>  <code>#4608</code> · updated: 2026-12-02 · created: 2026-11-03  
   labels: good first issue, help wanted, PoR
-- <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4612">Add sound type annotations: configuration, launchers, and utilities</a>  <code>#4612</code> · updated: 2026-11-25 · created: 2026-11-03  
-  labels: good first issue, help wanted, PoR
 - <a href="https://github.com/NVIDIA-NeMo/Automodel/issues/4626">Add sound type annotations: training lifecycle and optimizers</a>  <code>#4626</code> · updated: 2026-11-09 · created: 2026-11-03  
   labels: good first issue, help wanted, PoR
 
-## cdxgen/cdxgen  ⭐ 1164
+## SIRENA-Core/Tyranor-Next  ⭐ 1172
+[Repository](https://github.com/SIRENA-Core/Tyranor-Next)
+
+- <a href="https://github.com/SIRENA-Core/Tyranor-Next/issues/149">[功能增强]rpg mv/mz 读取自制游戏补丁</a>  <code>#149</code> · updated: 2026-11-11 · created: 2026-11-04  
+  labels: enhancement, help wanted, good first issue
+- <a href="https://github.com/SIRENA-Core/Tyranor-Next/issues/143">[功能异常]krkr2后台挂起或锁屏仍播放音频</a>  <code>#143</code> · updated: 2026-11-01 · created: 2026-10-31  
+  labels: bug, help wanted, good first issue
+
+## cdxgen/cdxgen  ⭐ 1167
 [Repository](https://github.com/cdxgen/cdxgen)
 
-- <a href="https://github.com/cdxgen/cdxgen/issues/4859">Test the plugin in Cursor, Gemini CLI, Kiro and opencode</a>  <code>#4859</code> · updated: 2026-12-20 · created: 2026-11-17  
+- <a href="https://github.com/cdxgen/cdxgen/issues/4859">Test the plugin in Cursor, Gemini CLI, Kiro and opencode</a>  <code>#4859</code> · updated: 2026-12-24 · created: 2026-11-17  
   labels: enhancement, good first issue, help wanted, claude-plugin
 - <a href="https://github.com/cdxgen/cdxgen/issues/4858">Test the plugin in the Copilot CLI and app and open the awesome-copilot pull request</a>  <code>#4858</code> · updated: 2026-12-06 · created: 2026-11-17  
   labels: enhancement, good first issue, help wanted, claude-plugin
 - <a href="https://github.com/cdxgen/cdxgen/issues/4847">cdxgen is missing from the OWASP production project list and the README OWASP logo is broken</a>  <code>#4847</code> · updated: 2026-11-29 · created: 2026-11-16  
   labels: good first issue
 
-## sirius-db/sirius  ⭐ 1161
+## sirius-db/sirius  ⭐ 1162
 [Repository](https://github.com/sirius-db/sirius)
 
 - <a href="https://github.com/sirius-db/sirius/issues/2742">feat(telemetry): label standard benchmark harness runs.</a>  <code>#2742</code> · updated: 2026-11-27 · created: 2026-11-27  
   labels: feat, good first issue, quent, telemetry, ! - P2
+
+## open-cluster-management-io/ocm  ⭐ 1161
+[Repository](https://github.com/open-cluster-management-io/ocm)
+
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1786">AppliedManifestWork eviction cannot distinguish hub-deleted ManifestWork from not-yet-replayed local store (cloudevents driver)</a>  <code>#1786</code> · updated: 2026-12-25 · created: 2026-10-29  
+  labels: bug, good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1826">klusterlet operator: make the hub kubeconfig check period configurable</a>  <code>#1826</code> · updated: 2026-11-16 · created: 2026-11-16  
+  labels: enhancement, good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1809">ClusterManager: allow customizing the generated gRPC LoadBalancer Service</a>  <code>#1809</code> · updated: 2026-11-06 · created: 2026-11-05  
+  labels: enhancement, good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1808">gRPC server stops serving subscribers while /healthz stays healthy; only a restart recovers</a>  <code>#1808</code> · updated: 2026-11-05 · created: 2026-11-05  
+  labels: bug, good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1757">gRPC work agent leaves same-name recreated ManifestWork unapplied until restart (suspected cache race)</a>  <code>#1757</code> · updated: 2026-10-30 · created: 2026-10-19  
+  labels: bug, good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1735">Document and test a hub backup-and-restore runbook</a>  <code>#1735</code> · updated: 2026-10-19 · created: 2026-10-06  
+  labels: good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1734">Publish measured per-cluster CPU and memory at representative fleet sizes</a>  <code>#1734</code> · updated: 2026-10-19 · created: 2026-10-06  
+  labels: good first issue, help wanted
+- <a href="https://github.com/open-cluster-management-io/ocm/issues/1733">Export named Prometheus metrics for cluster availability and ManifestWork success</a>  <code>#1733</code> · updated: 2026-10-19 · created: 2026-10-06  
+  labels: good first issue, help wanted
 
 ## layer5io/layer5  ⭐ 1159
 [Repository](https://github.com/layer5io/layer5)
@@ -6268,27 +6384,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/layer5io/layer5/issues/8630">[hugo] Update outdated Docker branding assets across Layer5 website</a>  <code>#8630</code> · updated: 2026-12-14 · created: 2026-12-03  
   labels: help wanted, good first issue, kind/chore
 
-## open-cluster-management-io/ocm  ⭐ 1157
-[Repository](https://github.com/open-cluster-management-io/ocm)
-
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1826">klusterlet operator: make the hub kubeconfig check period configurable</a>  <code>#1826</code> · updated: 2026-11-16 · created: 2026-11-16  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1809">ClusterManager: allow customizing the generated gRPC LoadBalancer Service</a>  <code>#1809</code> · updated: 2026-11-06 · created: 2026-11-05  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1808">gRPC server stops serving subscribers while /healthz stays healthy; only a restart recovers</a>  <code>#1808</code> · updated: 2026-11-05 · created: 2026-11-05  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1786">AppliedManifestWork eviction cannot distinguish hub-deleted ManifestWork from not-yet-replayed local store (cloudevents driver)</a>  <code>#1786</code> · updated: 2026-10-30 · created: 2026-10-29  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1757">gRPC work agent leaves same-name recreated ManifestWork unapplied until restart (suspected cache race)</a>  <code>#1757</code> · updated: 2026-10-30 · created: 2026-10-19  
-  labels: bug, good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1735">Document and test a hub backup-and-restore runbook</a>  <code>#1735</code> · updated: 2026-10-19 · created: 2026-10-06  
-  labels: good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1734">Publish measured per-cluster CPU and memory at representative fleet sizes</a>  <code>#1734</code> · updated: 2026-10-19 · created: 2026-10-06  
-  labels: good first issue, help wanted
-- <a href="https://github.com/open-cluster-management-io/ocm/issues/1733">Export named Prometheus metrics for cluster availability and ManifestWork success</a>  <code>#1733</code> · updated: 2026-10-19 · created: 2026-10-06  
-  labels: good first issue, help wanted
-
-## WeWorker/WeWorker  ⭐ 1155
+## WeWorker/WeWorker  ⭐ 1150
 [Repository](https://github.com/WeWorker/WeWorker)
 
 - <a href="https://github.com/WeWorker/WeWorker/issues/261">[Docs]: 完善首次提交 Adapter 的贡献检查清单</a>  <code>#261</code> · updated: 2026-12-02 · created: 2026-11-03  
@@ -6302,39 +6398,15 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/WeWorker/WeWorker/issues/257">[Docs]: 补充 Windows/macOS 安装包 SHA-256 校验教程</a>  <code>#257</code> · updated: 2026-11-03 · created: 2026-11-03  
   labels: documentation, good first issue, help wanted
 
-## SIRENA-Core/Tyranor-Next  ⭐ 1150
-[Repository](https://github.com/SIRENA-Core/Tyranor-Next)
+## vincentlaucsb/csv-parser  ⭐ 1150
+[Repository](https://github.com/vincentlaucsb/csv-parser)
 
-- <a href="https://github.com/SIRENA-Core/Tyranor-Next/issues/149">[功能增强]rpg mv/mz 读取自制游戏补丁</a>  <code>#149</code> · updated: 2026-11-11 · created: 2026-11-04  
-  labels: enhancement, help wanted, good first issue
-- <a href="https://github.com/SIRENA-Core/Tyranor-Next/issues/143">[功能异常]krkr2后台挂起或锁屏仍播放音频</a>  <code>#143</code> · updated: 2026-11-01 · created: 2026-10-31  
-  labels: bug, help wanted, good first issue
-
-## optiland/optiland  ⭐ 1146
-[Repository](https://github.com/optiland/optiland)
-
-- <a href="https://github.com/optiland/optiland/issues/1249">Zemax import drops surface comments (`COMM`)</a>  <code>#1249</code> · updated: 2026-12-19 · created: 2026-11-25  
+- <a href="https://github.com/vincentlaucsb/csv-parser/issues/380">Define write_record_header behavior for index-only record_traits mappings</a>  <code>#380</code> · updated: 2026-12-25 · created: 2026-12-24  
   labels: good first issue
-- <a href="https://github.com/optiland/optiland/issues/1058">Rich Jupyter display for Optic (HTML prescription summary)</a>  <code>#1058</code> · updated: 2026-12-19 · created: 2026-11-02  
-  labels: enhancement, good first issue
-
-## TIGER-AI-Lab/WebsiteBench  ⭐ 1144
-[Repository](https://github.com/TIGER-AI-Lab/WebsiteBench)
-
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/24">Sealed contract fields the verifier never reads disagree with its behavior</a>  <code>#24</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: documentation, good first issue, tasks
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/49">Case time budget looks up `check_id`, but T3 cases carry `cicd_check_id`</a>  <code>#49</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: bug, good first issue, verifier
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/23">Missing spaces fuse words and numbers in `scored-interfaces.json` of five tasks</a>  <code>#23</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: good first issue, tasks
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/18">The Paper badge has no link and the citation has no authors</a>  <code>#18</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: documentation, good first issue
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/12">CI and classifiers stop at Python 3.13 while `requires-python` admits 3.14</a>  <code>#12</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: good first issue, ci, packaging
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/6">`--output` pointing at a file fails only after every task is downloaded</a>  <code>#6</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: bug, good first issue, cli
-- <a href="https://github.com/TIGER-AI-Lab/WebsiteBench/issues/5">Closing `harbor run` hint breaks when `--output` contains a space</a>  <code>#5</code> · updated: 2026-11-17 · created: 2026-11-17  
-  labels: bug, good first issue, cli
+- <a href="https://github.com/vincentlaucsb/csv-parser/issues/378">CSVWriter move assignment silently discards pending buffered records</a>  <code>#378</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue, low priority
+- <a href="https://github.com/vincentlaucsb/csv-parser/issues/377">CSVWriter: check snprintf results and escape numeric fields for custom delimiters and quotes</a>  <code>#377</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: enhancement, good first issue, hardening
 
 ## AlexSergey/rockpack  ⭐ 1140
 [Repository](https://github.com/AlexSergey/rockpack)
@@ -6342,13 +6414,21 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/AlexSergey/rockpack/issues/119">starter: parse --folder as a string so numeric folder names work</a>  <code>#119</code> · updated: 2026-12-12 · created: 2026-11-17  
   labels: enhancement, good first issue, area: starter
 
+## iam567/rich4-renew-app  ⭐ 1140
+[Repository](https://github.com/iam567/rich4-renew-app)
+
+- <a href="https://github.com/iam567/rich4-renew-app/issues/74">下一版地图，你们有什么想要的吗？</a>  <code>#74</code> · updated: 2026-11-30 · created: 2026-11-07  
+  labels: help wanted, good first issue, question
+
 ## logchimp/logchimp  ⭐ 1140
 [Repository](https://github.com/logchimp/logchimp)
 
 - <a href="https://github.com/logchimp/logchimp/issues/2090">devcontainer: Codespaces cannot reach the API after Traefik migration</a>  <code>#2090</code> · updated: 2026-12-21 · created: 2026-11-12  
   labels: good first issue, area:docker, Low (P4), Accepting PR
+- <a href="https://github.com/logchimp/logchimp/issues/2187">bug(theme): clicking a toast dismisses an open modal dialog</a>  <code>#2187</code> · updated: 2026-12-20 · created: 2026-12-19  
+  labels: good first issue, area:frontend, Accepting PR
 
-## cot-rs/cot  ⭐ 1138
+## cot-rs/cot  ⭐ 1139
 [Repository](https://github.com/cot-rs/cot)
 
 - <a href="https://github.com/cot-rs/cot/issues/720">Revisit `default` and `full` feature flags in cot</a>  <code>#720</code> · updated: 2026-10-28 · created: 2026-10-28  
@@ -6356,7 +6436,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/cot-rs/cot/issues/679">Use `cot` as the binary name in usage text for project commands</a>  <code>#679</code> · updated: 2026-09-28 · created: 2026-09-28  
   labels: bug, good first issue, C-cli
 
-## CurvineIO/curvine  ⭐ 1133
+## CurvineIO/curvine  ⭐ 1138
 [Repository](https://github.com/CurvineIO/curvine)
 
 - <a href="https://github.com/CurvineIO/curvine/issues/2153">[TEST] Add unit tests for cv fs chmod and chown argument parsing</a>  <code>#2153</code> · updated: 2026-11-28 · created: 2026-11-15  
@@ -6368,13 +6448,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/CurvineIO/curvine/issues/2315">[BUG]: cv fs get destroys the local file when the download fails</a>  <code>#2315</code> · updated: 2026-11-24 · created: 2026-11-19  
   labels: bug, good first issue
 
-## ludo-technologies/pyscn  ⭐ 1129
+## ludo-technologies/pyscn  ⭐ 1131
 [Repository](https://github.com/ludo-technologies/pyscn)
 
 - <a href="https://github.com/ludo-technologies/pyscn/issues/884">[ENH][auto] cbo-bare-name-isinstance-reference: CBO ignores bare class names used in isinstance and issubclass</a>  <code>#884</code> · updated: 2026-11-10 · created: 2026-11-09  
   labels: enhancement, good first issue, auto-filed
 
-## sodiumsun/agenttrail  ⭐ 1117
+## nota-daw/nota  ⭐ 1130
+[Repository](https://github.com/nota-daw/nota)
+
+- <a href="https://github.com/nota-daw/nota/issues/124">Demo project after first DAW open</a>  <code>#124</code> · updated: 2026-11-17 · created: 2026-10-16  
+  labels: enhancement, good first issue, help wanted, area: project
+
+## sodiumsun/agenttrail  ⭐ 1123
 [Repository](https://github.com/sodiumsun/agenttrail)
 
 - <a href="https://github.com/sodiumsun/agenttrail/issues/18">Make the test suite pass on Windows</a>  <code>#18</code> · updated: 2026-12-02 · created: 2026-11-06  
@@ -6386,19 +6472,21 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/secfoo-com/secfoo/issues/140">Responsible AI tests: real-run fixtures, rating-vs-findings independence, Critical tier, and the `assessment list` column (follow-up to #132)</a>  <code>#140</code> · updated: 2026-11-27 · created: 2026-11-17  
   labels: enhancement, good first issue, help wanted, hackathon, difficulty: low
 
-## iam567/rich4-renew-app  ⭐ 1104
-[Repository](https://github.com/iam567/rich4-renew-app)
-
-- <a href="https://github.com/iam567/rich4-renew-app/issues/74">下一版地图，你们有什么想要的吗？</a>  <code>#74</code> · updated: 2026-11-30 · created: 2026-11-07  
-  labels: help wanted, good first issue, question
-
 ## trezor/trezor-suite  ⭐ 1102
 [Repository](https://github.com/trezor/trezor-suite)
 
 - <a href="https://github.com/trezor/trezor-suite/issues/35250">Account Details shows Bitcoin-only terms (P2PKH, Base58) for non-Bitcoin networks</a>  <code>#35250</code> · updated: 2026-12-08 · created: 2026-11-18  
   labels: account, copy, good first issue, EVM, stellar
 
-## IvorySQL/IvorySQL  ⭐ 1085
+## fahniazz/shorts-studio-skills  ⭐ 1091
+[Repository](https://github.com/fahniazz/shorts-studio-skills)
+
+- <a href="https://github.com/fahniazz/shorts-studio-skills/issues/17">Add a README.md for the captions and minecraft-shorts skills</a>  <code>#17</code> · updated: 2026-12-01 · created: 2026-12-01  
+  labels: good first issue
+- <a href="https://github.com/fahniazz/shorts-studio-skills/issues/5">Test the install on macOS / Linux and document it</a>  <code>#5</code> · updated: 2026-11-27 · created: 2026-11-25  
+  labels: good first issue
+
+## IvorySQL/IvorySQL  ⭐ 1087
 [Repository](https://github.com/IvorySQL/IvorySQL)
 
 - <a href="https://github.com/IvorySQL/IvorySQL/issues/2342">Title: Build failure in DBMS_SCHEDULER due to incorrect placement of pg_noreturn</a>  <code>#2342</code> · updated: 2026-10-25 · created: 2026-10-10  
@@ -6410,19 +6498,19 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/farming-labs/farm.js/issues/2532">plugin: web vitals reporter on the unused performance client hook</a>  <code>#2532</code> · updated: 2026-11-15 · created: 2026-11-05  
   labels: enhancement, good first issue
 
-## magic-wormhole/magic-wormhole.rs  ⭐ 1074
+## magic-wormhole/magic-wormhole.rs  ⭐ 1075
 [Repository](https://github.com/magic-wormhole/magic-wormhole.rs)
 
 - <a href="https://github.com/magic-wormhole/magic-wormhole.rs/issues/423">Feature request: Allow writing received file to stdout</a>  <code>#423</code> · updated: 2026-11-06 · created: 2026-10-23  
   labels: enhancement, good first issue
 
-## nocompiler-dev/h5i  ⭐ 1072
+## nocompiler-dev/h5i  ⭐ 1075
 [Repository](https://github.com/nocompiler-dev/h5i)
 
 - <a href="https://github.com/nocompiler-dev/h5i/issues/746">h5i-app-poll: a poll where one vote per user is proven, not tested</a>  <code>#746</code> · updated: 2026-10-20 · created: 2026-10-20  
   labels: help wanted, good first issue, ecosystem
 
-## nextcloud/mail  ⭐ 1069
+## nextcloud/mail  ⭐ 1070
 [Repository](https://github.com/nextcloud/mail)
 
 - <a href="https://github.com/nextcloud/mail/issues/14321">Received emails are not displayed under “All Inboxes”</a>  <code>#14321</code> · updated: 2026-12-08 · created: 2026-11-26  
@@ -6437,16 +6525,40 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## apple/servicetalk  ⭐ 1056
 [Repository](https://github.com/apple/servicetalk)
 
-- <a href="https://github.com/apple/servicetalk/issues/3721">dns-discovery-netty: MinTtlCache keeps an expired entry over a fresh record&#x27;s TTL</a>  <code>#3721</code> · updated: 2026-12-17 · created: 2026-11-10  
+- <a href="https://github.com/apple/servicetalk/issues/3721">dns-discovery-netty: MinTtlCache keeps an expired entry over a fresh record&#x27;s TTL</a>  <code>#3721</code> · updated: 2026-12-24 · created: 2026-11-10  
   labels: good first issue
 - <a href="https://github.com/apple/servicetalk/issues/3731">data-jackson: streaming deserializers don&#x27;t advance readerIndex for heap buffers</a>  <code>#3731</code> · updated: 2026-11-19 · created: 2026-11-14  
   labels: good first issue
 
-## ThinkFlowLab/OpenDirector  ⭐ 1054
-[Repository](https://github.com/ThinkFlowLab/OpenDirector)
+## useagenthq/useagent  ⭐ 1050
+[Repository](https://github.com/useagenthq/useagent)
 
-- <a href="https://github.com/ThinkFlowLab/OpenDirector/issues/107">[roadmap] Q4 2026: Next-generation video creation workflow</a>  <code>#107</code> · updated: 2026-12-21 · created: 2026-11-05  
-  labels: good first issue, help wanted, type:meta, area:canvas, area:timeline, area:install, area:i18n, area:ci
+- <a href="https://github.com/useagenthq/useagent/issues/119">Share a skill that UseAgent can import</a>  <code>#119</code> · updated: 2026-12-08 · created: 2026-10-10  
+  labels: enhancement, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/327">Approve in one click when the card has only one choice</a>  <code>#327</code> · updated: 2026-10-26 · created: 2026-10-17  
+  labels: enhancement, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/304">Free a preview port slot when a forwarded connection errors</a>  <code>#304</code> · updated: 2026-10-25 · created: 2026-10-17  
+  labels: bug, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/313">Show the quiet terminal notice when a task&#x27;s computer is gone</a>  <code>#313</code> · updated: 2026-10-25 · created: 2026-10-17  
+  labels: bug, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/336">Show the date on answer times from earlier days</a>  <code>#336</code> · updated: 2026-10-18 · created: 2026-10-17  
+  labels: enhancement, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/282">Stop Cmd-K from hiding threads its own search matched</a>  <code>#282</code> · updated: 2026-10-17 · created: 2026-10-17  
+  labels: bug, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/125">Name the browser tab after the thread or artifact</a>  <code>#125</code> · updated: 2026-10-13 · created: 2026-10-11  
+  labels: enhancement, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/57">Desktop app: notify when a run finishes or needs your answer</a>  <code>#57</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: enhancement, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/54">Make the quickstart easier: follow it from scratch and fix what slowed you down</a>  <code>#54</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: documentation, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/53">Record a 3 to 5 minute first-run video walkthrough</a>  <code>#53</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: documentation, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/50">Translate the README (one language per pull request)</a>  <code>#50</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: documentation, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/49">Tutorial: a scheduled bot that posts a weekly repo digest to Slack</a>  <code>#49</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: documentation, good first issue, hacktoberfest
+- <a href="https://github.com/useagenthq/useagent/issues/47">Tutorial: build and ship a website with an agent in ten minutes</a>  <code>#47</code> · updated: 2026-10-13 · created: 2026-10-05  
+  labels: documentation, good first issue, hacktoberfest
 
 ## Steel-Foundation/SteelMC  ⭐ 1045
 [Repository](https://github.com/Steel-Foundation/SteelMC)
@@ -6461,55 +6573,51 @@ _Generated at: 2026-12-22T11:51:37Z_
 ## mariadb-operator/mariadb-operator  ⭐ 1045
 [Repository](https://github.com/mariadb-operator/mariadb-operator)
 
-- <a href="https://github.com/mariadb-operator/mariadb-operator/issues/1964">[Feature] Add a reconcile timeout flag (controller-runtime ReconciliationTimeout) to recover from hung reconciles</a>  <code>#1964</code> · updated: 2026-10-25 · created: 2026-10-16  
-  labels: help wanted, good first issue
-- <a href="https://github.com/mariadb-operator/mariadb-operator/issues/1989">[Feature] Exclude Helm release Secrets from the controller cache</a>  <code>#1989</code> · updated: 2026-10-25 · created: 2026-10-22  
-  labels: help wanted, good first issue
+- <a href="https://github.com/mariadb-operator/mariadb-operator/issues/1964">[Feature] Add a reconcile timeout flag (controller-runtime ReconciliationTimeout) to recover from hung reconciles</a>  <code>#1964</code> · updated: 2026-12-25 · created: 2026-10-16  
+  labels: help wanted, good first issue, stale
+- <a href="https://github.com/mariadb-operator/mariadb-operator/issues/1989">[Feature] Exclude Helm release Secrets from the controller cache</a>  <code>#1989</code> · updated: 2026-12-25 · created: 2026-10-22  
+  labels: help wanted, good first issue, stale
 
-## nota-daw/nota  ⭐ 1042
-[Repository](https://github.com/nota-daw/nota)
-
-- <a href="https://github.com/nota-daw/nota/issues/124">Demo project after first DAW open</a>  <code>#124</code> · updated: 2026-11-17 · created: 2026-10-16  
-  labels: enhancement, good first issue, help wanted, area: project
-
-## HASwitchPlate/openHASP  ⭐ 1041
+## HASwitchPlate/openHASP  ⭐ 1042
 [Repository](https://github.com/HASwitchPlate/openHASP)
 
 - <a href="https://github.com/HASwitchPlate/openHASP/issues/1055">zh-TW translation: okay to send a PR?</a>  <code>#1055</code> · updated: 2026-12-21 · created: 2026-11-26  
   labels: enhancement, good first issue
 
-## open-feature/flagd  ⭐ 1039
+## open-feature/flagd  ⭐ 1042
 [Repository](https://github.com/open-feature/flagd)
 
 - <a href="https://github.com/open-feature/flagd/issues/2133">feat: bound resource usage when processing sync source payloads</a>  <code>#2133</code> · updated: 2026-11-17 · created: 2026-11-17  
   labels: good first issue, help wanted
 
-## ChurchCRM/CRM  ⭐ 1028
+## ChurchCRM/CRM  ⭐ 1029
 [Repository](https://github.com/ChurchCRM/CRM)
 
-- <a href="https://github.com/ChurchCRM/CRM/issues/14042">Block third-party hosts in Cypress CI runs</a>  <code>#14042</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, Integration Testing, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14036">Build PHP dependencies with an optimized Composer autoloader</a>  <code>#14036</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14027">Telemetry: report church size in buckets (people and families) on lifecycle events</a>  <code>#14027</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14028">Report MariaDB healthy as soon as it is up in CI</a>  <code>#14028</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: build, Performance, Integration Testing, Platform: Docker, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14020">Cache versioned skin assets for a year</a>  <code>#14020</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, Integration Testing, Platform: Docker, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14019">Skip the telemetry script on test installs</a>  <code>#14019</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, Integration Testing, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14017">Run CI webservers with Xdebug off</a>  <code>#14017</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: build, Performance, Integration Testing, Platform: Docker, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/14018">Cache the database version for the request in VersionUtils::getDBVersion()</a>  <code>#14018</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: Performance, refactor, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12263">Telemetry: count signed-in accounts with UserQuery instead of raw SQL</a>  <code>#12263</code> · updated: 2026-12-22 · created: 2026-12-01  
-  labels: refactor, good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12702">Reuse Teacher role lookups during group import planning</a>  <code>#12702</code> · updated: 2026-12-22 · created: 2026-12-05  
+- <a href="https://github.com/ChurchCRM/CRM/issues/14310">Record destination-side upgrade_started in the telemetry catalogue</a>  <code>#14310</code> · updated: 2026-12-25 · created: 2026-12-24  
   labels: good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/13977">Installs already on 7.9.0 never create the family relationships table</a>  <code>#13977</code> · updated: 2026-12-22 · created: 2026-12-21  
-  labels: good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/13799">Pass the dev stack database port through to Cypress in the host PR check</a>  <code>#13799</code> · updated: 2026-12-20 · created: 2026-12-18  
+- <a href="https://github.com/ChurchCRM/CRM/issues/14307">Accept both smoke job names in the release CI gate</a>  <code>#14307</code> · updated: 2026-12-25 · created: 2026-12-24  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/14313">Clear must-change-password on the demo never-signed-in account</a>  <code>#14313</code> · updated: 2026-12-25 · created: 2026-12-24  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12106">Demo data: one active fundraiser with real bidding depth</a>  <code>#12106</code> · updated: 2026-12-24 · created: 2026-11-29  
+  labels: enhancement, good first issue, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/14297">Release recovery: attach the demo import pack when a draft is created by hand</a>  <code>#14297</code> · updated: 2026-12-24 · created: 2026-12-24  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12443">Use i18next in the Family Editor and remove window.CRM.i18n</a>  <code>#12443</code> · updated: 2026-12-24 · created: 2026-12-03  
+  labels: Localization, Feature: Members, UI, refactor, good first issue
+- <a href="https://github.com/ChurchCRM/CRM/issues/13272">Restore the Windows path-normalization lint test fixture</a>  <code>#13272</code> · updated: 2026-12-24 · created: 2026-12-13  
+  labels: good first issue, follow-up
+- <a href="https://github.com/ChurchCRM/CRM/issues/13289">Keep update-notice click attribution aligned with the rendered link</a>  <code>#13289</code> · updated: 2026-12-24 · created: 2026-12-13  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12259">Demo import pack: auto-map the two address columns</a>  <code>#12259</code> · updated: 2026-12-24 · created: 2026-12-01  
+  labels: Feature: Data Import / Export, good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/13799">Pass the dev stack database port through to Cypress in the host PR check</a>  <code>#13799</code> · updated: 2026-12-23 · created: 2026-12-18  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/13263">Align error-page and setup memory Cypress assertions with PR #13253</a>  <code>#13263</code> · updated: 2026-12-23 · created: 2026-12-13  
+  labels: good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12837">Let the PaaS templates set CHURCHCRM_ADMIN_PASSWORD</a>  <code>#12837</code> · updated: 2026-12-22 · created: 2026-12-07  
+  labels: enhancement, Platform: Docker, good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12702">Reuse Teacher role lookups during group import planning</a>  <code>#12702</code> · updated: 2026-12-22 · created: 2026-12-05  
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13165">Fix the manifest path in the PHP error Cypress test</a>  <code>#13165</code> · updated: 2026-12-19 · created: 2026-12-12  
   labels: good first issue, follow-up, help wanted
@@ -6517,6 +6625,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13138">Wizard: ask for the timezone (or set it from the chosen locale)</a>  <code>#13138</code> · updated: 2026-12-19 · created: 2026-12-12  
   labels: good first issue, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/13823">Restore passkey enrollment after browser Back navigation</a>  <code>#13823</code> · updated: 2026-12-19 · created: 2026-12-19  
+  labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12650">Import guide: say photos do not transfer, who can export, and check the Breeze family wording</a>  <code>#12650</code> · updated: 2026-12-18 · created: 2026-12-05  
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13122">Fix the ui conventions lint check on Windows (backslash paths never match the baseline)</a>  <code>#13122</code> · updated: 2026-12-18 · created: 2026-12-12  
@@ -6532,8 +6642,6 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/ChurchCRM/CRM/issues/12268">Resume the staff welcome tour on the demo exit step</a>  <code>#12268</code> · updated: 2026-12-17 · created: 2026-12-01  
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/11985">Link the database setup troubleshooting guide from the database error surfaces</a>  <code>#11985</code> · updated: 2026-12-17 · created: 2026-11-25  
-  labels: enhancement, good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12106">Demo data: one active fundraiser with real bidding depth</a>  <code>#12106</code> · updated: 2026-12-17 · created: 2026-11-29  
   labels: enhancement, good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12338">Move the ChurchInfo upgrade-path test out of full CI into a manual pre-release run</a>  <code>#12338</code> · updated: 2026-12-17 · created: 2026-12-02  
   labels: enhancement, good first issue, help wanted
@@ -6555,8 +6663,6 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12251">Use the registration timestamp in the Cypress month grouping assertion</a>  <code>#12251</code> · updated: 2026-12-17 · created: 2026-12-01  
   labels: good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12259">Demo import pack: auto-map the two address columns</a>  <code>#12259</code> · updated: 2026-12-17 · created: 2026-12-01  
-  labels: Feature: Data Import / Export, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12271">Verify the portal welcome tour on an empty install</a>  <code>#12271</code> · updated: 2026-12-17 · created: 2026-12-01  
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12272">Scope Cypress welcome tour cleanup to the member signing in</a>  <code>#12272</code> · updated: 2026-12-17 · created: 2026-12-01  
@@ -6565,6 +6671,8 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: UI, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12382">Setup wizard spec: admin credential check matches hidden translated warning text</a>  <code>#12382</code> · updated: 2026-12-17 · created: 2026-12-02  
   labels: Integration Testing, Installation / Upgrade, good first issue, follow-up, help wanted
+- <a href="https://github.com/ChurchCRM/CRM/issues/12417">Delete three retired files restored by the #12166 master merge</a>  <code>#12417</code> · updated: 2026-12-17 · created: 2026-12-03  
+  labels: cleanup, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12463">Cover the family merge search and swap flow in Cypress</a>  <code>#12463</code> · updated: 2026-12-17 · created: 2026-12-03  
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12543">Clean up stale release downloads on Windows hosts</a>  <code>#12543</code> · updated: 2026-12-17 · created: 2026-12-04  
@@ -6575,16 +6683,10 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12619">Cover the shared update notice and header icon in Cypress</a>  <code>#12619</code> · updated: 2026-12-17 · created: 2026-12-05  
   labels: good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12837">Let the PaaS templates set CHURCHCRM_ADMIN_PASSWORD</a>  <code>#12837</code> · updated: 2026-12-15 · created: 2026-12-07  
-  labels: enhancement, Platform: Docker, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13149">Tests: decouple the new-system chain where cheap, and name the failing spec and test in the PR summary</a>  <code>#13149</code> · updated: 2026-12-15 · created: 2026-12-12  
   labels: good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12540">People CSV reimport: add specs for repeated IDs and unreadable cells</a>  <code>#12540</code> · updated: 2026-12-15 · created: 2026-12-04  
-  labels: Feature: Data Import / Export, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12995">Family merge: per-merge photo backup path and partial-copy cleanup</a>  <code>#12995</code> · updated: 2026-12-15 · created: 2026-12-10  
   labels: Feature: Members, good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/13273">Money custom fields: accept 3;2 digit grouping (e.g. 12,34,567.89)</a>  <code>#13273</code> · updated: 2026-12-14 · created: 2026-12-13  
-  labels: enhancement, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13148">Recordings: Cypress video for the new-system suite and a re-recorded setup walkthrough on the current build</a>  <code>#13148</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13151">Tests: coverage for the front-door fixes, and spec housekeeping</a>  <code>#13151</code> · updated: 2026-12-12 · created: 2026-12-12  
@@ -6595,42 +6697,24 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13143">Church-info form: gate on the church name, name the missing fields, country before state and ZIP</a>  <code>#13143</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: good first issue, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/13142">Setup app: human error page, and a friendly page when the vendor folder is missing</a>  <code>#13142</code> · updated: 2026-12-12 · created: 2026-12-12  
-  labels: good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13139">Setup Dashboard: remove the data-choice dead ends</a>  <code>#13139</code> · updated: 2026-12-12 · created: 2026-12-12  
   labels: good first issue, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/13006">Show the contact note on feeds for an online-only event (RFC 0007 D5)</a>  <code>#13006</code> · updated: 2026-12-11 · created: 2026-12-10  
   labels: enhancement, good first issue, follow-up, help wanted
-- <a href="https://github.com/ChurchCRM/CRM/issues/12569">Test the CI image helper’s pull fallback and publish commands</a>  <code>#12569</code> · updated: 2026-12-10 · created: 2026-12-04  
-  labels: Platform: Docker, good first issue, follow-up, help wanted
 - <a href="https://github.com/ChurchCRM/CRM/issues/12873">Update the telemetry consent spec for posthog-js bundled exception capture</a>  <code>#12873</code> · updated: 2026-12-07 · created: 2026-12-07  
   labels: Integration Testing, good first issue, follow-up, help wanted
 
-## AccelerateHS/accelerate  ⭐ 1027
-[Repository](https://github.com/AccelerateHS/accelerate)
-
-- <a href="https://github.com/AccelerateHS/accelerate/issues/582">New pipeline: atrace on PTX</a>  <code>#582</code> · updated: 2026-10-06 · created: 2026-10-06  
-  labels: good first issue
-
-## fahniazz/shorts-studio-skills  ⭐ 1026
-[Repository](https://github.com/fahniazz/shorts-studio-skills)
-
-- <a href="https://github.com/fahniazz/shorts-studio-skills/issues/17">Add a README.md for the captions and minecraft-shorts skills</a>  <code>#17</code> · updated: 2026-12-01 · created: 2026-12-01  
-  labels: good first issue
-- <a href="https://github.com/fahniazz/shorts-studio-skills/issues/5">Test the install on macOS / Linux and document it</a>  <code>#5</code> · updated: 2026-11-27 · created: 2026-11-25  
-  labels: good first issue
-
-## sidequestjs/sidequest  ⭐ 1025
+## sidequestjs/sidequest  ⭐ 1026
 [Repository](https://github.com/sidequestjs/sidequest)
 
 - <a href="https://github.com/sidequestjs/sidequest/issues/222">Proposal: support queue-scoped worker instances</a>  <code>#222</code> · updated: 2026-10-01 · created: 2026-09-27  
   labels: enhancement, good first issue
 
-## benilla-dev/benilla  ⭐ 1021
+## benilla-dev/benilla  ⭐ 1025
 [Repository](https://github.com/benilla-dev/benilla)
 
-- <a href="https://github.com/benilla-dev/benilla/issues/80">An honorable kill floats no &quot;HK: &lt;rank&gt;&quot; text over the player</a>  <code>#80</code> · updated: 2026-12-10 · created: 2026-09-24  
-  labels: good first issue
+- <a href="https://github.com/benilla-dev/benilla/issues/3050">The &quot;!&quot; quest markers draw their glow shell at full strength; 1.12.1 applies its authored 0.4 transparency</a>  <code>#3050</code> · updated: 2026-12-24 · created: 2026-11-24  
+  labels: good first issue, in progress
 - <a href="https://github.com/benilla-dev/benilla/issues/2878">A creature display row with scale 0 draws the debug cube</a>  <code>#2878</code> · updated: 2026-12-08 · created: 2026-10-31  
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/3072">Particles and ribbons may cull against the previous frame&#x27;s camera frustum</a>  <code>#3072</code> · updated: 2026-11-28 · created: 2026-11-28  
@@ -6639,21 +6723,13 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/1118">A same-map teleport keeps the mover pitch; 1.12.1 levels it</a>  <code>#1118</code> · updated: 2026-11-28 · created: 2026-10-13  
   labels: good first issue
-- <a href="https://github.com/benilla-dev/benilla/issues/324">Feather Fall and Slow Fall landings grunt and throw dust; 1.12.1 lands a safe-falling mover softly at any height</a>  <code>#324</code> · updated: 2026-11-28 · created: 2026-09-25  
-  labels: good first issue
-- <a href="https://github.com/benilla-dev/benilla/issues/319">A ghost landing from 13-70 yd grunts and throws dust; 1.12.1 lands it softly</a>  <code>#319</code> · updated: 2026-11-28 · created: 2026-09-25  
-  labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/777">Skinning out of reach with Click to Move off is silent; 1.12.1 says Out of range</a>  <code>#777</code> · updated: 2026-11-28 · created: 2026-10-02  
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/762">A dead player&#x27;s right-click on a unit still loots, skins or opens a service</a>  <code>#762</code> · updated: 2026-11-28 · created: 2026-10-01  
   labels: good first issue
-- <a href="https://github.com/benilla-dev/benilla/issues/3050">The &quot;!&quot; quest markers draw their glow shell at full strength; 1.12.1 applies its authored 0.4 transparency</a>  <code>#3050</code> · updated: 2026-11-28 · created: 2026-11-24  
-  labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/1631">CMSG_ZONEUPDATE is never sent when the player changes zone outdoors</a>  <code>#1631</code> · updated: 2026-11-28 · created: 2026-10-16  
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/2479">SMSG_PLAY_TIME_WARNING is not handled</a>  <code>#2479</code> · updated: 2026-11-28 · created: 2026-10-26  
-  labels: good first issue
-- <a href="https://github.com/benilla-dev/benilla/issues/537">A missile&#x27;s particles keep draining after it arrives; 1.12.1 frees the flight model on arrival, so its particles vanish that frame</a>  <code>#537</code> · updated: 2026-11-28 · created: 2026-09-28  
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/1164">Missiles aim at a moving target&#x27;s position; 1.12.1 leads it</a>  <code>#1164</code> · updated: 2026-11-28 · created: 2026-10-14  
   labels: good first issue
@@ -6685,8 +6761,12 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue
 - <a href="https://github.com/benilla-dev/benilla/issues/1618">Zone music picks its files at random; 1.12.1 plays them in order</a>  <code>#1618</code> · updated: 2026-11-28 · created: 2026-10-16  
   labels: good first issue
-- <a href="https://github.com/benilla-dev/benilla/issues/339">Turning music off and back on resumes the zone track mid-play; 1.12.1 stops it and starts a new track 3 s after music returns</a>  <code>#339</code> · updated: 2026-11-28 · created: 2026-09-25  
-  labels: good first issue
+
+## openeverest/openeverest  ⭐ 1022
+[Repository](https://github.com/openeverest/openeverest)
+
+- <a href="https://github.com/openeverest/openeverest/issues/3980">UI: Create button shows a downward arrow for a right-side provider drawer</a>  <code>#3980</code> · updated: 2026-12-21 · created: 2026-12-18  
+  labels: bug, good first issue, ui, v2, triage/accepted
 
 ## lumen-oss/lux  ⭐ 1021
 [Repository](https://github.com/lumen-oss/lux)
@@ -6694,7 +6774,7 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/lumen-oss/lux/issues/2065">[Refactor] split large modules</a>  <code>#2065</code> · updated: 2026-10-22 · created: 2026-10-22  
   labels: good first issue, refactor
 
-## authorjapps/zerocode  ⭐ 1018
+## authorjapps/zerocode  ⭐ 1017
 [Repository](https://github.com/authorjapps/zerocode)
 
 - <a href="https://github.com/authorjapps/zerocode/issues/823">Add inline `DELAY` operation shorthand for simple waits (no url needed)</a>  <code>#823</code> · updated: 2026-12-04 · created: 2026-11-29  
@@ -6704,75 +6784,23 @@ _Generated at: 2026-12-22T11:51:37Z_
 - <a href="https://github.com/authorjapps/zerocode/issues/810">Add a delay executor for configurable millisecond waits</a>  <code>#810</code> · updated: 2026-11-07 · created: 2026-11-06  
   labels: good first issue
 
-## openeverest/openeverest  ⭐ 1017
-[Repository](https://github.com/openeverest/openeverest)
-
-- <a href="https://github.com/openeverest/openeverest/issues/4030">everestctl settings oidc configure: reject issuer URLs that aren&#x27;t http or https</a>  <code>#4030</code> · updated: 2026-12-22 · created: 2026-12-22  
-  labels: enhancement, good first issue, go, triage/accepted
-
-## useagenthq/useagent  ⭐ 1016
-[Repository](https://github.com/useagenthq/useagent)
-
-- <a href="https://github.com/useagenthq/useagent/issues/119">Share a skill that UseAgent can import</a>  <code>#119</code> · updated: 2026-12-08 · created: 2026-10-10  
-  labels: enhancement, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/327">Approve in one click when the card has only one choice</a>  <code>#327</code> · updated: 2026-10-26 · created: 2026-10-17  
-  labels: enhancement, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/304">Free a preview port slot when a forwarded connection errors</a>  <code>#304</code> · updated: 2026-10-25 · created: 2026-10-17  
-  labels: bug, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/313">Show the quiet terminal notice when a task&#x27;s computer is gone</a>  <code>#313</code> · updated: 2026-10-25 · created: 2026-10-17  
-  labels: bug, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/336">Show the date on answer times from earlier days</a>  <code>#336</code> · updated: 2026-10-18 · created: 2026-10-17  
-  labels: enhancement, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/282">Stop Cmd-K from hiding threads its own search matched</a>  <code>#282</code> · updated: 2026-10-17 · created: 2026-10-17  
-  labels: bug, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/125">Name the browser tab after the thread or artifact</a>  <code>#125</code> · updated: 2026-10-13 · created: 2026-10-11  
-  labels: enhancement, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/57">Desktop app: notify when a run finishes or needs your answer</a>  <code>#57</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: enhancement, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/54">Make the quickstart easier: follow it from scratch and fix what slowed you down</a>  <code>#54</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: documentation, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/53">Record a 3 to 5 minute first-run video walkthrough</a>  <code>#53</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: documentation, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/50">Translate the README (one language per pull request)</a>  <code>#50</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: documentation, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/49">Tutorial: a scheduled bot that posts a weekly repo digest to Slack</a>  <code>#49</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: documentation, good first issue, hacktoberfest
-- <a href="https://github.com/useagenthq/useagent/issues/47">Tutorial: build and ship a website with an agent in ten minutes</a>  <code>#47</code> · updated: 2026-10-13 · created: 2026-10-05  
-  labels: documentation, good first issue, hacktoberfest
-
 ## moderncv/moderncv  ⭐ 1015
 [Repository](https://github.com/moderncv/moderncv)
 
 - <a href="https://github.com/moderncv/moderncv/issues/317">Duplicated bornsymbol in manual</a>  <code>#317</code> · updated: 2026-11-16 · created: 2026-11-15  
   labels: bug, documentation, good first issue
 
-## Cygnux-Labs/Tracekit  ⭐ 1010
-[Repository](https://github.com/Cygnux-Labs/Tracekit)
-
-- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1206">View: plain words where the run page says L2, reconciled, MONITORABILITY or a rule id</a>  <code>#1206</code> · updated: 2026-12-02 · created: 2026-11-29  
-  labels: help wanted, good first issue, open to many
-- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/934">Demo: replay another public agent incident, like the PocketOS one</a>  <code>#934</code> · updated: 2026-12-02 · created: 2026-11-18  
-  labels: good first issue, open to many
-- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/933">Field report: paste what Tracekit would have held in your last week of agent work (one command)</a>  <code>#933</code> · updated: 2026-11-29 · created: 2026-11-18  
-  labels: help wanted, good first issue, open to many
-- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1063">Run Tracekit on an open-source agent built on a framework and report what broke</a>  <code>#1063</code> · updated: 2026-11-25 · created: 2026-11-22  
-  labels: good first issue
-- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1062">Integrations: try Tracekit on your CrewAI, Pydantic AI, Google ADK, LlamaIndex or Haystack agent and report back</a>  <code>#1062</code> · updated: 2026-11-22 · created: 2026-11-22  
-  labels: help wanted, good first issue, open to many
-
-## rupali-codes/LinksHub  ⭐ 1010
+## rupali-codes/LinksHub  ⭐ 1011
 [Repository](https://github.com/rupali-codes/LinksHub)
 
-- <a href="https://github.com/rupali-codes/LinksHub/issues/2806">Add ATSResumePro to Placement-Prep/resume_building</a>  <code>#2806</code> · updated: 2026-12-18 · created: 2026-12-18  
+- <a href="https://github.com/rupali-codes/LinksHub/issues/2804">[Add] Poptin REST API</a>  <code>#2804</code> · updated: 2026-12-23 · created: 2026-12-08  
   labels: good first issue, goal: new-link, priority: low, chore
-- <a href="https://github.com/rupali-codes/LinksHub/issues/2804">[Add] Poptin REST API</a>  <code>#2804</code> · updated: 2026-12-08 · created: 2026-12-08  
+- <a href="https://github.com/rupali-codes/LinksHub/issues/2806">Add ATSResumePro to Placement-Prep/resume_building</a>  <code>#2806</code> · updated: 2026-12-18 · created: 2026-12-18  
   labels: good first issue, goal: new-link, priority: low, chore
 
 ## Observal/Axl  ⭐ 1009
 [Repository](https://github.com/Observal/Axl)
 
-- <a href="https://github.com/Observal/Axl/issues/423">Line up axl --help option descriptions and list accepted values</a>  <code>#423</code> · updated: 2026-11-18 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, cli
 - <a href="https://github.com/Observal/Axl/issues/470">Accept `axl run -p` as a spelling of the existing print path</a>  <code>#470</code> · updated: 2026-10-04 · created: 2026-10-01  
   labels: good first issue, help wanted, cli, tests
 - <a href="https://github.com/Observal/Axl/issues/466">Record VS Code integrated-terminal compatibility evidence</a>  <code>#466</code> · updated: 2026-10-04 · created: 2026-10-01  
@@ -6789,21 +6817,35 @@ _Generated at: 2026-12-22T11:51:37Z_
   labels: good first issue, help wanted, tests, client:tui
 - <a href="https://github.com/Observal/Axl/issues/471">Run existing quality checks on documentation-only PRs</a>  <code>#471</code> · updated: 2026-10-01 · created: 2026-10-01  
   labels: good first issue, help wanted, ci/cd, tests
-- <a href="https://github.com/Observal/Axl/issues/424">Vim mode: add D and C</a>  <code>#424</code> · updated: 2026-09-29 · created: 2026-09-25  
-  labels: good first issue, help wanted, client:tui
-- <a href="https://github.com/Observal/Axl/issues/425">Vim mode: add cw and cc</a>  <code>#425</code> · updated: 2026-09-29 · created: 2026-09-25  
-  labels: good first issue, help wanted, client:tui
-- <a href="https://github.com/Observal/Axl/issues/426">Document the supported Vim keys in the TUI README</a>  <code>#426</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: documentation, good first issue, help wanted, client:tui
-- <a href="https://github.com/Observal/Axl/issues/427">Recognize Containerfile, Dockerfile.* and shell dotfiles for syntax highlighting</a>  <code>#427</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: good first issue, help wanted, client:tui
-- <a href="https://github.com/Observal/Axl/issues/422">Remove duplicate THINKING_LEVELS lists</a>  <code>#422</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: good first issue, help wanted, area:protocol
-- <a href="https://github.com/Observal/Axl/issues/421">Validate --thinking values in the CLI</a>  <code>#421</code> · updated: 2026-09-25 · created: 2026-09-25  
-  labels: good first issue, help wanted, cli
+
+## Cygnux-Labs/Tracekit  ⭐ 1007
+[Repository](https://github.com/Cygnux-Labs/Tracekit)
+
+- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1206">View: plain words where the run page says L2, reconciled, MONITORABILITY or a rule id</a>  <code>#1206</code> · updated: 2026-12-02 · created: 2026-11-29  
+  labels: help wanted, good first issue, open to many
+- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/934">Demo: replay another public agent incident, like the PocketOS one</a>  <code>#934</code> · updated: 2026-12-02 · created: 2026-11-18  
+  labels: good first issue, open to many
+- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/933">Field report: paste what Tracekit would have held in your last week of agent work (one command)</a>  <code>#933</code> · updated: 2026-11-29 · created: 2026-11-18  
+  labels: help wanted, good first issue, open to many
+- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1063">Run Tracekit on an open-source agent built on a framework and report what broke</a>  <code>#1063</code> · updated: 2026-11-25 · created: 2026-11-22  
+  labels: good first issue
+- <a href="https://github.com/Cygnux-Labs/Tracekit/issues/1062">Integrations: try Tracekit on your CrewAI, Pydantic AI, Google ADK, LlamaIndex or Haystack agent and report back</a>  <code>#1062</code> · updated: 2026-11-22 · created: 2026-11-22  
+  labels: help wanted, good first issue, open to many
 
 ## crystal-bit/godot-game-template  ⭐ 1004
 [Repository](https://github.com/crystal-bit/godot-game-template)
 
 - <a href="https://github.com/crystal-bit/godot-game-template/issues/115">`release.sh` should check the Godot version used in `project.godot` and warn the use if GODOT_BIN doesn&#x27;t match</a>  <code>#115</code> · updated: 2026-12-13 · created: 2026-12-13  
   labels: good first issue
+
+## bpwhelan/GameSentenceMiner  ⭐ 1003
+[Repository](https://github.com/bpwhelan/GameSentenceMiner)
+
+- <a href="https://github.com/bpwhelan/GameSentenceMiner/issues/613">[Bug]: Linux Desktop Entry hidden due to NoDisplay</a>  <code>#613</code> · updated: 2026-12-16 · created: 2026-11-14  
+  labels: bug, good first issue, Medium Priority, linux
+
+## leanprover-community/physlib  ⭐ 1000
+[Repository](https://github.com/leanprover-community/physlib)
+
+- <a href="https://github.com/leanprover-community/physlib/issues/1891">Improve Physics documentation (API maps)</a>  <code>#1891</code> · updated: 2026-11-17 · created: 2026-10-20  
+  labels: good first issue, help-wanted
